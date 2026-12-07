@@ -24,7 +24,7 @@ npm run preview    # serves dist/ locally to check the build
 
 ## Deploy
 
-**Netlify:** set the build command to `npm run build` and the publish directory to `dist`. You can also drag the `dist/` folder onto app.netlify.com/drop.
+**Netlify (live):** https://diaspora-globe.netlify.app is connected to this repo's `main` branch, so every push rebuilds and redeploys it automatically. Build settings are in `netlify.toml` (`npm run build`, publish `dist`).
 
 **GitHub Pages:** run `npm run build`, then publish `dist/`. Either push it to a `gh-pages` branch (`npx gh-pages -d dist`), or use a GitHub Actions workflow that runs the build and uploads `dist/` with `actions/upload-pages-artifact` + `actions/deploy-pages`.
 
