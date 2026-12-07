@@ -1,0 +1,1453 @@
+{
+  "meta": {
+    "title": "Wikipedia: List of South African women writers",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_South_African_women_writers",
+    "coverage": "Full list: 183 entries, from 'Barbara Adair' to 'Rose Zwi' (all with articles).",
+    "selection": "Only writers whose Black or Coloured identity is stated in the article or its categories (e.g. Xhosa, Zulu, 'Cape Coloureds', 'first black woman', township upbringing under apartheid), with a confirmed work centering Black women. The list includes many white, Afrikaner, Jewish and Indian writers; those with stated non-African backgrounds are in meta.excluded, and writers whose identity isn't stated are left out unless flagged as probable in meta.needs_review.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'za_'. Birthplaces from Wikidata P19/P625 (current country); setting coordinates from Wikidata P625. Diana Ferrus's poem title is from general knowledge; the article names it only as her poem about Sarah Baartman. Works and identity for Mashile, Jele, Wanner, Sisulu, Christiansë, Davids, Baderoon, Makholwa and Mashigo, and Plaatjies van Huffel's birthplace, were supplied by the project owner.",
+    "author_count": 28,
+    "work_count": 33,
+    "place_count": 20,
+    "duplicates_skipped": [
+      {
+        "name": "Sindiwe Magona",
+        "reason": "already listed as Sindiwe Magona in penn_african_american_L-Z.json"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Wilna Adriaanse",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Phyllis Altman",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lauren Beukes",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Audrey Blignault",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Anna Böeseken",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Johanna Brandt",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Sarah Britten",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Cecile Cilliers",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lindsey Collen",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Hazel Crane",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Sheila Cussons",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Marike de Klerk",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Ingrid de Kok",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Elisabeth Eybers",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lisa Fugard",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Nadine Gordimer",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Pregs Govender",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Joan Hambidge",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Liesl Jobson",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Isabel Jean Jones",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Ingrid Jonker",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Elsa Joubert",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Olga Kirsch",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Antjie Krog",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Deborah Levy",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lauren Liebenberg",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Anna M. Louw",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Fatima Meer",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Fiona Melrose",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Sarah Millin",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Rose Moss",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Bree O'Mara",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Antoinette Pienaar",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Margaret Roberts",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Maria Elizabeth Rothmann",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Rona Rupert",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Diana E. H. Russell",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Patricia Schonstein",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Olive Schreiner",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Ansuyah Ratipul Singh",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Paula Slier",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Gillian Slovo",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Louise Smit",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Pauline Smith",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lina Spies",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Barbara Trapido",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Jann Turner",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Marjorie van Heerden",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Marlene van Niekerk",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Verna Vels",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Elizabeth Weber",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Mary Morison Webster",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Wendy Wood",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Rachel Zadok",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Rose Zwi",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Lesley Beake",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Jeanne Goosen",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Anne Landsman",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Margaret Wild",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Beverley Naidoo",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Marguerite Poland",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Charlene Leonora Smith",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Dianne Stewart",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Harriet Ward",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Sheila Gordon",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Elizabeth Klarer",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Heidi Holland",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Jani Allan",
+        "reason": "article or categories indicate a white, Afrikaner, Jewish, Indian or other non-African background"
+      },
+      {
+        "name": "Faldela Williams",
+        "reason": "cookbook author"
+      }
+    ],
+    "needs_review": [
+      {
+        "name": "Ronelda Kamfer",
+        "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Nontsizi Mgqwetho",
+        "reason": "no documented birthplace; work confirmed: 1920s isiXhosa poems in Umteteli wa Bantu, collected as The Nation's Bounty (2007)"
+      },
+      {
+        "name": "Natalia Molebatsi",
+        "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Isabella Motadinyane",
+        "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Michelle Nkamankeng",
+        "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Gladys Thomas",
+        "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Bongi Ndaba",
+        "reason": "probably Black or Coloured, but the article doesn't state it; confirm identity"
+      },
+      {
+        "name": "Amelia Blossom Pegram",
+        "reason": "Coloured poet who wrote against apartheid in exile; no specific title confirmed"
+      },
+      {
+        "name": "Toni Stuart",
+        "reason": "probably Black or Coloured, but the article doesn't state it; confirm identity"
+      },
+      {
+        "name": "Lesego Tlhabi",
+        "reason": "probably Black or Coloured, but the article doesn't state it; confirm identity"
+      },
+      {
+        "name": "Maxine Case",
+        "reason": "probably Black or Coloured, but the article doesn't state it; confirm identity"
+      },
+      {
+        "name": "Mary Watson",
+        "reason": "probably Black or Coloured, but the article doesn't state it; confirm identity"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "za_a1",
+      "name": "Phillippa Yaa de Villiers",
+      "years": "b. 1966",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Hillbrow",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.19,
+        "lng": 28.05,
+        "place_id": "za_p1"
+      },
+      "bio": "Poet and performer whose work explores growing up as a Black woman adopted by a white family under apartheid.",
+      "wikidata": "Q16196756",
+      "works": [
+        {
+          "id": "za_a1w1",
+          "title": "The Everyday Wife",
+          "year": "",
+          "description": "Poetry collection; won a South African Literary Award in 2011.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a2",
+      "name": "Dawn Faith",
+      "years": "b. 1982",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "KwaMashu",
+        "state": "",
+        "country": "South Africa",
+        "lat": -29.75,
+        "lng": 30.98,
+        "place_id": "za_p2"
+      },
+      "bio": "Author, musician and activist (born Dawn Faith Mlotshwa) who grew up in KwaMashu township.",
+      "wikidata": "Q28858662",
+      "works": [
+        {
+          "id": "za_a2w1",
+          "title": "Dear God",
+          "year": "",
+          "description": "A memoir of the death of her premature daughter, Zizi, and her grief.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a3",
+      "name": "Diana Ferrus",
+      "years": "1953–2026",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Worcester",
+        "state": "",
+        "country": "South Africa",
+        "lat": -33.65,
+        "lng": 19.44,
+        "place_id": "za_p3"
+      },
+      "bio": "Writer and storyteller of Khoisan and slave ancestry.",
+      "wikidata": "Q1208814",
+      "works": [
+        {
+          "id": "za_a3w1",
+          "title": "I've Come to Take You Home",
+          "year": "1998",
+          "description": "Her poem for Sarah Baartman, widely credited with prompting the return of Baartman's remains to South Africa.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a4",
+      "name": "Noni Jabavu",
+      "years": "1919–2008",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Eastern Cape (town not recorded)",
+        "state": "",
+        "country": "South Africa",
+        "lat": -32.82,
+        "lng": 26.99,
+        "place_id": "za_p4"
+      },
+      "bio": "The first Black South African woman to publish books of autobiography, and the first African woman to edit a British literary magazine.",
+      "wikidata": "Q11991655",
+      "works": [
+        {
+          "id": "za_a4w1",
+          "title": "Drawn in Colour: African Contrasts",
+          "year": "1960",
+          "description": "A memoir of returning to South Africa from England and belonging to two worlds.",
+          "settings": []
+        },
+        {
+          "id": "za_a4w2",
+          "title": "The Ochre People: Scenes from a South African Life",
+          "year": "1963",
+          "description": "Her second memoir, of South African life.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a5",
+      "name": "Ellen Kuzwayo",
+      "years": "1914–2006",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Thaba 'Nchu",
+        "state": "",
+        "country": "South Africa",
+        "lat": -29.2,
+        "lng": 26.83,
+        "place_id": "za_p5"
+      },
+      "bio": "Women's rights activist, teacher and politician from Soweto.",
+      "wikidata": "Q3671997",
+      "works": [
+        {
+          "id": "za_a5w1",
+          "title": "Call Me Woman",
+          "year": "1985",
+          "description": "Her autobiography, including the abuse she suffered in marriage; the first book by a Black writer to win the CNA Award.",
+          "settings": [
+            {
+              "place": "Soweto",
+              "country": "South Africa",
+              "lat": -26.27,
+              "lng": 27.86,
+              "note": "",
+              "place_id": "za_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a6",
+      "name": "Rozena Maart",
+      "years": "b. 1962",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "District Six",
+        "state": "",
+        "country": "South Africa",
+        "lat": -33.93,
+        "lng": 18.43,
+        "place_id": "za_p6"
+      },
+      "bio": "Writer and scholar who co-founded the first Black feminist organization in Cape Town.",
+      "wikidata": "Q1779721",
+      "works": [
+        {
+          "id": "za_a6w1",
+          "title": "Rosa's District Six",
+          "year": "",
+          "description": "Short stories, including the prize-winning \"No Rosa, No District Six\", set in the Cape Town neighborhood destroyed under apartheid.",
+          "settings": [
+            {
+              "place": "District Six, Cape Town",
+              "country": "South Africa",
+              "lat": -33.93,
+              "lng": 18.43,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a7",
+      "name": "Lindiwe Mabuza",
+      "years": "1938–2021",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Newcastle",
+        "state": "",
+        "country": "South Africa",
+        "lat": -27.75,
+        "lng": 29.93,
+        "place_id": "za_p7"
+      },
+      "bio": "Poet, ANC diplomat and editor of the ANC women's journal Voice of Women.",
+      "wikidata": "Q1826227",
+      "works": [
+        {
+          "id": "za_a7w1",
+          "title": "One Never Knows: An Anthology of Black South African Women Writers in Exile (editor)",
+          "year": "1989",
+          "description": "Writing by Black South African women in exile.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a8",
+      "name": "Barbara Masekela",
+      "years": "b. 1941",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Alexandra",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.1,
+        "lng": 28.1,
+        "place_id": "za_p1"
+      },
+      "bio": "Poet, educator and activist; sister of Hugh Masekela.",
+      "wikidata": "Q28861576",
+      "works": [
+        {
+          "id": "za_a8w1",
+          "title": "Poli Poli",
+          "year": "2021",
+          "description": "A memoir, praised as part of the legacy of Black women's life writing in South Africa.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a9",
+      "name": "Emma Mashinini",
+      "years": "1929–2017",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rosettenville",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.25,
+        "lng": 28.06,
+        "place_id": "za_p1"
+      },
+      "bio": "Trade unionist who fought for women's place in the labor movement.",
+      "wikidata": "Q15915487",
+      "works": [
+        {
+          "id": "za_a9w1",
+          "title": "Strikes Have Followed Me All My Life",
+          "year": "1989",
+          "description": "Her autobiography as a Black woman union leader under apartheid.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a10",
+      "name": "Kopano Matlwa",
+      "years": "b. 1985",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Pretoria",
+        "state": "",
+        "country": "South Africa",
+        "lat": -25.75,
+        "lng": 28.19,
+        "place_id": "za_p8"
+      },
+      "bio": "Writer and doctor of the \"Born Free\" generation.",
+      "wikidata": "Q4966332",
+      "works": [
+        {
+          "id": "za_a10w1",
+          "title": "Coconut",
+          "year": "2007",
+          "description": "Her debut novel on race, class and colonization, noted for its treatment of women's appearance and the politics of Black women's hair.",
+          "settings": []
+        },
+        {
+          "id": "za_a10w2",
+          "title": "Period Pain",
+          "year": "2016",
+          "description": "Her third novel.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a11",
+      "name": "Gcina Mhlophe",
+      "years": "b. 1958",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Hammarsdale area, KwaZulu-Natal",
+        "state": "",
+        "country": "South Africa",
+        "lat": -29.81,
+        "lng": 30.64,
+        "place_id": "za_p9"
+      },
+      "bio": "Storyteller, playwright and actress of Xhosa and Zulu parentage.",
+      "wikidata": "Q1496757",
+      "works": [
+        {
+          "id": "za_a11w1",
+          "title": "Have You Seen Zandile?",
+          "year": "1986",
+          "description": "An autobiographical play in which Mhlophe played Zandile.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a12",
+      "name": "Lauretta Ngcobo",
+      "years": "1931–2015",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ixopo",
+        "state": "",
+        "country": "South Africa",
+        "lat": -30.16,
+        "lng": 30.06,
+        "place_id": "za_p10"
+      },
+      "bio": "Novelist, essayist and anti-pass march leader who returned from exile.",
+      "wikidata": "Q19519681",
+      "works": [
+        {
+          "id": "za_a12w1",
+          "title": "And They Didn't Die",
+          "year": "1990",
+          "description": "The oppression of rural African women working the land under apartheid and customary law in the Bantustans.",
+          "settings": []
+        },
+        {
+          "id": "za_a12w2",
+          "title": "Prodigal Daughters (editor)",
+          "year": "2012",
+          "description": "Stories of South African women in exile.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a13",
+      "name": "Yewande Omotoso",
+      "years": "b. 1980",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Bridgetown",
+        "state": "",
+        "country": "Barbados",
+        "lat": 13.1,
+        "lng": -59.62,
+        "place_id": "za_p11"
+      },
+      "bio": "Novelist and architect born in Barbados to a Barbadian mother and Nigerian father.",
+      "wikidata": "Q29166471",
+      "works": [
+        {
+          "id": "za_a13w1",
+          "title": "The Woman Next Door",
+          "year": "2016",
+          "description": "Two feuding octogenarian women neighbors, one Black and one white, in post-apartheid South Africa.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a14",
+      "name": "Christine Qunta",
+      "years": "b. 1952",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Kimberley",
+        "state": "",
+        "country": "South Africa",
+        "lat": -28.74,
+        "lng": 24.76,
+        "place_id": "za_p12"
+      },
+      "bio": "Writer, lawyer and Black Consciousness activist.",
+      "wikidata": "Q43179700",
+      "works": [
+        {
+          "id": "za_a14w1",
+          "title": "Women in Southern Africa (editor)",
+          "year": "1987",
+          "description": "A non-fiction anthology on women in Southern Africa.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a15",
+      "name": "Joyce Sikakane",
+      "years": "b. 1943",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Orlando",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.24,
+        "lng": 27.92,
+        "place_id": "za_p1"
+      },
+      "bio": "Journalist and the first Black woman hired by the Rand Daily Mail.",
+      "wikidata": "Q42409937",
+      "works": [
+        {
+          "id": "za_a15w1",
+          "title": "A Window on Soweto",
+          "year": "1977",
+          "description": "Her autobiography of growing up and working in Soweto.",
+          "settings": [
+            {
+              "place": "Soweto",
+              "country": "South Africa",
+              "lat": -26.27,
+              "lng": 27.86,
+              "note": "",
+              "place_id": "za_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a16",
+      "name": "Miriam Tlali",
+      "years": "1933–2017",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Doornfontein",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.18,
+        "lng": 28.05,
+        "place_id": "za_p1"
+      },
+      "bio": "Novelist and co-founder of the Black publisher Skotaville.",
+      "wikidata": "Q539214",
+      "works": [
+        {
+          "id": "za_a16w1",
+          "title": "Muriel at Metropolitan (Between Two Worlds)",
+          "year": "1975",
+          "description": "The first English-language novel published by a Black South African woman; banned soon after publication.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a17",
+      "name": "Zoë Wicomb",
+      "years": "1948–2025",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Vanrhynsdorp",
+        "state": "",
+        "country": "South Africa",
+        "lat": -31.62,
+        "lng": 18.72,
+        "place_id": "za_p13"
+      },
+      "bio": "Novelist and scholar who lived in the UK from the 1970s.",
+      "wikidata": "Q227137",
+      "works": [
+        {
+          "id": "za_a17w1",
+          "title": "You Can't Get Lost in Cape Town",
+          "year": "1987",
+          "description": "Partly autobiographical linked stories of a young woman raised in a coloured community during apartheid.",
+          "settings": [
+            {
+              "place": "Cape Town",
+              "country": "South Africa",
+              "lat": -33.93,
+              "lng": 18.42,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        },
+        {
+          "id": "za_a17w2",
+          "title": "Playing in the Light",
+          "year": "2006",
+          "description": "Marion Campbell learns that her coloured parents passed for white.",
+          "settings": [
+            {
+              "place": "Cape Town",
+              "country": "South Africa",
+              "lat": -33.93,
+              "lng": 18.42,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a18",
+      "name": "Makhosazana Xaba",
+      "years": "b. 1957",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Greytown",
+        "state": "",
+        "country": "South Africa",
+        "lat": -29.07,
+        "lng": 30.58,
+        "place_id": "za_p14"
+      },
+      "bio": "Poet, short story writer and former nurse.",
+      "wikidata": "Q6739424",
+      "works": [
+        {
+          "id": "za_a18w1",
+          "title": "Our Words, Our Worlds: Writing on Black South African Women Poets, 2000–2018 (editor)",
+          "year": "",
+          "description": "Essays on Black South African women poets.",
+          "settings": []
+        },
+        {
+          "id": "za_a18w2",
+          "title": "Tongues of Their Mothers",
+          "year": "2008",
+          "description": "Her second poetry collection.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a19",
+      "name": "Mary-Anne Plaatjies van Huffel",
+      "years": "1959–2020",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Prieska",
+        "state": "Northern Cape",
+        "country": "South Africa",
+        "lat": -29.67,
+        "lng": 22.74,
+        "place_id": "za_p15"
+      },
+      "bio": "Theologian and the first Black woman made full professor in Stellenbosch University's Faculty of Theology.",
+      "wikidata": "Q18206525",
+      "works": [
+        {
+          "id": "za_a19w1",
+          "title": "The Institutionalization of Christian Women's Organisations: From Docile Recipients to Agents of Change",
+          "year": "2011",
+          "description": "An article on how women's church organisations became agents of change.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a20",
+      "name": "Lebogang Mashile",
+      "years": "b. 1979",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Pawtucket",
+        "state": "",
+        "country": "United States",
+        "lat": 41.88,
+        "lng": -71.38,
+        "place_id": "za_p16"
+      },
+      "bio": "Performance poet, born in the US to exiled South African parents.",
+      "wikidata": "Q1811184",
+      "works": [
+        {
+          "id": "za_a20w1",
+          "title": "In a Ribbon of Rhythm",
+          "year": "2005",
+          "description": "Poems on Black womanhood.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a21",
+      "name": "Cynthia Jele",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Mpumalanga",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26,
+        "lng": 30,
+        "place_id": "za_p17"
+      },
+      "bio": "Novelist who grew up in Mpumalanga.",
+      "wikidata": "Q5200088",
+      "works": [
+        {
+          "id": "za_a21w1",
+          "title": "Happiness Is a Four-Letter Word",
+          "year": "2010",
+          "description": "Four Black women friends navigate love and life in Johannesburg. Won the Commonwealth Writers' Prize for Best First Book (Africa).",
+          "settings": [
+            {
+              "place": "Johannesburg",
+              "country": "South Africa",
+              "lat": -26.2,
+              "lng": 28.04,
+              "note": "",
+              "place_id": "za_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a22",
+      "name": "Zukiswa Wanner",
+      "years": "b. 1976",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lusaka",
+        "state": "",
+        "country": "Zambia",
+        "lat": -15.42,
+        "lng": 28.28,
+        "place_id": "za_p18"
+      },
+      "bio": "Journalist, novelist and editor born in Lusaka to a South African father and Zimbabwean mother.",
+      "wikidata": "Q8075084",
+      "works": [
+        {
+          "id": "za_a22w1",
+          "title": "The Madams",
+          "year": "2006",
+          "description": "Three Black women friends in Johannesburg.",
+          "settings": [
+            {
+              "place": "Johannesburg",
+              "country": "South Africa",
+              "lat": -26.2,
+              "lng": 28.04,
+              "note": "",
+              "place_id": "za_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a23",
+      "name": "Elinor Sisulu",
+      "years": "b. 1958",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Harare",
+        "state": "",
+        "country": "Zimbabwe",
+        "lat": -17.83,
+        "lng": 31.05,
+        "place_id": "za_p19"
+      },
+      "bio": "Zimbabwean-born author and founder of the Puku Children's Literature Foundation.",
+      "wikidata": "Q11967127",
+      "works": [
+        {
+          "id": "za_a23w1",
+          "title": "The Day Gogo Went to Vote",
+          "year": "1996",
+          "description": "A girl and her great-grandmother go to vote in South Africa's 1994 election.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a24",
+      "name": "Yvette Christiansë",
+      "years": "b. 1950",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Johannesburg",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.2,
+        "lng": 28.04,
+        "place_id": "za_p1"
+      },
+      "bio": "South African-born poet and novelist who teaches at Barnard College.",
+      "wikidata": "Q8062363",
+      "works": [
+        {
+          "id": "za_a24w1",
+          "title": "Unconfessed",
+          "year": "2006",
+          "description": "Sila, an enslaved woman at the Cape, is imprisoned on Robben Island.",
+          "settings": [
+            {
+              "place": "Robben Island",
+              "country": "South Africa",
+              "lat": -33.8,
+              "lng": 18.37,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a25",
+      "name": "Nadia Davids",
+      "years": "b. 1977",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Cape Town",
+        "state": "",
+        "country": "South Africa",
+        "lat": -33.93,
+        "lng": 18.42,
+        "place_id": "za_p6"
+      },
+      "bio": "Playwright and novelist from Cape Town whose work centers Muslim Capetonian women.",
+      "wikidata": "Q6957690",
+      "works": [
+        {
+          "id": "za_a25w1",
+          "title": "An Imperfect Blessing",
+          "year": "2014",
+          "description": "A girl grows up in a Muslim family in Cape Town in 1993.",
+          "settings": [
+            {
+              "place": "Cape Town",
+              "country": "South Africa",
+              "lat": -33.93,
+              "lng": 18.42,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a26",
+      "name": "Gabeba Baderoon",
+      "years": "b. 1969",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Gqeberha",
+        "state": "",
+        "country": "South Africa",
+        "lat": -33.96,
+        "lng": 25.6,
+        "place_id": "za_p20"
+      },
+      "bio": "Poet and scholar.",
+      "wikidata": "Q4937233",
+      "works": [
+        {
+          "id": "za_a26w1",
+          "title": "The Dream in the Next Body",
+          "year": "2005",
+          "description": "Her debut poetry collection.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "za_a27",
+      "name": "Angela Makholwa",
+      "years": "b. 1976",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Johannesburg",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.2,
+        "lng": 28.04,
+        "place_id": "za_p1"
+      },
+      "bio": "One of the first Black writers of South African crime fiction.",
+      "wikidata": "Q4762493",
+      "works": [
+        {
+          "id": "za_a27w1",
+          "title": "The Black Widow Society",
+          "year": "2013",
+          "description": "A secret society of Johannesburg women arranges the killings of their abusive husbands.",
+          "settings": [
+            {
+              "place": "Johannesburg",
+              "country": "South Africa",
+              "lat": -26.2,
+              "lng": 28.04,
+              "note": "",
+              "place_id": "za_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "za_a28",
+      "name": "Mohale Mashigo",
+      "years": "b. 1983",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Soweto",
+        "state": "",
+        "country": "South Africa",
+        "lat": -26.27,
+        "lng": 27.86,
+        "place_id": "za_p1"
+      },
+      "bio": "Novelist and singer (Black Porcelain) from Soweto.",
+      "wikidata": "Q43388503",
+      "works": [
+        {
+          "id": "za_a28w1",
+          "title": "The Yearning",
+          "year": "2016",
+          "description": "A young woman in Cape Town confronts buried childhood trauma. Won the UJ Prize for debut writing.",
+          "settings": [
+            {
+              "place": "Cape Town",
+              "country": "South Africa",
+              "lat": -33.93,
+              "lng": 18.42,
+              "note": "",
+              "place_id": "za_p6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "za_p1",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.19,
+      "lng": 28.05,
+      "authors_born_here": [
+        "za_a1",
+        "za_a8",
+        "za_a9",
+        "za_a15",
+        "za_a16",
+        "za_a24",
+        "za_a27",
+        "za_a28"
+      ],
+      "books_set_here": [
+        "za_a5w1",
+        "za_a15w1",
+        "za_a21w1",
+        "za_a22w1",
+        "za_a27w1"
+      ]
+    },
+    {
+      "id": "za_p2",
+      "name": "KwaMashu",
+      "country": "South Africa",
+      "lat": -29.75,
+      "lng": 30.98,
+      "authors_born_here": [
+        "za_a2"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p3",
+      "name": "Worcester",
+      "country": "South Africa",
+      "lat": -33.65,
+      "lng": 19.44,
+      "authors_born_here": [
+        "za_a3"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p4",
+      "name": "Eastern Cape",
+      "country": "South Africa",
+      "lat": -32.82,
+      "lng": 26.99,
+      "authors_born_here": [
+        "za_a4"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p5",
+      "name": "Thaba 'Nchu",
+      "country": "South Africa",
+      "lat": -29.2,
+      "lng": 26.83,
+      "authors_born_here": [
+        "za_a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p6",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.93,
+      "lng": 18.43,
+      "authors_born_here": [
+        "za_a6",
+        "za_a25"
+      ],
+      "books_set_here": [
+        "za_a6w1",
+        "za_a17w1",
+        "za_a17w2",
+        "za_a24w1",
+        "za_a25w1",
+        "za_a28w1"
+      ]
+    },
+    {
+      "id": "za_p7",
+      "name": "Newcastle",
+      "country": "South Africa",
+      "lat": -27.75,
+      "lng": 29.93,
+      "authors_born_here": [
+        "za_a7"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p8",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.75,
+      "lng": 28.19,
+      "authors_born_here": [
+        "za_a10"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p9",
+      "name": "Hammarsdale area, KwaZulu-Natal",
+      "country": "South Africa",
+      "lat": -29.81,
+      "lng": 30.64,
+      "authors_born_here": [
+        "za_a11"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p10",
+      "name": "Ixopo",
+      "country": "South Africa",
+      "lat": -30.16,
+      "lng": 30.06,
+      "authors_born_here": [
+        "za_a12"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p11",
+      "name": "Bridgetown",
+      "country": "Barbados",
+      "lat": 13.1,
+      "lng": -59.62,
+      "authors_born_here": [
+        "za_a13"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p12",
+      "name": "Kimberley",
+      "country": "South Africa",
+      "lat": -28.74,
+      "lng": 24.76,
+      "authors_born_here": [
+        "za_a14"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p13",
+      "name": "Vanrhynsdorp",
+      "country": "South Africa",
+      "lat": -31.62,
+      "lng": 18.72,
+      "authors_born_here": [
+        "za_a17"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p14",
+      "name": "Greytown",
+      "country": "South Africa",
+      "lat": -29.07,
+      "lng": 30.58,
+      "authors_born_here": [
+        "za_a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p15",
+      "name": "Prieska",
+      "country": "South Africa",
+      "lat": -29.67,
+      "lng": 22.74,
+      "authors_born_here": [
+        "za_a19"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p16",
+      "name": "Pawtucket",
+      "country": "United States",
+      "lat": 41.88,
+      "lng": -71.38,
+      "authors_born_here": [
+        "za_a20"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p17",
+      "name": "Mpumalanga",
+      "country": "South Africa",
+      "lat": -26,
+      "lng": 30,
+      "authors_born_here": [
+        "za_a21"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p18",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.42,
+      "lng": 28.28,
+      "authors_born_here": [
+        "za_a22"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p19",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.83,
+      "lng": 31.05,
+      "authors_born_here": [
+        "za_a23"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "za_p20",
+      "name": "Gqeberha",
+      "country": "South Africa",
+      "lat": -33.96,
+      "lng": 25.6,
+      "authors_born_here": [
+        "za_a26"
+      ],
+      "books_set_here": []
+    }
+  ]
+}

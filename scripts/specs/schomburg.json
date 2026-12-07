@@ -1,0 +1,237 @@
+{
+ "file": "schomburg_19th_century.json",
+ "prefix": "sch",
+ "meta": {
+  "title": "Schomburg Center (NYPL): African American Women Writers of the 19th Century",
+  "source_url": "https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century",
+  "coverage": "The guide's alphabetical full list (42 works by 38 authors), plus its nine author-biography pages (biographies by Tonya Bolden).",
+  "selection": "Only Black women with at least one work that centers Black women or the Black woman's experience, confirmed from the Schomburg biographies or Wikipedia. People with no record or unconfirmed identity are left out entirely; writers already reviewed in earlier files are logged as excluded again if the Schomburg biographies don't change the call.",
+  "notes": "Same schema as black_women_writers.json. IDs are prefixed 'sch_'. Birthplaces from Wikidata P19/P625 or, where Wikidata has none, the place named in Wikipedia (noted in city). Setting coordinates from Wikidata P625."
+ },
+ "authors": [
+  {
+   "name": "Old Elizabeth",
+   "qid": "Q72851983",
+   "years": "c. 1766–1866",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Maryland",
+    "city": "Maryland (state; town not recorded)",
+    "country": "United States",
+    "state": "Maryland"
+   },
+   "bio": "Born enslaved in Maryland and freed at about 30, she became an itinerant Methodist preacher who never took a surname.",
+   "works": [
+    {
+     "title": "Memoir of Old Elizabeth, a Coloured Woman",
+     "year": "1863",
+     "description": "Her narrative, dictated at age 97, of slavery, separation from her family at eleven, and preaching without ordination to mixed congregations.",
+     "settings": [
+      {
+       "place": "Baltimore",
+       "country": "United States",
+       "wiki": "Baltimore",
+       "note": "where she began preaching"
+      },
+      {
+       "place": "Michigan",
+       "country": "United States",
+       "wiki": "Michigan",
+       "note": "helped found a school for Black orphans"
+      },
+      {
+       "place": "Philadelphia",
+       "country": "United States",
+       "wiki": "Philadelphia",
+       "note": "where the memoir was published"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Virginia W. Broughton",
+   "qid": "Q7934257",
+   "years": "1856–1934",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "One of Fisk's first students and a Baptist missionary whose ministry centered on Black women and their rights in the church.",
+   "works": [
+    {
+     "title": "Twenty Year's Experience of a Missionary",
+     "year": "1907",
+     "description": "Her memoir of two decades of missionary work, much of it among Black women.",
+     "settings": []
+    },
+    {
+     "title": "Women's Work, as Gleaned from the Women of the Bible",
+     "year": "1904",
+     "description": "An argument from scripture for women's equality and leadership in the church.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Mary Weston Fordham",
+   "qid": "Q6780949",
+   "years": "c. 1843–1905",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Charleston, South Carolina",
+    "city": "Charleston",
+    "country": "United States",
+    "state": "South Carolina"
+   },
+   "bio": "Poet and teacher who ran a school for Black children during the Civil War.",
+   "works": [
+    {
+     "title": "Magnolia Leaves",
+     "year": "1897",
+     "description": "Sixty-six poems on African American family life during Reconstruction, including motherhood and the deaths of her own six children.",
+     "settings": []
+    }
+   ]
+  }
+ ],
+ "duplicates_skipped": [
+  {
+   "name": "Octavia V. Rogers Albert",
+   "reason": "already listed as Octavia V. Rogers Albert in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Hallie Q. Brown",
+   "reason": "already listed as Hallie Quinn Brown in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Annie L. Burton",
+   "reason": "already listed as Annie L. Burton in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Lucy A. Delany",
+   "reason": "already listed as Lucy A. Delaney in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Alice Dunbar-Nelson",
+   "reason": "already listed as Alice Dunbar-Nelson in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Julia A.J. Foote",
+   "reason": "already listed as Julia A. J. Foote in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Frances E.W. Harper",
+   "reason": "already listed as Frances Ellen Watkins Harper in black_women_writers.json"
+  },
+  {
+   "name": "Pauline E. Hopkins",
+   "reason": "already listed as Pauline Hopkins in black_women_writers.json"
+  },
+  {
+   "name": "Harriet A. Jacobs",
+   "reason": "already listed as Harriet Jacobs in black_women_writers.json"
+  },
+  {
+   "name": "Elizabeth Keckley",
+   "reason": "already listed as Elizabeth Keckley in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Jarena Lee",
+   "reason": "already listed as Jarena Lee in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "N.F. Mosell",
+   "reason": "already listed as N. F. Mossell in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Ann Plato",
+   "reason": "already listed as Ann Plato in penn_african_american_additions.json"
+  },
+  {
+   "name": "Mary Prince",
+   "reason": "already listed as Mary Prince in black_women_writers.json"
+  },
+  {
+   "name": "Nancy Prince",
+   "reason": "already listed as Nancy Prince in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Amanda Smith",
+   "reason": "already listed as Amanda Smith in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Maria Stewart",
+   "reason": "already listed as Maria W. Stewart in black_women_writers.json"
+  },
+  {
+   "name": "Susie King Taylor",
+   "reason": "already listed as Susie King Taylor in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Sojourner Truth",
+   "reason": "already listed as Sojourner Truth in black_women_writers.json"
+  },
+  {
+   "name": "Bethany Veney",
+   "reason": "already listed as Bethany Veney in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Phillis Wheatley",
+   "reason": "already listed as Phillis Wheatley in penn_african_american_L-Z.json"
+  },
+  {
+   "name": "Hiram Mattison",
+   "title": "Louisa Picquet, the octoroon",
+   "reason": "this is Louisa Picquet's narrative (Mattison recorded it); already listed under Louisa Picquet in penn_african_american_L-Z.json"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Josephine Brown",
+   "reason": "her book is a biography of her father, William Wells Brown"
+  },
+  {
+   "name": "Josephine D. Henderson Heard",
+   "reason": "Morning Glories covers love, death, religion and race; not centered on Black women"
+  },
+  {
+   "name": "Amelia E. Johnson",
+   "reason": "her novels have white or racially indeterminate protagonists"
+  },
+  {
+   "name": "Maggie Pogue Johnson",
+   "reason": "Virginia Dreams is dialect verse on Virginia folk life; not centered on Black women"
+  },
+  {
+   "name": "H. Cordelia Ray",
+   "reason": "already excluded in penn_african_american_L-Z.json; Schomburg biography doesn't change that"
+  },
+  {
+   "name": "Frances (Frank A.) Rollin",
+   "reason": "already excluded in penn_african_american_L-Z.json; listed work is a biography of Martin Delany"
+  },
+  {
+   "name": "Effie Waller Smith",
+   "reason": "already excluded in penn_african_american_L-Z.json; Schomburg biography describes nature, love and patriotism poems"
+  },
+  {
+   "name": "Clara Ann Thompson",
+   "reason": "already excluded in penn_african_american_L-Z.json; Schomburg describes religious poems"
+  },
+  {
+   "name": "Priscilla Jane Thompson",
+   "reason": "already excluded in penn_african_american_L-Z.json; Ethiope Lays pictures 'my race' generally"
+  }
+ ],
+ "needs_review": [
+  {
+   "name": "Olivia Ward Bush-Banks",
+   "reason": "African American and Montaukett poet; Driftwood (1914) isn't described in fetched sources"
+  },
+  {
+   "name": "Eloise Bibb",
+   "reason": "Poems (1895) isn't described beyond a tribute to Alice Dunbar-Nelson"
+  }
+ ]
+}

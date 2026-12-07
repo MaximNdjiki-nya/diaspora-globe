@@ -1,0 +1,1780 @@
+{
+ "file": "penn_african_american_L-Z.json",
+ "prefix": "pennlz",
+ "meta": {
+  "title": "A Celebration of Women Writers (UPenn): African American Writers, L–Z",
+  "source_url": "https://digital.library.upenn.edu/women/_generate/AFRICAN%20AMERICAN.html",
+  "coverage": "Entries L through Z of the full page (519 entries parsed in total, from 'Aczon, Kimile' to 'Zane'; 245 entries in L–Z).",
+  "selection": "Only Black women with at least one work that centers Black women or the Black woman's experience, confirmed from the fetched Wikipedia/Wikidata pages. Memoirs by public figures count when the memoir itself is about her life as a Black woman. Non-literary figures with no such work, and writers whose fetched sources showed no such work, are in meta.excluded. People with no Wikipedia/Wikidata record, unclear identity, or unconfirmed works are in meta.needs_review.",
+  "notes": "Same schema as black_women_writers.json. IDs are prefixed 'pennlz_'. Birthplaces come from Wikidata P19/P625 unless noted in the city field; setting coordinates come from Wikidata P625 of the named place. Settings are listed only where a fetched source states them."
+ },
+ "authors": [
+  {
+   "name": "Pinkie Gordon Lane",
+   "qid": "Q7196200",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and teacher who became Louisiana's first African American poet laureate.",
+   "works": [
+    {
+     "title": "The Mystic Female",
+     "year": "1978",
+     "description": "Her second poetry collection, an inward-looking book of a woman's life that Gwendolyn Brooks nominated for the Pulitzer Prize.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jarena Lee",
+   "qid": "Q6160129",
+   "years": "1783–1864",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born free in New Jersey, she became the first woman authorized to preach in the AME Church.",
+   "works": [
+    {
+     "title": "The Life and Religious Experience of Jarena Lee",
+     "year": "1836",
+     "description": "The first autobiography published by an African American woman, recounting her call to preach and her fight to be heard as a woman in the pulpit.",
+     "settings": [
+      {
+       "place": "Philadelphia (Mother Bethel)",
+       "country": "United States",
+       "wiki": "Philadelphia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rose Leary Love",
+   "qid": "Q132485503",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Educator and children's writer from Charlotte, North Carolina.",
+   "works": [
+    {
+     "title": "Plum Thickets and Field Daisies",
+     "year": "1996 (posthumous)",
+     "description": "A memoir of growing up in Brooklyn, a Black neighborhood of Charlotte that was later razed for urban renewal.",
+     "settings": [
+      {
+       "place": "Brooklyn neighborhood, Charlotte, NC",
+       "country": "United States",
+       "wiki": "Charlotte, North Carolina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sindiwe Magona",
+   "qid": "Q3961617",
+   "region": "Africa",
+   "category": "Fiction & Life Writing",
+   "bio": "South African writer who grew up in the Gugulethu township and worked as a domestic before becoming an author.",
+   "works": [
+    {
+     "title": "To My Children's Children",
+     "year": "1990",
+     "description": "The first of her two autobiographies, about growing up Black and female under apartheid.",
+     "settings": [
+      {
+       "place": "Gugulethu, Cape Town",
+       "country": "South Africa",
+       "wiki": "Cape Town"
+      }
+     ]
+    },
+    {
+     "title": "Mother to Mother",
+     "year": "1998",
+     "description": "A novel in the voice of the mother of one of the young men who killed Amy Biehl in Cape Town, addressed to Biehl's mother.",
+     "settings": [
+      {
+       "place": "Cape Town",
+       "country": "South Africa",
+       "wiki": "Cape Town"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Victoria Earle Matthews",
+   "qid": "Q7926692",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born enslaved in Georgia, she became a journalist, settlement worker, and founder of the White Rose Mission in New York.",
+   "works": [
+    {
+     "title": "Aunt Lindy: A Story Founded on Real Life",
+     "year": "",
+     "description": "A formerly enslaved woman nursing a man injured in a town fire realizes he is her former enslaver.",
+     "settings": [
+      {
+       "place": "Fort Valley, Georgia",
+       "country": "United States",
+       "wiki": "Fort Valley, Georgia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Patricia C. McKissack",
+   "qid": "Q7145736",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Children's author of more than 100 books on African American history.",
+   "works": [
+    {
+     "title": "A Picture of Freedom: The Diary of Clotee, a Slave Girl",
+     "year": "",
+     "description": "A Dear America novel in the form of a diary kept by an enslaved girl who secretly learns to read.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Terry McMillan",
+   "qid": "Q535856",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Novelist known for portraying the lives, friendships, and relationships of African American women.",
+   "works": [
+    {
+     "title": "Waiting to Exhale",
+     "year": "1992",
+     "description": "Her breakout third novel, part of the work credited with bringing the inner lives of successful, single Black women professionals into popular fiction.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "May Miller",
+   "qid": "Q6796559",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "The most widely published woman playwright of the Harlem Renaissance, and later a poet.",
+   "works": [
+    {
+     "title": "Harriet Tubman (historical play)",
+     "year": "",
+     "description": "One of her historical dramas about Black women freedom fighters; she also wrote one about Sojourner Truth.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Anne Moody",
+   "qid": "Q4768659",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Civil rights activist with the NAACP, CORE, and SNCC.",
+   "works": [
+    {
+     "title": "Coming of Age in Mississippi",
+     "year": "1968",
+     "description": "A memoir of growing up poor and Black in rural Mississippi and joining the civil rights movement as a student at Tougaloo College.",
+     "settings": [
+      {
+       "place": "Centreville, Mississippi",
+       "country": "United States",
+       "wiki": "Centreville, Mississippi"
+      },
+      {
+       "place": "Tougaloo College",
+       "country": "United States",
+       "wiki": "Tougaloo College"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lisa C. Moore",
+   "qid": "Q134705292",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "wiki": "New Orleans",
+    "city": "New Orleans",
+    "country": "United States",
+    "state": "Louisiana"
+   },
+   "bio": "Editor and founder of RedBone Press, which published Black LGBTQ writers.",
+   "works": [
+    {
+     "title": "Does Your Mama Know? An Anthology of Black Lesbian Coming Out Stories (editor)",
+     "year": "1997",
+     "description": "A collection of Black lesbians' coming-out stories that won two Lambda Literary Awards.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Lizelia Augusta Jenkins Moorer",
+   "qid": "Q23541082",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and teacher in Orangeburg, South Carolina.",
+   "works": [
+    {
+     "title": "Prejudice Unveiled, and Other Poems",
+     "year": "1907",
+     "description": "Poems attacking lynching, debt peonage, Jim Crow, and the rape of Black women by white men.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Thylias Moss",
+   "qid": "Q3990983",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, playwright, and MacArthur Fellow.",
+   "works": [
+    {
+     "title": "Tale of a Sky-Blue Dress",
+     "year": "1998",
+     "description": "Her memoir of childhood.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "N. F. Mossell",
+   "qid": "Q5553286",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Journalist and women's editor of The New York Age who championed Black newspapers.",
+   "works": [
+    {
+     "title": "The Work of the Afro-American Woman",
+     "year": "1894",
+     "description": "Essays and poems documenting Black women's achievements across many fields.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Constance Baker Motley",
+   "qid": "Q1127623",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Civil rights lawyer who drafted the original complaint in Brown v. Board of Education and became a federal judge.",
+   "works": [
+    {
+     "title": "Equal Justice Under Law: An Autobiography",
+     "year": "1998",
+     "description": "Her account of her life and her legal work in the civil rights movement.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Cherry Muhanji",
+   "qid": "Q13563130",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Detroit",
+    "city": "Detroit",
+    "country": "United States",
+    "state": "Michigan"
+   },
+   "bio": "Pen name of Jeannette Delaine Washington, a Detroit-born novelist.",
+   "works": [
+    {
+     "title": "Her",
+     "year": "1990",
+     "description": "A novel about the relationships within a community of Black women in Detroit. Won a Lambda Literary Award.",
+     "settings": [
+      {
+       "place": "Detroit",
+       "country": "United States",
+       "wiki": "Detroit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barbara Neely",
+   "qid": "Q4859184",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Mystery novelist and activist for women of color.",
+   "works": [
+    {
+     "title": "Blanche on the Lam",
+     "year": "1992",
+     "description": "Introduces Blanche White, a middle-aged Black domestic worker and amateur detective who sees what her employers miss.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jill Nelson",
+   "qid": "Q13563184",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Washington, D.C.",
+    "city": "Washington, D.C. (worked there; birthplace not in Wikidata)",
+    "country": "United States"
+   },
+   "bio": "Journalist and novelist who taught journalism at City College of New York.",
+   "works": [
+    {
+     "title": "Volunteer Slavery: My Authentic Negro Experience",
+     "year": "1993",
+     "description": "A memoir of her years as a Black woman journalist at The Washington Post. Won an American Book Award.",
+     "settings": [
+      {
+       "place": "Washington, D.C.",
+       "country": "United States",
+       "wiki": "Washington, D.C."
+      }
+     ]
+    },
+    {
+     "title": "Straight, No Chaser: How I Became a Grown-Up Black Woman",
+     "year": "1997",
+     "description": "An autobiographical book about the role models available to Black women.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Nichelle Nichols",
+   "qid": "Q254038",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Actress whose role as Uhura on Star Trek was groundbreaking for Black women on television.",
+   "works": [
+    {
+     "title": "Beyond Uhura: Star Trek and Other Memories",
+     "year": "1994",
+     "description": "Her autobiography, including the racist backlash she faced for the role.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Phyllis Ntantala",
+   "qid": "Q27576459",
+   "region": "Africa",
+   "category": "Fiction & Life Writing",
+   "bio": "South African activist and writer who wrote about the African women whose stories went untold.",
+   "works": [
+    {
+     "title": "A Life's Mosaic: The Autobiography of Phyllis Ntantala",
+     "year": "",
+     "description": "Her autobiography of a life in the anti-apartheid struggle and exile.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Elizabeth Nunez",
+   "qid": "Q5363271",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Trinidadian American novelist and professor at Hunter College.",
+   "works": [
+    {
+     "title": "Anna In-Between",
+     "year": "2009",
+     "description": "Anna, settled in Manhattan, is pulled between her adopted life and her Caribbean home, and confronts how race shapes both.",
+     "settings": [
+      {
+       "place": "Manhattan",
+       "country": "United States",
+       "wiki": "Manhattan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Terry A. O'Neal",
+   "qid": "Q100312925",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "French Camp, California",
+    "city": "French Camp (raised in Stockton)",
+    "country": "United States",
+    "state": "California"
+   },
+   "bio": "Poet and novelist from Stockton, California.",
+   "works": [
+    {
+     "title": "Sweet Lavender",
+     "year": "2003",
+     "description": "A coming-of-age novel about a young girl forced to grow up too fast after her father leaves.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jackie Ormes",
+   "qid": "Q3157401",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "The first African American woman cartoonist, who began as a proofreader at the Pittsburgh Courier.",
+   "works": [
+    {
+     "title": "Torchy Brown in Dixie to Harlem",
+     "year": "1937",
+     "description": "Her first comic strip, following Torchy Brown from the South to Harlem, in the Pittsburgh Courier.",
+     "settings": [
+      {
+       "place": "Harlem, NYC",
+       "country": "United States",
+       "wiki": "Harlem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pat Parker",
+   "qid": "Q7143899",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and activist whose work drew on her life as a Black lesbian feminist.",
+   "works": [
+    {
+     "title": "Movement in Black",
+     "year": "1978",
+     "description": "Her best-known collection, on Black women's lives and resistance.",
+     "settings": []
+    },
+    {
+     "title": "Womanslaughter",
+     "year": "1978",
+     "description": "An autobiographical poem written after the murder of her sister.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Rosa Parks",
+   "qid": "Q41921",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Civil rights activist whose 1955 refusal to give up her bus seat sparked the Montgomery bus boycott.",
+   "works": [
+    {
+     "title": "Rosa Parks: My Story",
+     "year": "1992",
+     "description": "Her autobiography.",
+     "settings": [
+      {
+       "place": "Montgomery, Alabama",
+       "country": "United States",
+       "wiki": "Montgomery, Alabama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Suzan-Lori Parks",
+   "qid": "Q511432",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Playwright and the first African American woman to win the Pulitzer Prize for Drama.",
+   "works": [
+    {
+     "title": "Venus",
+     "year": "1996",
+     "description": "A play about Sarah Baartman, the Khoekhoe woman exhibited in freak shows in London and Paris.",
+     "settings": [
+      {
+       "place": "South Africa",
+       "country": "South Africa",
+       "wiki": "South Africa"
+      },
+      {
+       "place": "London",
+       "country": "United Kingdom",
+       "wiki": "London"
+      },
+      {
+       "place": "Paris",
+       "country": "France",
+       "wiki": "Paris"
+      }
+     ]
+    },
+    {
+     "title": "In the Blood",
+     "year": "1999",
+     "description": "A reworking of The Scarlet Letter around Hester, a poor mother.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Louisa Picquet",
+   "qid": "Q6688548",
+   "years": "c. 1829–1896",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born enslaved in South Carolina, she later raised money to buy her mother's freedom.",
+   "works": [
+    {
+     "title": "Louisa Picquet, the Octoroon: or, Inside Views of Southern Domestic Life",
+     "year": "1861",
+     "description": "Her narrative, recorded by Hiram Mattison, about sexual violence, colorism, and being sold away from her mother.",
+     "settings": [
+      {
+       "place": "Mobile, Alabama",
+       "country": "United States",
+       "wiki": "Mobile, Alabama"
+      },
+      {
+       "place": "New Orleans",
+       "country": "United States",
+       "wiki": "New Orleans"
+      },
+      {
+       "place": "Cincinnati",
+       "country": "United States",
+       "wiki": "Cincinnati"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eliza Potter",
+   "qid": "Q5362183",
+   "years": "c. 1820–1893",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Free Black hairdresser and writer based in Cincinnati.",
+   "works": [
+    {
+     "title": "A Hairdresser's Experience in High Life",
+     "year": "1859",
+     "description": "Her autobiography as a mixed-race beautician serving wealthy white women, with sketches of society in several cities.",
+     "settings": [
+      {
+       "place": "Cincinnati",
+       "country": "United States",
+       "wiki": "Cincinnati"
+      },
+      {
+       "place": "Saratoga Springs, NY",
+       "country": "United States",
+       "wiki": "Saratoga Springs, New York"
+      },
+      {
+       "place": "Paris",
+       "country": "France",
+       "wiki": "Paris"
+      },
+      {
+       "place": "London",
+       "country": "United Kingdom",
+       "wiki": "London"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nancy Prince",
+   "qid": "Q6962698",
+   "years": "1799–c. 1859",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born free in Newburyport, Massachusetts, she lived at the Russian imperial court and later worked in Jamaica.",
+   "works": [
+    {
+     "title": "A Narrative of the Life and Travels of Mrs. Nancy Prince",
+     "year": "1850",
+     "description": "Her autobiography of travels to Russia and Jamaica.",
+     "settings": [
+      {
+       "place": "Russia",
+       "country": "Russia",
+       "wiki": "Saint Petersburg",
+       "note": "imperial court"
+      },
+      {
+       "place": "Jamaica",
+       "country": "Jamaica",
+       "wiki": "Jamaica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sarah Forten Purvis",
+   "qid": "Q61834412",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and co-founder of the Philadelphia Female Anti-Slavery Society.",
+   "works": [
+    {
+     "title": "“An Appeal to Woman”",
+     "year": "1837",
+     "description": "A poem urging women to oppose slavery, one of many she published in The Liberator on motherhood and daughterhood under slavery.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Kym Ragusa",
+   "qid": "Q46972918",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Writer and documentary filmmaker of African American and Italian American heritage.",
+   "works": [
+    {
+     "title": "The Skin Between Us: A Memoir of Race, Beauty, and Belonging",
+     "year": "",
+     "description": "A memoir of growing up between her Black grandparents in Harlem and her Italian American grandparents in New Jersey.",
+     "settings": [
+      {
+       "place": "Harlem, NYC",
+       "country": "United States",
+       "wiki": "Harlem"
+      },
+      {
+       "place": "Maplewood, NJ",
+       "country": "United States",
+       "wiki": "Maplewood, New Jersey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nancy Rawles",
+   "qid": "Q6962929",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Los Angeles",
+    "city": "Los Angeles (grew up there; birthplace unconfirmed)",
+    "country": "United States",
+    "state": "California"
+   },
+   "bio": "Playwright and novelist who grew up in Los Angeles and lives in Seattle.",
+   "works": [
+    {
+     "title": "My Jim",
+     "year": "2005",
+     "description": "The story of Sadie Watson, imagined wife of the enslaved man Jim from Huckleberry Finn.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Faith Ringgold",
+   "qid": "Q5431220",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Harlem",
+    "city": "Harlem, New York City",
+    "country": "United States",
+    "state": "New York"
+   },
+   "bio": "Painter, author, and activist best known for her narrative story quilts.",
+   "works": [
+    {
+     "title": "Tar Beach",
+     "year": "1991",
+     "description": "Her first children's book, based on her story quilt of the same name. A Caldecott Honor book.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Carolyn M. Rodgers",
+   "qid": "Q5045451",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Chicago poet and co-founder of Third World Press.",
+   "works": [
+    {
+     "title": "How I Got Ovah",
+     "year": "",
+     "description": "Autobiographical poems that push back against expectations of a 'softer' new Black womanhood.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Loretta Ross",
+   "qid": "Q50361895",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Academic, activist, and MacArthur Fellow who helped define reproductive justice.",
+   "works": [
+    {
+     "title": "Undivided Rights: Women of Color Organizing for Reproductive Justice",
+     "year": "2004",
+     "description": "A co-authored history of women of color organizing for reproductive justice.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Wilma Rudolph",
+   "qid": "Q31083",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Olympic sprinter who overcame childhood polio to win three gold medals in 1960.",
+   "works": [
+    {
+     "title": "Wilma: The Story of Wilma Rudolph",
+     "year": "1977",
+     "description": "Her autobiography, adapted that year as a TV film.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Josephine St. Pierre Ruffin",
+   "qid": "Q6288450",
+   "years": "1842–1924",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "wiki": "Boston",
+    "city": "Boston",
+    "country": "United States",
+    "state": "Massachusetts"
+   },
+   "bio": "Publisher, journalist, and suffragist from Boston.",
+   "works": [
+    {
+     "title": "The Woman's Era",
+     "year": "",
+     "description": "The first national newspaper published by and for African American women, which she founded.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Sonia Sanchez",
+   "qid": "Q3307926",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and leading figure of the Black Arts Movement.",
+   "works": [
+    {
+     "title": "A Blues Book for Blue Black Magical Women",
+     "year": "1974",
+     "description": "A collection written during her time in the Nation of Islam, which she left over its views on women's rights.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Danzy Senna",
+   "qid": "Q5221478",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "country": "United States",
+    "state": "Massachusetts"
+   },
+   "bio": "Novelist and essayist on race, gender, and American identity.",
+   "works": [
+    {
+     "title": "Caucasia",
+     "year": "1998",
+     "description": "Birdie Lee, a biracial girl, is separated from her sister and lives under a white identity with her mother in the 1970s.",
+     "settings": [
+      {
+       "place": "Boston",
+       "country": "United States",
+       "wiki": "Boston"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Assata Shakur",
+   "qid": "Q467961",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Black Panther and Black Liberation Army member who lived in exile in Cuba from 1984.",
+   "works": [
+    {
+     "title": "Assata: An Autobiography",
+     "year": "1988",
+     "description": "Her autobiography, written in Cuba after she was granted asylum.",
+     "settings": [
+      {
+       "place": "Cuba",
+       "country": "Cuba",
+       "wiki": "Cuba",
+       "note": "where it was written"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nina Simone",
+   "qid": "Q174957",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Singer, pianist, and civil rights activist.",
+   "works": [
+    {
+     "title": "I Put a Spell on You: The Autobiography of Nina Simone",
+     "year": "1992",
+     "description": "Her autobiography, written with Stephen Cleary.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Amanda Smith",
+   "qid": "Q4739765",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born enslaved, she became an international Methodist evangelist and founded an orphanage for Black children.",
+   "works": [
+    {
+     "title": "An Autobiography: The Story of the Lord's Dealings with Mrs. Amanda Smith, the Colored Evangelist",
+     "year": "1893",
+     "description": "Her life from slavery to preaching in England and India.",
+     "settings": [
+      {
+       "place": "England",
+       "country": "United Kingdom",
+       "wiki": "London"
+      },
+      {
+       "place": "India",
+       "country": "India",
+       "wiki": "India"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sister Souljah",
+   "qid": "Q3168992",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Author, activist, and rapper (born Lisa Williamson).",
+   "works": [
+    {
+     "title": "No Disrespect",
+     "year": "1994",
+     "description": "A memoir of growing up poor in the Bronx.",
+     "settings": []
+    },
+    {
+     "title": "The Coldest Winter Ever",
+     "year": "1999",
+     "description": "Winter Santiaga, the teenage daughter of a Brooklyn drug kingpin, loses everything when he falls.",
+     "settings": [
+      {
+       "place": "Brooklyn",
+       "country": "United States",
+       "wiki": "Brooklyn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eulalie Spence",
+   "qid": "Q13563131",
+   "years": "1894–1981",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "city": "Nevis",
+    "country": "Saint Kitts and Nevis"
+   },
+   "bio": "Playwright and teacher from the British West Indies, active in the Harlem Renaissance.",
+   "works": [
+    {
+     "title": "Undertow",
+     "year": "1929",
+     "description": "A drama about a woman who returns to Harlem from the South to reclaim the man she loves from his wife.",
+     "settings": [
+      {
+       "place": "Harlem, NYC",
+       "country": "United States",
+       "wiki": "Harlem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rosetta Douglass Sprague",
+   "qid": "Q29558876",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Teacher, founding member of the National Association of Colored Women, and daughter of Frederick and Anna Murray Douglass.",
+   "works": [
+    {
+     "title": "My Mother As I Recall Her",
+     "year": "1900",
+     "description": "A memoir of her mother, Anna Murray Douglass.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Sara G. Stanley",
+   "qid": "Q55720957",
+   "years": "1837–1918",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Abolitionist and missionary teacher educated at Oberlin.",
+   "works": [
+    {
+     "title": "Address of the Ladies' Anti-Slavery Society of Delaware, Ohio",
+     "year": "1856",
+     "description": "A speech written for the Black women of the Delaware Ladies' Antislavery Society and read to the State Convention of Colored Men.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Lucy Stanton",
+   "qid": "Q16043580",
+   "years": "1831–1910",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "city": "Ohio (Wikidata gives the state only)",
+    "country": "United States",
+    "state": "Ohio"
+   },
+   "bio": "The first African American woman to complete a four-year college course, at Oberlin in 1850.",
+   "works": [
+    {
+     "title": "“A Plea for the Oppressed”",
+     "year": "1850",
+     "description": "Her Oberlin graduation speech, urging women in particular to imagine themselves enslaved and join the abolitionist cause.",
+     "settings": [
+      {
+       "place": "Oberlin, Ohio",
+       "country": "United States",
+       "wiki": "Oberlin, Ohio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mabel Keaton Staupers",
+   "qid": "Q6721463",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "country": "Barbados"
+   },
+   "bio": "Barbadian-born nurse who led the fight to desegregate American nursing.",
+   "works": [
+    {
+     "title": "No Time for Prejudice: A Story of the Integration of Negroes in Nursing in the United States",
+     "year": "1961",
+     "description": "A history of Black nurses' struggle to desegregate the profession.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Belinda Sutton",
+   "qid": "Q43388384",
+   "years": "c. 1713–?",
+   "region": "Africa",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "wiki": "Ghana",
+    "city": "West Africa (present-day Ghana)",
+    "country": "Ghana"
+   },
+   "bio": "Born in West Africa and enslaved by the Royall family in Medford, Massachusetts.",
+   "works": [
+    {
+     "title": "Belinda's Petition",
+     "year": "1783",
+     "description": "Her petition to the Massachusetts legislature for a pension from her former enslaver's estate, reprinted in 1787 with her authorship credited.",
+     "settings": [
+      {
+       "place": "Medford, Massachusetts (Royall House)",
+       "country": "United States",
+       "wiki": "Medford, Massachusetts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lalita Tademy",
+   "qid": "Q21099859",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Berkeley, California",
+    "city": "Berkeley",
+    "country": "United States",
+    "state": "California"
+   },
+   "bio": "Former Sun Microsystems executive who turned to novels after researching her family history.",
+   "works": [
+    {
+     "title": "Cane River",
+     "year": "2001",
+     "description": "A family saga beginning with her ancestor Elizabeth, enslaved by a Creole family, and the generations of women after her.",
+     "settings": [
+      {
+       "place": "Cane River, Louisiana",
+       "country": "United States",
+       "wiki": "Natchitoches Parish, Louisiana",
+       "note": "Cane River region"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ellen Tarry",
+   "qid": "Q5365031",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Journalist and author of the first African American picture book.",
+   "works": [
+    {
+     "title": "The Third Door: The Autobiography of an American Negro Woman",
+     "year": "1955",
+     "description": "Her life in the South, her move to New York, and a drive from Harlem to Birmingham after the 1954 desegregation ruling.",
+     "settings": [
+      {
+       "place": "Harlem, NYC",
+       "country": "United States",
+       "wiki": "Harlem"
+      },
+      {
+       "place": "Birmingham, Alabama",
+       "country": "United States",
+       "wiki": "Birmingham, Alabama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mildred D. Taylor",
+   "qid": "Q6850960",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Newbery Medal-winning author of the Logan family novels.",
+   "works": [
+    {
+     "title": "Roll of Thunder, Hear My Cry",
+     "year": "1976",
+     "description": "Nine-year-old Cassie Logan faces Jim Crow racism as her family fights to keep its land in 1930s Mississippi.",
+     "settings": [
+      {
+       "place": "Mississippi",
+       "country": "United States",
+       "wiki": "Mississippi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Susie King Taylor",
+   "qid": "Q14954671",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born enslaved in Georgia, she was the first African American nurse of the Civil War and later ran freedmen's schools.",
+   "works": [
+    {
+     "title": "Reminiscences of My Life in Camp with the 33d United States Colored Troops",
+     "year": "1902",
+     "description": "Her memoir of serving as a nurse and teacher with a Black regiment during the Civil War.",
+     "settings": [
+      {
+       "place": "Savannah, Georgia",
+       "country": "United States",
+       "wiki": "Savannah, Georgia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mary Church Terrell",
+   "qid": "Q3296160",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Civil rights activist, suffragist, and one of the first African American women to earn a college degree.",
+   "works": [
+    {
+     "title": "A Colored Woman in a White World",
+     "year": "1940",
+     "description": "Her autobiography of facing racism as an educated Black woman, from Oberlin to Washington, DC.",
+     "settings": [
+      {
+       "place": "Oberlin, Ohio",
+       "country": "United States",
+       "wiki": "Oberlin, Ohio"
+      },
+      {
+       "place": "Washington, DC",
+       "country": "United States",
+       "wiki": "Washington, D.C."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Joyce Carol Thomas",
+   "qid": "Q15457424",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, playwright, and children's author from Ponca City, Oklahoma.",
+   "works": [
+    {
+     "title": "Marked by Fire",
+     "year": "1982",
+     "description": "Abyssinia 'Abby' Jackson grows up in Oklahoma after her home is destroyed by a tornado and fire. Co-winner of the National Book Award.",
+     "settings": [
+      {
+       "place": "Oklahoma",
+       "country": "United States",
+       "wiki": "Oklahoma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Era Bell Thompson",
+   "qid": "Q5384773",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Writer and longtime editor at Ebony.",
+   "works": [
+    {
+     "title": "American Daughter",
+     "year": "1946",
+     "description": "Her autobiography.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Sue Bailey Thurman",
+   "qid": "Q7634004",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Author, historian, and activist who founded the first publication of the National Council of Negro Women.",
+   "works": [
+    {
+     "title": "Aframerican Women's Journal (founding editor)",
+     "year": "1940",
+     "description": "The National Council of Negro Women's first journal, which she founded and edited until 1944.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Katherine Davis Chapman Tillman",
+   "qid": "Q28739915",
+   "years": "1870–1923",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, novelist, and playwright in the Black church press.",
+   "works": [
+    {
+     "title": "Beryl Weston's Ambition: The Story of an Afro-American Girl's Life",
+     "year": "1893",
+     "description": "A novella about a young Black woman's ambitions.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Bethany Veney",
+   "qid": "Q4897788",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Born enslaved near Luray, Virginia, she was freed after being brought to Providence, Rhode Island.",
+   "works": [
+    {
+     "title": "The Narrative of Bethany Veney, A Slave Woman",
+     "year": "1889",
+     "description": "Her slave narrative of faith and endurance through enslavement in Virginia and freedom in New England.",
+     "settings": [
+      {
+       "place": "Luray, Virginia",
+       "country": "United States",
+       "wiki": "Luray, Virginia"
+      },
+      {
+       "place": "Providence, Rhode Island",
+       "country": "United States",
+       "wiki": "Providence, Rhode Island"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Margaret Walker",
+   "qid": "Q1236772",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and novelist of the Chicago Black Renaissance, the first Black woman to win a national writing prize.",
+   "works": [
+    {
+     "title": "Jubilee",
+     "year": "1966",
+     "description": "A historical novel following a biracial enslaved protagonist in Georgia and Alabama before, during, and after the Civil War.",
+     "settings": [
+      {
+       "place": "Georgia",
+       "country": "United States",
+       "wiki": "Georgia (U.S. state)"
+      },
+      {
+       "place": "Alabama",
+       "country": "United States",
+       "wiki": "Alabama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rebecca Walker",
+   "qid": "Q468676",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Writer and feminist who coined the term 'third wave' feminism.",
+   "works": [
+    {
+     "title": "Black, White, and Jewish: Autobiography of a Shifting Self",
+     "year": "2001",
+     "description": "A memoir of moving between her divorced parents' Black and Jewish worlds as a child.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Michele Wallace",
+   "qid": "Q1931121",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "wiki": "Harlem",
+    "city": "Harlem, New York City",
+    "country": "United States",
+    "state": "New York"
+   },
+   "bio": "Black feminist author and cultural critic, daughter of Faith Ringgold.",
+   "works": [
+    {
+     "title": "Black Macho and the Myth of the Superwoman",
+     "year": "1979",
+     "description": "A critique of sexism in the Black community and in 1960s Black nationalism.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Ethel Waters",
+   "qid": "Q242725",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Blues and jazz singer and actress.",
+   "works": [
+    {
+     "title": "His Eye Is on the Sparrow",
+     "year": "1951",
+     "description": "Her first autobiography, written with Charles Samuels.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Faye Wattleton",
+   "qid": "Q2091218",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Reproductive rights activist and the first African American president of Planned Parenthood.",
+   "works": [
+    {
+     "title": "Life on the Line",
+     "year": "1996",
+     "description": "Her autobiography and account of the fight for reproductive rights.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Phillis Wheatley",
+   "qid": "Q257911",
+   "years": "c. 1753–1784",
+   "region": "Africa",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "city": "West Africa (Senegal per Wikidata)",
+    "country": "Senegal"
+   },
+   "bio": "Kidnapped from West Africa as a child and enslaved in Boston, she became the first African American to publish a book of poetry.",
+   "works": [
+    {
+     "title": "Poems on Various Subjects, Religious and Moral",
+     "year": "1773",
+     "description": "Her landmark collection, published in London after she traveled there.",
+     "settings": [
+      {
+       "place": "Boston",
+       "country": "United States",
+       "wiki": "Boston"
+      },
+      {
+       "place": "London",
+       "country": "United Kingdom",
+       "wiki": "London"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crystal Wilkinson",
+   "qid": "Q5191401",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Affrilachian writer raised on her grandparents' farm in Kentucky.",
+   "works": [
+    {
+     "title": "Blackberries, Blackberries",
+     "year": "2000",
+     "description": "Short stories rooted in the rural Black Kentucky community where she grew up.",
+     "settings": [
+      {
+       "place": "Indian Creek, near Middleburg, Kentucky",
+       "country": "United States",
+       "wiki": "Middleburg, Kentucky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fannie Barrier Williams",
+   "qid": "Q5433943",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "bio": "Educator and activist, the first Black woman admitted to the Chicago Woman's Club.",
+   "works": [
+    {
+     "title": "“Club Movement Among Negro Women”",
+     "year": "1902",
+     "description": "An essay on the rise of Black women's clubs.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Patricia J. Williams",
+   "qid": "Q7145651",
+   "region": "North America",
+   "category": "Essays & Theory",
+   "birthplace": {
+    "country": "United States",
+    "state": "Massachusetts"
+   },
+   "bio": "Legal scholar of critical race theory and Nation columnist.",
+   "works": [
+    {
+     "title": "The Alchemy of Race and Rights: A Diary of a Law Professor",
+     "year": "1991",
+     "description": "Essays in diary form on race and law from her position as a Black woman law professor.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Sherley Anne Williams",
+   "qid": "Q7495068",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, novelist, and professor.",
+   "works": [
+    {
+     "title": "Dessa Rose",
+     "year": "1986",
+     "description": "A neo-slave narrative following the growth of its enslaved heroine, Dessa Rose.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jan Willis",
+   "qid": "Q6150210",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Docena, Alabama",
+    "city": "Docena",
+    "country": "United States",
+    "state": "Alabama"
+   },
+   "bio": "Professor of religion at Wesleyan University and writer on Tibetan Buddhism, raised in a mining camp near Birmingham.",
+   "works": [
+    {
+     "title": "Dreaming Me: An African American Woman's Spiritual Journey",
+     "year": "",
+     "description": "Her memoir of her spiritual path.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jacqueline Woodson",
+   "qid": "Q6120237",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Children's and young adult author and former Young People's Poet Laureate.",
+   "works": [
+    {
+     "title": "Brown Girl Dreaming",
+     "year": "2014",
+     "description": "A memoir in verse of growing up as a Black girl in the 1960s.",
+     "settings": [
+      {
+       "place": "Greenville, South Carolina",
+       "country": "United States",
+       "wiki": "Greenville, South Carolina"
+      },
+      {
+       "place": "Brooklyn",
+       "country": "United States",
+       "wiki": "Brooklyn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shay Youngblood",
+   "qid": "Q7491634",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Playwright and novelist whose work centers generations of African American women.",
+   "works": [
+    {
+     "title": "Shakin' the Mess Outta Misery",
+     "year": "1988",
+     "description": "A play about a community of Black women who raise a young woman named Daughter with their wisdom and stories.",
+     "settings": []
+    },
+    {
+     "title": "Black Girl in Paris",
+     "year": "2000",
+     "description": "Eden Daniels, a young Black American who wants to be a writer, escapes to Paris in the 1980s.",
+     "settings": [
+      {
+       "place": "Paris",
+       "country": "France",
+       "wiki": "Paris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zane",
+   "qid": "Q8066091",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "wiki": "Washington, D.C.",
+    "city": "Washington, D.C.",
+    "country": "United States"
+   },
+   "bio": "Author of urban erotica (born Kristina Laferne Roberts), raised in Washington and Silver Spring, Maryland.",
+   "works": [
+    {
+     "title": "Addicted",
+     "year": "",
+     "description": "Her best-known novel, part of a body of erotica that gives Black women characters room to explore desire.",
+     "settings": []
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Edna Lewis",
+   "reason": "chef and cookbook author; no work centering Black women in fetched sources"
+  },
+  {
+   "name": "Effa Manley",
+   "reason": "sports executive; no such work"
+  },
+  {
+   "name": "Gertrude Parthenia McBrown",
+   "reason": "works found are children's poems and plays about Frederick Douglass and Paul Laurence Dunbar"
+  },
+  {
+   "name": "Ruth Ella Moore",
+   "reason": "scientist (bacteriologist); no such work"
+  },
+  {
+   "name": "Brenda Ray Moryck",
+   "reason": "no named work in fetched sources"
+  },
+  {
+   "name": "Beatrice M. Murphy",
+   "reason": "anthologies of Black poets in general, not centered on Black women"
+  },
+  {
+   "name": "Effie Lee Newsome",
+   "reason": "children's poetry; no work centering Black women found"
+  },
+  {
+   "name": "Lucy E. Parsons",
+   "reason": "listed works concern the Haymarket anarchists; not centered on Black women"
+  },
+  {
+   "name": "Susan Paul",
+   "reason": "her book is a memoir of a Black boy, James Jackson"
+  },
+  {
+   "name": "Ethel L. Payne",
+   "reason": "journalist; no book-length work centering Black women in fetched sources"
+  },
+  {
+   "name": "Leila Amos Pendleton",
+   "reason": "works found are general histories and a Frederick Douglass narrative"
+  },
+  {
+   "name": "Achebe Powell",
+   "reason": "activist; no literary work in fetched sources"
+  },
+  {
+   "name": "Lucy Terry Prince",
+   "reason": "her poem 'Bars Fight' is about an attack on white settlers"
+  },
+  {
+   "name": "Inez Beverly Prosser",
+   "reason": "psychologist; no such work"
+  },
+  {
+   "name": "Virginia Estelle Randolph",
+   "reason": "educator; no such work"
+  },
+  {
+   "name": "H. Cordelia Ray",
+   "reason": "sonnets on Milton, Shakespeare and others; no work centering Black women found"
+  },
+  {
+   "name": "Florida Ruffin Ridley",
+   "reason": "her named work (The Woman's Era) is credited to Josephine St. Pierre Ruffin, its founder; her short stories are unnamed in sources"
+  },
+  {
+   "name": "Eslanda Goode Robeson",
+   "reason": "works found are a biography of her husband and an African travel book"
+  },
+  {
+   "name": "Frank A. Rollin (Frances Rollin Whipper)",
+   "reason": "listed work is a biography of Martin R. Delany"
+  },
+  {
+   "name": "Ursula Rucker",
+   "reason": "spoken-word recording artist; no published book in fetched sources"
+  },
+  {
+   "name": "Malinda Russell",
+   "reason": "cookbook author"
+  },
+  {
+   "name": "Betty Shabazz",
+   "reason": "educator and activist; no authored work"
+  },
+  {
+   "name": "Effie Waller Smith",
+   "reason": "Appalachian poetry; no work centering Black women found"
+  },
+  {
+   "name": "Mary Burnett Talbert",
+   "reason": "orator and activist; no authored work"
+  },
+  {
+   "name": "Mary Magdalena Lewis Tate",
+   "reason": "evangelist; no such work"
+  },
+  {
+   "name": "Ruth Carol Taylor",
+   "reason": "flight attendant; no such work"
+  },
+  {
+   "name": "Clara Ann Thompson",
+   "reason": "poetry on racial themes; no work centering Black women found"
+  },
+  {
+   "name": "Priscilla Jane Thompson",
+   "reason": "dialect poetry; no work centering Black women found"
+  },
+  {
+   "name": "Harriet Tubman",
+   "reason": "did not author a work herself"
+  },
+  {
+   "name": "Martha M. Vertreace",
+   "reason": "work found centers Elizabeth Duncan, a white governor's wife"
+  },
+  {
+   "name": "Madam C. J. Walker",
+   "reason": "entrepreneur; no authored work"
+  },
+  {
+   "name": "Margaret James Murray Washington",
+   "reason": "listed works are about race progress and Tuskegee"
+  },
+  {
+   "name": "Frances Cress Welsing",
+   "reason": "psychiatrist; work promotes a pseudoscientific theory and does not center Black women"
+  },
+  {
+   "name": "Dorothy Porter Wesley",
+   "reason": "librarian; listed works are a biography and a thesis bibliography"
+  },
+  {
+   "name": "Ionia Rollin Whipper",
+   "reason": "physician; no such work"
+  },
+  {
+   "name": "Bernice Love Wiggins",
+   "reason": "dialect poetry; no work centering Black women found"
+  },
+  {
+   "name": "Laura E. Wilkes",
+   "reason": "military history"
+  },
+  {
+   "name": "Oprah Winfrey",
+   "reason": "media figure; works listed on Wikidata are TV shows and films"
+  },
+  {
+   "name": "Bessie Woodson Yancey",
+   "reason": "Affrilachian children's poetry; not centered on Black women"
+  },
+  {
+   "name": "Josephine Silone Yates",
+   "reason": "named works are general poems and essays"
+  },
+  {
+   "name": "Idabelle Yeiser",
+   "reason": "no named work centering Black women in fetched sources"
+  },
+  {
+   "name": "Margaret B. Young",
+   "reason": "works are on child-rearing and general Black history"
+  },
+  {
+   "name": "Roger Arliner Young",
+   "reason": "scientist (zoologist); no such work"
+  },
+  {
+   "name": "Joan Morgan",
+   "reason": "Wikipedia match is an English actress of the same name, not this writer; no record found for the writer"
+  },
+  {
+   "name": "Marjorie Wilson",
+   "reason": "Wikipedia match is an English geologist of the same name; no record found for the writer"
+  }
+ ],
+ "needs_review": [],
+ "duplicates_skipped": [
+  {
+   "name": "Nella Larsen",
+   "reason": "already listed as Nella Larsen in black_women_writers.json"
+  },
+  {
+   "name": "Audre Lorde",
+   "reason": "already listed as Audre Lorde in black_women_writers.json"
+  },
+  {
+   "name": "Toni Morrison",
+   "reason": "already listed as Toni Morrison in black_women_writers.json"
+  },
+  {
+   "name": "Gloria Naylor",
+   "reason": "already listed as Gloria Naylor in black_women_writers.json"
+  },
+  {
+   "name": "Nnedi Okorafor",
+   "reason": "already listed as Nnedi Okorafor in black_women_writers.json"
+  },
+  {
+   "name": "Ann Petry",
+   "reason": "already listed as Ann Petry in black_women_writers.json"
+  },
+  {
+   "name": "Mary Prince",
+   "reason": "already listed as Mary Prince in black_women_writers.json"
+  },
+  {
+   "name": "Sapphire",
+   "reason": "already listed as Sapphire in black_women_writers.json"
+  },
+  {
+   "name": "Ntozake Shange",
+   "reason": "already listed as Ntozake Shange in black_women_writers.json"
+  },
+  {
+   "name": "Barbara Smith",
+   "reason": "already listed as Barbara Smith in black_women_writers.json"
+  },
+  {
+   "name": "Maria W. Stewart",
+   "reason": "already listed as Maria W. Stewart in black_women_writers.json"
+  },
+  {
+   "name": "Sojourner Truth",
+   "reason": "already listed as Sojourner Truth in black_women_writers.json"
+  },
+  {
+   "name": "Alice Walker",
+   "reason": "already listed as Alice Walker in black_women_writers.json"
+  },
+  {
+   "name": "Ida B. Wells-Barnett",
+   "reason": "already listed as Ida B. Wells in black_women_writers.json"
+  },
+  {
+   "name": "Dorothy West",
+   "reason": "already listed as Dorothy West in black_women_writers.json"
+  },
+  {
+   "name": "Harriet E. Wilson",
+   "reason": "already listed as Harriet E. Wilson in black_women_writers.json"
+  }
+ ]
+}

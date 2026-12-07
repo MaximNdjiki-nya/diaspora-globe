@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="An interactive globe of Black women writers of the African diaspora and the places their books are set." />
+    <title>Black Women Writers of the Diaspora</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%2335c6b5'/><circle cx='16' cy='16' r='6' fill='%23f2b134'/></svg>" />
+  </head>
+  <body>
+    <div id="globe" aria-hidden="false" aria-label="Interactive globe. Use the search box or list view for a non-visual way in."></div>
+
+    <header class="toolbar">
+      <h1>Black Women Writers <span>of the Diaspora</span></h1>
+
+      <div class="search">
+        <label class="sr-only" for="search-input">Search authors, books and places</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search authors, books, places…"
+          autocomplete="off"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-controls="search-results"
+          aria-expanded="false"
+        />
+        <ul id="search-results" role="listbox" hidden></ul>
+      </div>
+
+      <div class="toolbar-actions">
+        <button type="button" id="filters-toggle" class="pill" aria-expanded="false" aria-controls="filters">Filters</button>
+        <button type="button" id="list-toggle" class="pill">List view</button>
+      </div>
+
+      <form id="filters" class="filters" hidden onsubmit="return false">
+        <fieldset>
+          <legend>Region</legend>
+          <div class="chip-row" id="region-chips"></div>
+          <div id="coverage" class="coverage" aria-live="polite"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Category</legend>
+          <div class="chip-row" id="category-chips"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Show</legend>
+          <label class="check"><input type="checkbox" id="show-born" checked /> <span class="sw born"></span> Birthplaces</label>
+          <label class="check"><input type="checkbox" id="show-set" checked /> <span class="sw set"></span> Book settings</label>
+          <label class="check"><input type="checkbox" id="show-all-arcs" /> <span class="sw arc"></span> Show all journeys</label>
+        </fieldset>
+        <fieldset>
+          <legend>Era (year of work) <output id="era-out"></output></legend>
+          <div class="range">
+            <label class="sr-only" for="era-min">Earliest year</label>
+            <input type="range" id="era-min" />
+            <label class="sr-only" for="era-max">Latest year</label>
+            <input type="range" id="era-max" />
+          </div>
+        </fieldset>
+        <button type="button" id="filters-reset" class="link">Reset filters</button>
+      </form>
+    </header>
+
+    <footer class="legend" aria-label="Legend">
+      <ul>
+        <li><span class="sw born"></span> Birthplace</li>
+        <li><span class="sw set"></span> Book setting</li>
+        <li><span class="sw both"></span> Both</li>
+        <li><span class="sw country"></span> Country covered</li>
+      </ul>
+      <p id="counter" aria-live="polite"></p>
+    </footer>
+
+    <aside id="panel" class="panel" aria-label="Details" aria-hidden="true"></aside>
+    <section id="list-view" class="list-view" hidden></section>
+
+    <div id="loading" class="loading">Loading the globe…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

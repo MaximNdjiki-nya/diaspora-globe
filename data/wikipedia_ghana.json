@@ -1,0 +1,770 @@
+{
+  "meta": {
+    "title": "Wikipedia: List of Ghanaian women writers",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Ghanaian_women_writers",
+    "coverage": "Full list: 30 entries, from 'Ama Ata Aidoo' to 'Mamle Wolo' (28 with articles).",
+    "selection": "Black women (born in Ghana to Ghanaian families, Ghanaian heritage, or 'Black British' categories) with at least one confirmed work centering Black women. People without articles or with unconfirmed identity are left out entirely.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'gh_'. Birthplaces from Wikidata P19/P625 (current country); setting coordinates from Wikidata P625. Works for Badoe, Brown, Oforiatta Ayim and Lokko, and Baitie's associated birthplace, were supplied by the project owner. Akosua Busia and Adelaide Casely-Hayford were included on the project owner's decision (borderline fits).",
+    "author_count": 19,
+    "work_count": 20,
+    "place_count": 14,
+    "duplicates_skipped": [
+      {
+        "name": "Ama Ata Aidoo",
+        "reason": "already listed as Ama Ata Aidoo in black_women_writers.json"
+      },
+      {
+        "name": "Yaa Gyasi",
+        "reason": "already listed as Yaa Gyasi in black_women_writers.json"
+      },
+      {
+        "name": "Taiye Selasi",
+        "reason": "already listed as Taiye Selasi in wikipedia_nigeria.json"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Margaret Casely-Hayford",
+        "reason": "lawyer and business figure; her books are law texts"
+      }
+    ],
+    "needs_review": [
+      {
+        "name": "Mercy Adoma Owusu-Nimoh",
+        "reason": "leave out until a work is confirmed; associated place Kade, Eastern Region"
+      },
+      {
+        "name": "Mary Asabea Ashun",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Portia Arthur",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Ruby Yayra Goka",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Margaret Safo",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "gh_a1",
+      "name": "Ayesha Harruna Attah",
+      "years": "b. 1983",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Accra",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Ghanaian-born novelist living in Senegal.",
+      "wikidata": "Q24553457",
+      "works": [
+        {
+          "id": "gh_a1w1",
+          "title": "The Hundred Wells of Salaga",
+          "year": "2019",
+          "description": "Women's lives, desires and struggles in late-19th-century Ghana during the scramble for Africa; Aminah is torn from her home.",
+          "settings": [
+            {
+              "place": "Salaga",
+              "country": "Ghana",
+              "lat": 8.55,
+              "lng": -0.52,
+              "note": "",
+              "place_id": "gh_p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_a2",
+      "name": "Yaba Badoe",
+      "years": "b. 1955",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Tamale",
+        "state": "",
+        "country": "Ghana",
+        "lat": 9.41,
+        "lng": -0.85,
+        "place_id": "gh_p3"
+      },
+      "bio": "Ghanaian-British documentary filmmaker, journalist and novelist.",
+      "wikidata": "Q4937239",
+      "works": [
+        {
+          "id": "gh_a2w1",
+          "title": "True Murder",
+          "year": "",
+          "description": "Ajuba, an African girl moved from her home in Ghana to a boarding school, in a story of wonder, loss and friendship.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a3",
+      "name": "Margaret Busby",
+      "years": "b. 1944",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Accra",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Ghanaian-born publisher and editor, Britain's first Black woman book publisher.",
+      "wikidata": "Q1894802",
+      "works": [
+        {
+          "id": "gh_a3w1",
+          "title": "Daughters of Africa (editor)",
+          "year": "1992",
+          "description": "An international anthology of writing by women of African descent, from ancient Egypt to the present. Followed by New Daughters of Africa (2019).",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a4",
+      "name": "Abena Busia",
+      "years": "b. 1953",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Accra",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Ghanaian poet, feminist scholar at Rutgers, and diplomat; co-director of the Women Writing Africa Project.",
+      "wikidata": "Q22340175",
+      "works": [
+        {
+          "id": "gh_a4w1",
+          "title": "Theorizing Black Feminisms: The Visionary Pragmatism of Black Women (co-editor)",
+          "year": "1993",
+          "description": "A collection of Black feminist scholarship.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a5",
+      "name": "Gladys May Casely-Hayford",
+      "years": "1904–1950",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Axim",
+        "state": "",
+        "country": "Ghana",
+        "lat": 4.87,
+        "lng": -2.24,
+        "place_id": "gh_p4"
+      },
+      "bio": "Gold Coast-born Sierra Leonean poet (also Aquah Laluah), admired by Harlem Renaissance writers.",
+      "wikidata": "Q3108449",
+      "works": [
+        {
+          "id": "gh_a5w1",
+          "title": "“The Serving Girl”",
+          "year": "1941",
+          "description": "A widely anthologized poem centered on a young serving girl.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a6",
+      "name": "Mabel Dove Danquah",
+      "years": "1905–1984",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Accra",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Journalist and the first woman elected to any African legislative assembly.",
+      "wikidata": "Q1882348",
+      "works": [
+        {
+          "id": "gh_a6w1",
+          "title": "“Ladies Corner” column (as Marjorie Mensah)",
+          "year": "1931–1934",
+          "description": "Newspaper columns urging Gold Coast women to break with convention, draw on the suffragists, and denounce imperialism.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a7",
+      "name": "Meri Nana-Ama Danquah",
+      "years": "b. 1967",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Accra",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Ghanaian-American writer, editor and journalist.",
+      "wikidata": "Q23418599",
+      "works": [
+        {
+          "id": "gh_a7w1",
+          "title": "Willow Weep for Me: A Black Woman's Journey Through Depression",
+          "year": "1998",
+          "description": "A memoir of recognizing and living with clinical depression as a Black woman.",
+          "settings": [
+            {
+              "place": "Washington, DC",
+              "country": "United States",
+              "lat": 38.9,
+              "lng": -77.04,
+              "note": "",
+              "place_id": "gh_p5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_a8",
+      "name": "Amma Darko",
+      "years": "b. 1956",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Koforidua",
+        "state": "",
+        "country": "Ghana",
+        "lat": 6.08,
+        "lng": -0.25,
+        "place_id": "gh_p6"
+      },
+      "bio": "Ghanaian novelist.",
+      "wikidata": "Q452860",
+      "works": [
+        {
+          "id": "gh_a8w1",
+          "title": "Beyond the Horizon",
+          "year": "",
+          "description": "A novel studied for its feminist account of the trafficking of a Ghanaian woman.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a9",
+      "name": "Afua Hirsch",
+      "years": "b. 1981",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Stavanger",
+        "state": "",
+        "country": "Norway",
+        "lat": 58.97,
+        "lng": 5.73,
+        "place_id": "gh_p7"
+      },
+      "bio": "British writer and broadcaster of Ghanaian and British parentage.",
+      "wikidata": "Q4690847",
+      "works": [
+        {
+          "id": "gh_a9w1",
+          "title": "Brit(ish)",
+          "year": "2018",
+          "description": "On identity, race and belonging as a Black British woman.",
+          "settings": []
+        },
+        {
+          "id": "gh_a9w2",
+          "title": "Decolonising My Body: A Radical Exploration of Rituals and Beauty",
+          "year": "2023",
+          "description": "Explores beauty, the body and ritual from her perspective as a Black woman.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a10",
+      "name": "Peace Adzo Medie",
+      "years": "b. 1981",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Liberia (town not recorded)",
+        "state": "",
+        "country": "Liberia",
+        "lat": 6.53,
+        "lng": -9.75,
+        "place_id": "gh_p8"
+      },
+      "bio": "Liberian-born Ghanaian scholar of gender, politics and armed conflict.",
+      "wikidata": "Q101207427",
+      "works": [
+        {
+          "id": "gh_a10w1",
+          "title": "His Only Wife",
+          "year": "2020",
+          "description": "Her debut novel, which like her scholarship explores gender and power.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a11",
+      "name": "Efua Sutherland",
+      "years": "1924–1996",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Cape Coast",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.1,
+        "lng": -1.25,
+        "place_id": "gh_p9"
+      },
+      "bio": "Playwright, poet and cultural activist, among the first African women to study at Cambridge.",
+      "wikidata": "Q274741",
+      "works": [
+        {
+          "id": "gh_a11w1",
+          "title": "Edufa",
+          "year": "1967",
+          "description": "Based on Alcestis: Edufa escapes a death foretold by manipulating his wife, Ampoma, into taking his place.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a12",
+      "name": "Esi Sutherland-Addy",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Ghana (town not recorded)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 7.95,
+        "lng": -1.02,
+        "place_id": "gh_p10"
+      },
+      "bio": "Scholar at Ghana's Institute of African Studies and daughter of Efua Sutherland.",
+      "wikidata": "Q23887883",
+      "works": [
+        {
+          "id": "gh_a12w1",
+          "title": "Women Writing Africa: West Africa and the Sahel (co-editor)",
+          "year": "2005",
+          "description": "A volume of the Women Writing Africa series, recovering West African women's writing.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a13",
+      "name": "Elizabeth-Irene Baitie",
+      "years": "b. 1970",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Accra (lives and works there; birth city unconfirmed)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.56,
+        "lng": -0.2,
+        "place_id": "gh_p1"
+      },
+      "bio": "Clinical biochemist and writer of young adult fiction.",
+      "wikidata": "Q26210967",
+      "works": [
+        {
+          "id": "gh_a13w1",
+          "title": "The Twelfth Heart",
+          "year": "",
+          "description": "Mercy, a girl from a small village, finds friendship and new people at boarding school.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a14",
+      "name": "Adwoa Badoe",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ghana (town not recorded)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 7.95,
+        "lng": -1.02,
+        "place_id": "gh_p10"
+      },
+      "bio": "Ghanaian teacher, dancer and children's author based in Guelph, Canada.",
+      "wikidata": "Q104791510",
+      "works": [
+        {
+          "id": "gh_a14w1",
+          "title": "Between Sisters",
+          "year": "2010",
+          "description": "A 16-year-old girl leaves home to work as a nanny in Kumasi.",
+          "settings": [
+            {
+              "place": "Kumasi",
+              "country": "Ghana",
+              "lat": 6.7,
+              "lng": -1.62,
+              "note": "",
+              "place_id": "gh_p11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_a15",
+      "name": "Roseanne A. Brown",
+      "years": "b. 1995",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kumasi",
+        "state": "",
+        "country": "Ghana",
+        "lat": 6.7,
+        "lng": -1.62,
+        "place_id": "gh_p11"
+      },
+      "bio": "Ghanaian American writer of fantasy and young adult fiction.",
+      "wikidata": "Q110850572",
+      "works": [
+        {
+          "id": "gh_a15w1",
+          "title": "Serwa Boateng's Guide to Witch Hunting",
+          "year": "2022",
+          "description": "A middle-grade fantasy with a Ghanaian American girl protagonist.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a16",
+      "name": "Nana Oforiatta Ayim",
+      "years": "b. 1980",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ghana (town not recorded)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 7.95,
+        "lng": -1.02,
+        "place_id": "gh_p10"
+      },
+      "bio": "Ghanaian writer, art historian and filmmaker raised in Germany, England and Ghana.",
+      "wikidata": "Q25999508",
+      "works": [
+        {
+          "id": "gh_a16w1",
+          "title": "The God Child",
+          "year": "2019",
+          "description": "Maya, a girl born to Ghanaian parents in Germany, grows up between cultures.",
+          "settings": [
+            {
+              "place": "Germany",
+              "country": "Germany",
+              "lat": 51,
+              "lng": 10,
+              "note": "",
+              "place_id": "gh_p12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_a17",
+      "name": "Lesley Lokko",
+      "years": "b. 1964",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Dundee",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 56.46,
+        "lng": -2.97,
+        "place_id": "gh_p13"
+      },
+      "bio": "Ghanaian-Scottish architect, academic and novelist who spent much of her childhood in Accra.",
+      "wikidata": "Q4963456",
+      "works": [
+        {
+          "id": "gh_a17w1",
+          "title": "Sundowners",
+          "year": "2004",
+          "description": "Her first novel, centered on women's lives and friendships.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a18",
+      "name": "Akosua Busia",
+      "years": "b. 1966",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ghana (town not recorded)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 7.95,
+        "lng": -1.02,
+        "place_id": "gh_p10"
+      },
+      "bio": "Ghanaian actress, writer and songwriter, known for playing Nettie in The Color Purple (1985).",
+      "wikidata": "Q175392",
+      "works": [
+        {
+          "id": "gh_a18w1",
+          "title": "The Seasons of Beento Blackbird",
+          "year": "1996",
+          "description": "A novel about a man and the women in his life across three continents.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "gh_a19",
+      "name": "Adelaide Casely-Hayford",
+      "years": "1868–1960",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Freetown",
+        "state": "",
+        "country": "Sierra Leone",
+        "lat": 8.49,
+        "lng": -13.24,
+        "place_id": "gh_p14"
+      },
+      "bio": "Sierra Leone Creole educator, feminist and fiction writer who founded a girls' vocational school in Freetown; on the Ghana list through her marriage to a Gold Coast lawyer.",
+      "wikidata": "Q4681689",
+      "works": [
+        {
+          "id": "gh_a19w1",
+          "title": "Memoirs",
+          "year": "",
+          "description": "Her memoirs of a life spent advancing African women's education and cultural pride.",
+          "settings": [
+            {
+              "place": "Freetown",
+              "country": "Sierra Leone",
+              "lat": 8.49,
+              "lng": -13.24,
+              "note": "",
+              "place_id": "gh_p14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "gh_p1",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.56,
+      "lng": -0.2,
+      "authors_born_here": [
+        "gh_a1",
+        "gh_a3",
+        "gh_a4",
+        "gh_a6",
+        "gh_a7",
+        "gh_a13"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p2",
+      "name": "Salaga",
+      "country": "Ghana",
+      "lat": 8.55,
+      "lng": -0.52,
+      "authors_born_here": [],
+      "books_set_here": [
+        "gh_a1w1"
+      ]
+    },
+    {
+      "id": "gh_p3",
+      "name": "Tamale",
+      "country": "Ghana",
+      "lat": 9.41,
+      "lng": -0.85,
+      "authors_born_here": [
+        "gh_a2"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p4",
+      "name": "Axim",
+      "country": "Ghana",
+      "lat": 4.87,
+      "lng": -2.24,
+      "authors_born_here": [
+        "gh_a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p5",
+      "name": "Washington, DC",
+      "country": "United States",
+      "lat": 38.9,
+      "lng": -77.04,
+      "authors_born_here": [],
+      "books_set_here": [
+        "gh_a7w1"
+      ]
+    },
+    {
+      "id": "gh_p6",
+      "name": "Koforidua",
+      "country": "Ghana",
+      "lat": 6.08,
+      "lng": -0.25,
+      "authors_born_here": [
+        "gh_a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p7",
+      "name": "Stavanger",
+      "country": "Norway",
+      "lat": 58.97,
+      "lng": 5.73,
+      "authors_born_here": [
+        "gh_a9"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p8",
+      "name": "Liberia",
+      "country": "Liberia",
+      "lat": 6.53,
+      "lng": -9.75,
+      "authors_born_here": [
+        "gh_a10"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p9",
+      "name": "Cape Coast",
+      "country": "Ghana",
+      "lat": 5.1,
+      "lng": -1.25,
+      "authors_born_here": [
+        "gh_a11"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p10",
+      "name": "Ghana",
+      "country": "Ghana",
+      "lat": 7.95,
+      "lng": -1.02,
+      "authors_born_here": [
+        "gh_a12",
+        "gh_a14",
+        "gh_a16",
+        "gh_a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p11",
+      "name": "Kumasi",
+      "country": "Ghana",
+      "lat": 6.7,
+      "lng": -1.62,
+      "authors_born_here": [
+        "gh_a15"
+      ],
+      "books_set_here": [
+        "gh_a14w1"
+      ]
+    },
+    {
+      "id": "gh_p12",
+      "name": "Germany",
+      "country": "Germany",
+      "lat": 51,
+      "lng": 10,
+      "authors_born_here": [],
+      "books_set_here": [
+        "gh_a16w1"
+      ]
+    },
+    {
+      "id": "gh_p13",
+      "name": "Dundee",
+      "country": "United Kingdom",
+      "lat": 56.46,
+      "lng": -2.97,
+      "authors_born_here": [
+        "gh_a17"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "gh_p14",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.49,
+      "lng": -13.24,
+      "authors_born_here": [
+        "gh_a19"
+      ],
+      "books_set_here": [
+        "gh_a19w1"
+      ]
+    }
+  ]
+}

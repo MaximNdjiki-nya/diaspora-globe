@@ -1,0 +1,2726 @@
+{
+ "people": {
+  "Q100200684": {
+   "birth": "1958",
+   "birthplace": null,
+   "death": null
+  },
+  "Q100312925": {
+   "birth": "1973",
+   "birthplace": null,
+   "death": null
+  },
+  "Q101207427": {
+   "birth": "1981",
+   "birthplace": {
+    "country": "Liberia",
+    "label": "Liberia",
+    "lat": 6.53,
+    "lng": -9.75,
+    "qid": "Q1014"
+   },
+   "death": null
+  },
+  "Q1044636": {
+   "birth": "1950",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q104791510": {
+   "birth": null,
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": null
+  },
+  "Q104827377": {
+   "birth": "1970",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Trinidad and Tobago",
+    "lat": 10.67,
+    "lng": -61.52,
+    "qid": "Q754"
+   },
+   "death": null
+  },
+  "Q108741367": {
+   "birth": "1993",
+   "birthplace": {
+    "country": "United States",
+    "label": "Southern California",
+    "lat": 34,
+    "lng": -117,
+    "qid": "Q844837"
+   },
+   "death": null
+  },
+  "Q110063085": {
+   "birth": null,
+   "birthplace": null,
+   "death": null
+  },
+  "Q110850572": {
+   "birth": "1995",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Kumasi",
+    "lat": 6.7,
+    "lng": -1.62,
+    "qid": "Q182059"
+   },
+   "death": null
+  },
+  "Q1127623": {
+   "birth": "1921",
+   "birthplace": {
+    "country": "United States",
+    "label": "New Haven",
+    "lat": 41.31,
+    "lng": -72.92,
+    "qid": "Q49145"
+   },
+   "death": "2005"
+  },
+  "Q118564235": {
+   "birth": "1918",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Adamawa State",
+    "lat": 9.33,
+    "lng": 12.5,
+    "qid": "Q337514"
+   },
+   "death": "1984"
+  },
+  "Q11967127": {
+   "birth": "1958",
+   "birthplace": {
+    "country": "Zimbabwe",
+    "label": "Harare",
+    "lat": -17.83,
+    "lng": 31.05,
+    "qid": "Q3921"
+   },
+   "death": null
+  },
+  "Q11991655": {
+   "birth": "1919",
+   "birthplace": {
+    "country": "South Africa",
+    "label": null,
+    "lat": -32.82,
+    "lng": 26.99,
+    "qid": "Q6841777"
+   },
+   "death": "2008"
+  },
+  "Q1208814": {
+   "birth": "1953",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Worcester",
+    "lat": -33.65,
+    "lng": 19.44,
+    "qid": "Q1025649"
+   },
+   "death": "2026"
+  },
+  "Q1236772": {
+   "birth": "1915",
+   "birthplace": {
+    "country": "United States",
+    "label": "Birmingham",
+    "lat": 33.52,
+    "lng": -86.81,
+    "qid": "Q79867"
+   },
+   "death": "1998"
+  },
+  "Q12891665": {
+   "birth": "1942",
+   "birthplace": {
+    "country": "France",
+    "label": "Fort-de-France",
+    "lat": 14.6,
+    "lng": -61.07,
+    "qid": "Q81621"
+   },
+   "death": "2025"
+  },
+  "Q13140748": {
+   "birth": "1967",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Nigeria",
+    "lat": 9,
+    "lng": 8,
+    "qid": "Q1033"
+   },
+   "death": null
+  },
+  "Q132485503": {
+   "birth": "1898",
+   "birthplace": {
+    "country": "United States",
+    "label": "Charlotte",
+    "lat": 35.23,
+    "lng": -80.84,
+    "qid": "Q16565"
+   },
+   "death": "1969"
+  },
+  "Q134705292": {
+   "birth": null,
+   "birthplace": null,
+   "death": null
+  },
+  "Q13563130": {
+   "birth": "1939",
+   "birthplace": null,
+   "death": null
+  },
+  "Q13563131": {
+   "birth": "1894",
+   "birthplace": {
+    "country": "Saint Kitts and Nevis",
+    "label": "Nevis",
+    "lat": 17.15,
+    "lng": -62.58,
+    "qid": "Q207794"
+   },
+   "death": "1981"
+  },
+  "Q13563184": {
+   "birth": "1952",
+   "birthplace": null,
+   "death": null
+  },
+  "Q14020832": {
+   "birth": "1941",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Trelawny Parish",
+    "lat": 18.38,
+    "lng": -77.63,
+    "qid": "Q1123340"
+   },
+   "death": null
+  },
+  "Q14954671": {
+   "birth": "1848",
+   "birthplace": {
+    "country": "United States",
+    "label": "Liberty County",
+    "lat": 31.8,
+    "lng": -81.46,
+    "qid": "Q487692"
+   },
+   "death": "1912"
+  },
+  "Q14957123": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Nigeria",
+    "lat": 9,
+    "lng": 8,
+    "qid": "Q1033"
+   },
+   "death": null
+  },
+  "Q1496757": {
+   "birth": "1958",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Mpumalanga",
+    "lat": -29.81,
+    "lng": 30.64,
+    "qid": "Q1005268"
+   },
+   "death": null
+  },
+  "Q15095144": {
+   "birth": "1951",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Saint Mary Parish",
+    "lat": 18.32,
+    "lng": -76.9,
+    "qid": "Q633565"
+   },
+   "death": null
+  },
+  "Q15430709": {
+   "birth": "1959",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Cameroon",
+    "lat": 5.13,
+    "lng": 12.65,
+    "qid": "Q1009"
+   },
+   "death": null
+  },
+  "Q15457424": {
+   "birth": "1938",
+   "birthplace": {
+    "country": "United States",
+    "label": "Ponca City",
+    "lat": 36.71,
+    "lng": -97.07,
+    "qid": "Q1778752"
+   },
+   "death": "2016"
+  },
+  "Q15491880": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Tobago",
+    "lat": 11.25,
+    "lng": -60.67,
+    "qid": "Q185111"
+   },
+   "death": null
+  },
+  "Q15499660": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q15915487": {
+   "birth": "1929",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Rosettenville",
+    "lat": -26.25,
+    "lng": 28.06,
+    "qid": "Q3644552"
+   },
+   "death": "2017"
+  },
+  "Q16043580": {
+   "birth": "1831",
+   "birthplace": {
+    "country": "United States",
+    "label": "Ohio",
+    "lat": 40.5,
+    "lng": -82.5,
+    "qid": "Q1397"
+   },
+   "death": "1910"
+  },
+  "Q1614432": {
+   "birth": "1974",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Enugu",
+    "lat": 6.44,
+    "lng": 7.49,
+    "qid": "Q465022"
+   },
+   "death": null
+  },
+  "Q16185325": {
+   "birth": "1953",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q16196756": {
+   "birth": "1966",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Hillbrow",
+    "lat": -26.19,
+    "lng": 28.05,
+    "qid": "Q3132723"
+   },
+   "death": null
+  },
+  "Q16733667": {
+   "birth": "1981",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Port Harcourt",
+    "lat": 4.77,
+    "lng": 7.02,
+    "qid": "Q217432"
+   },
+   "death": null
+  },
+  "Q16946228": {
+   "birth": "1920",
+   "birthplace": {
+    "country": "France",
+    "label": "Le Morne-Rouge",
+    "lat": 14.77,
+    "lng": -61.13,
+    "qid": "Q974759"
+   },
+   "death": "1976"
+  },
+  "Q17305590": {
+   "birth": "1963",
+   "birthplace": {
+    "country": "United Kingdom",
+    "label": "Liverpool",
+    "lat": 53.41,
+    "lng": -2.99,
+    "qid": "Q24826"
+   },
+   "death": null
+  },
+  "Q174957": {
+   "birth": "1933",
+   "birthplace": {
+    "country": "United States",
+    "label": "Tryon",
+    "lat": 35.21,
+    "lng": -82.24,
+    "qid": "Q2029202"
+   },
+   "death": "2003"
+  },
+  "Q175392": {
+   "birth": "1966",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": null
+  },
+  "Q1779721": {
+   "birth": "1962",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "District Six",
+    "lat": -33.93,
+    "lng": 18.43,
+    "qid": "Q1229689"
+   },
+   "death": null
+  },
+  "Q1811184": {
+   "birth": "1979",
+   "birthplace": {
+    "country": "United States",
+    "label": "Pawtucket",
+    "lat": 41.88,
+    "lng": -71.38,
+    "qid": "Q49200"
+   },
+   "death": null
+  },
+  "Q18206525": {
+   "birth": "1959",
+   "birthplace": null,
+   "death": "2020"
+  },
+  "Q1826227": {
+   "birth": "1938",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Newcastle",
+    "lat": -27.75,
+    "lng": 29.93,
+    "qid": "Q1027294"
+   },
+   "death": "2021"
+  },
+  "Q18421742": {
+   "birth": "1916",
+   "birthplace": {
+    "country": "France",
+    "label": "Martinique",
+    "lat": 14.65,
+    "lng": -61.02,
+    "qid": "Q17054"
+   },
+   "death": "1955"
+  },
+  "Q18687898": {
+   "birth": "1937",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Anambra State",
+    "lat": 6.33,
+    "lng": 7,
+    "qid": "Q117714"
+   },
+   "death": null
+  },
+  "Q1882348": {
+   "birth": "1905",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Accra",
+    "lat": 5.56,
+    "lng": -0.2,
+    "qid": "Q3761"
+   },
+   "death": "1984"
+  },
+  "Q1894802": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Accra",
+    "lat": 5.56,
+    "lng": -0.2,
+    "qid": "Q3761"
+   },
+   "death": null
+  },
+  "Q19276871": {
+   "birth": "1945",
+   "birthplace": null,
+   "death": null
+  },
+  "Q1931121": {
+   "birth": "1952",
+   "birthplace": {
+    "country": "United States",
+    "label": null,
+    "lat": 40.81,
+    "lng": -73.95,
+    "qid": "Q189074"
+   },
+   "death": null
+  },
+  "Q19364927": {
+   "birth": "1935",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Lomié",
+    "lat": 3.17,
+    "lng": 13.65,
+    "qid": "Q1027828"
+   },
+   "death": "2020"
+  },
+  "Q19519681": {
+   "birth": "1931",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Ixopo",
+    "lat": -30.16,
+    "lng": 30.06,
+    "qid": "Q827279"
+   },
+   "death": "2015"
+  },
+  "Q1964420": {
+   "birth": "1793",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Sokoto",
+    "lat": 13.06,
+    "lng": 5.23,
+    "qid": "Q336350"
+   },
+   "death": "1864"
+  },
+  "Q19666215": {
+   "birth": "1937",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Saint Mary Parish",
+    "lat": 18.32,
+    "lng": -76.9,
+    "qid": "Q633565"
+   },
+   "death": "2025"
+  },
+  "Q19668724": {
+   "birth": "1982",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Kano",
+    "lat": 12,
+    "lng": 8.52,
+    "qid": "Q182984"
+   },
+   "death": null
+  },
+  "Q20827618": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Saint Catherine Parish",
+    "lat": 18,
+    "lng": -77,
+    "qid": "Q1473663"
+   },
+   "death": "2004"
+  },
+  "Q2091218": {
+   "birth": "1943",
+   "birthplace": {
+    "country": "United States",
+    "label": "St. Louis",
+    "lat": 38.63,
+    "lng": -90.2,
+    "qid": "Q38022"
+   },
+   "death": null
+  },
+  "Q21099859": {
+   "birth": "1948",
+   "birthplace": null,
+   "death": null
+  },
+  "Q22340175": {
+   "birth": "1953",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": null
+  },
+  "Q22582477": {
+   "birth": null,
+   "birthplace": null,
+   "death": null
+  },
+  "Q22639290": {
+   "birth": "1941",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Lagos",
+    "lat": 6.46,
+    "lng": 3.39,
+    "qid": "Q8673"
+   },
+   "death": null
+  },
+  "Q22696653": {
+   "birth": "1931",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ozubulu",
+    "lat": 5.95,
+    "lng": 6.83,
+    "qid": "Q15043594"
+   },
+   "death": "1994"
+  },
+  "Q227137": {
+   "birth": "1948",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Vanrhynsdorp",
+    "lat": -31.62,
+    "lng": 18.72,
+    "qid": "Q943414"
+   },
+   "death": "2025"
+  },
+  "Q22957919": {
+   "birth": "1953",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Yaoundé",
+    "lat": 3.86,
+    "lng": 11.52,
+    "qid": "Q3808"
+   },
+   "death": null
+  },
+  "Q23418599": {
+   "birth": "1967",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Accra",
+    "lat": 5.56,
+    "lng": -0.2,
+    "qid": "Q3761"
+   },
+   "death": null
+  },
+  "Q23541082": {
+   "birth": "1868",
+   "birthplace": {
+    "country": "United States",
+    "label": "Pickens",
+    "lat": 34.88,
+    "lng": -82.71,
+    "qid": "Q1864258"
+   },
+   "death": "1936"
+  },
+  "Q23816363": {
+   "birth": "1982",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Limbe",
+    "lat": 4.02,
+    "lng": 9.22,
+    "qid": "Q819314"
+   },
+   "death": null
+  },
+  "Q23887883": {
+   "birth": null,
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": null
+  },
+  "Q23940102": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ikom",
+    "lat": 6.08,
+    "lng": 8.62,
+    "qid": "Q5996091"
+   },
+   "death": null
+  },
+  "Q242725": {
+   "birth": "1896",
+   "birthplace": {
+    "country": "United States",
+    "label": "Chester",
+    "lat": 39.85,
+    "lng": -75.37,
+    "qid": "Q368045"
+   },
+   "death": "1977"
+  },
+  "Q24553457": {
+   "birth": "1983",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Accra",
+    "lat": 5.56,
+    "lng": -0.2,
+    "qid": "Q3761"
+   },
+   "death": null
+  },
+  "Q254038": {
+   "birth": "1932",
+   "birthplace": {
+    "country": "United States",
+    "label": "Robbins",
+    "lat": 41.64,
+    "lng": -87.71,
+    "qid": "Q2361139"
+   },
+   "death": "2022"
+  },
+  "Q257911": {
+   "birth": "1753",
+   "birthplace": {
+    "country": "Senegal",
+    "label": "Senegal",
+    "lat": 14.37,
+    "lng": -14.28,
+    "qid": "Q1041"
+   },
+   "death": "1784"
+  },
+  "Q25999508": {
+   "birth": "1980",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": null
+  },
+  "Q26210967": {
+   "birth": "1970",
+   "birthplace": null,
+   "death": null
+  },
+  "Q274741": {
+   "birth": "1924",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Cape Coast",
+    "lat": 5.1,
+    "lng": -1.25,
+    "qid": "Q221283"
+   },
+   "death": "1996"
+  },
+  "Q27576459": {
+   "birth": "1920",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Eastern Cape",
+    "lat": -32,
+    "lng": 27,
+    "qid": "Q130840"
+   },
+   "death": "2016"
+  },
+  "Q27662361": {
+   "birth": "1957",
+   "birthplace": null,
+   "death": null
+  },
+  "Q27942334": {
+   "birth": "1982",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q27966492": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Tunapuna",
+    "lat": 10.63,
+    "lng": -61.38,
+    "qid": "Q2522343"
+   },
+   "death": "2001"
+  },
+  "Q27973875": {
+   "birth": "1933",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Douala",
+    "lat": 4.05,
+    "lng": 9.7,
+    "qid": "Q132830"
+   },
+   "death": "2020"
+  },
+  "Q27981578": {
+   "birth": "1952",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Kano",
+    "lat": 12,
+    "lng": 8.52,
+    "qid": "Q182984"
+   },
+   "death": null
+  },
+  "Q28739915": {
+   "birth": "1870",
+   "birthplace": {
+    "country": "United States",
+    "label": "Mound City",
+    "lat": 37.09,
+    "lng": -89.16,
+    "qid": "Q576386"
+   },
+   "death": "1922"
+  },
+  "Q28858662": {
+   "birth": "1982",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "KwaMashu",
+    "lat": -29.75,
+    "lng": 30.98,
+    "qid": "Q3347043"
+   },
+   "death": null
+  },
+  "Q28861576": {
+   "birth": "1941",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Alexandra",
+    "lat": -26.1,
+    "lng": 28.1,
+    "qid": "Q2307316"
+   },
+   "death": null
+  },
+  "Q29052593": {
+   "birth": "1986",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "San Fernando",
+    "lat": 10.28,
+    "lng": -61.47,
+    "qid": "Q1023712"
+   },
+   "death": null
+  },
+  "Q29166471": {
+   "birth": "1980",
+   "birthplace": {
+    "country": "Barbados",
+    "label": "Bridgetown",
+    "lat": 13.1,
+    "lng": -59.62,
+    "qid": "Q36168"
+   },
+   "death": null
+  },
+  "Q29558876": {
+   "birth": "1839",
+   "birthplace": {
+    "country": "United States",
+    "label": "New Bedford",
+    "lat": 41.64,
+    "lng": -70.93,
+    "qid": "Q49147"
+   },
+   "death": "1906"
+  },
+  "Q29578708": {
+   "birth": "1979",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Trinidad and Tobago",
+    "lat": 10.67,
+    "lng": -61.52,
+    "qid": "Q754"
+   },
+   "death": null
+  },
+  "Q2978433": {
+   "birth": "1963",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q3074036": {
+   "birth": "1977",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Bafou",
+    "lat": 5.47,
+    "lng": 10.12,
+    "qid": "Q2878900"
+   },
+   "death": null
+  },
+  "Q31083": {
+   "birth": "1940",
+   "birthplace": {
+    "country": "United States",
+    "label": "Clarksville",
+    "lat": 36.53,
+    "lng": -87.36,
+    "qid": "Q328941"
+   },
+   "death": "1994"
+  },
+  "Q3108449": {
+   "birth": "1904",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Axim",
+    "lat": 4.87,
+    "lng": -2.24,
+    "qid": "Q792509"
+   },
+   "death": "1950"
+  },
+  "Q3157401": {
+   "birth": "1911",
+   "birthplace": {
+    "country": "United States",
+    "label": "Pittsburgh",
+    "lat": 40.44,
+    "lng": -80,
+    "qid": "Q1342"
+   },
+   "death": "1985"
+  },
+  "Q3168992": {
+   "birth": "1964",
+   "birthplace": {
+    "country": "United States",
+    "label": "The Bronx",
+    "lat": 40.85,
+    "lng": -73.87,
+    "qid": "Q18426"
+   },
+   "death": null
+  },
+  "Q3170263": {
+   "birth": "1956",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Hanover Parish",
+    "lat": 18.42,
+    "lng": -78.13,
+    "qid": "Q1131779"
+   },
+   "death": "2021"
+  },
+  "Q3296160": {
+   "birth": "1863",
+   "birthplace": {
+    "country": "United States",
+    "label": "Memphis",
+    "lat": 35.15,
+    "lng": -90.05,
+    "qid": "Q16563"
+   },
+   "death": "1954"
+  },
+  "Q3307926": {
+   "birth": "1934",
+   "birthplace": {
+    "country": "United States",
+    "label": "Birmingham",
+    "lat": 33.52,
+    "lng": -86.81,
+    "qid": "Q79867"
+   },
+   "death": null
+  },
+  "Q352337": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Enugu",
+    "lat": 6.44,
+    "lng": 7.49,
+    "qid": "Q465022"
+   },
+   "death": null
+  },
+  "Q3671997": {
+   "birth": "1914",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Thaba 'Nchu",
+    "lat": -29.2,
+    "lng": 26.83,
+    "qid": "Q1256430"
+   },
+   "death": "2006"
+  },
+  "Q3836510": {
+   "birth": "1974",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ibadan",
+    "lat": 7.38,
+    "lng": 3.91,
+    "qid": "Q183298"
+   },
+   "death": null
+  },
+  "Q3950336": {
+   "birth": "1968",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Nigeria",
+    "lat": 9,
+    "lng": 8,
+    "qid": "Q1033"
+   },
+   "death": null
+  },
+  "Q3961617": {
+   "birth": "1943",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Transkei",
+    "lat": -31,
+    "lng": 29,
+    "qid": "Q466551"
+   },
+   "death": null
+  },
+  "Q3990983": {
+   "birth": "1954",
+   "birthplace": {
+    "country": "United States",
+    "label": "Cleveland",
+    "lat": 41.5,
+    "lng": -81.69,
+    "qid": "Q37320"
+   },
+   "death": null
+  },
+  "Q41921": {
+   "birth": "1913",
+   "birthplace": {
+    "country": "United States",
+    "label": "Tuskegee",
+    "lat": 32.43,
+    "lng": -85.71,
+    "qid": "Q79718"
+   },
+   "death": "2005"
+  },
+  "Q42409937": {
+   "birth": "1943",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Orlando",
+    "lat": -26.24,
+    "lng": 27.92,
+    "qid": "Q3885934"
+   },
+   "death": null
+  },
+  "Q43087498": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Eastern Region",
+    "lat": 9.08,
+    "lng": 8.68,
+    "qid": "Q3509795"
+   },
+   "death": null
+  },
+  "Q43179700": {
+   "birth": "1952",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Kimberley",
+    "lat": -28.74,
+    "lng": 24.76,
+    "qid": "Q125905"
+   },
+   "death": null
+  },
+  "Q43388384": {
+   "birth": "1712",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Ghana",
+    "lat": 7.95,
+    "lng": -1.02,
+    "qid": "Q117"
+   },
+   "death": "1790"
+  },
+  "Q43388503": {
+   "birth": "1983",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Soweto",
+    "lat": -26.27,
+    "lng": 27.86,
+    "qid": "Q217426"
+   },
+   "death": null
+  },
+  "Q43680810": {
+   "birth": "1949",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Portland Parish",
+    "lat": 18.13,
+    "lng": -76.53,
+    "qid": "Q125148"
+   },
+   "death": null
+  },
+  "Q43870713": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Trinidad and Tobago",
+    "lat": 10.67,
+    "lng": -61.52,
+    "qid": "Q754"
+   },
+   "death": null
+  },
+  "Q43998314": {
+   "birth": "1948",
+   "birthplace": {
+    "country": "Grenada",
+    "label": "Grenada",
+    "lat": 12.1,
+    "lng": -61.7,
+    "qid": "Q769"
+   },
+   "death": null
+  },
+  "Q452860": {
+   "birth": "1956",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Koforidua",
+    "lat": 6.08,
+    "lng": -0.25,
+    "qid": "Q406358"
+   },
+   "death": null
+  },
+  "Q45849301": {
+   "birth": "1983",
+   "birthplace": {
+    "country": "United Kingdom",
+    "label": "London",
+    "lat": 51.51,
+    "lng": -0.13,
+    "qid": "Q84"
+   },
+   "death": null
+  },
+  "Q45907757": {
+   "birth": "1941",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "San Fernando",
+    "lat": 10.28,
+    "lng": -61.47,
+    "qid": "Q1023712"
+   },
+   "death": null
+  },
+  "Q460857": {
+   "birth": "1984",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ibadan",
+    "lat": 7.38,
+    "lng": 3.91,
+    "qid": "Q183298"
+   },
+   "death": null
+  },
+  "Q461690": {
+   "birth": "1964",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Lagos",
+    "lat": 6.46,
+    "lng": 3.39,
+    "qid": "Q8673"
+   },
+   "death": null
+  },
+  "Q4667598": {
+   "birth": null,
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Lagos",
+    "lat": 6.46,
+    "lng": 3.39,
+    "qid": "Q8673"
+   },
+   "death": null
+  },
+  "Q4678304": {
+   "birth": "1960",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Enugu",
+    "lat": 6.44,
+    "lng": 7.49,
+    "qid": "Q465022"
+   },
+   "death": null
+  },
+  "Q467961": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "United States",
+    "label": "New York City",
+    "lat": 40.71,
+    "lng": -74.01,
+    "qid": "Q60"
+   },
+   "death": "2025"
+  },
+  "Q4681689": {
+   "birth": "1868",
+   "birthplace": {
+    "country": "Sierra Leone",
+    "label": "Freetown",
+    "lat": 8.49,
+    "lng": -13.24,
+    "qid": "Q3780"
+   },
+   "death": "1960"
+  },
+  "Q468676": {
+   "birth": "1969",
+   "birthplace": {
+    "country": "United States",
+    "label": "Jackson",
+    "lat": 32.3,
+    "lng": -90.18,
+    "qid": "Q28198"
+   },
+   "death": null
+  },
+  "Q4690847": {
+   "birth": "1981",
+   "birthplace": {
+    "country": "Norway",
+    "label": "Stavanger",
+    "lat": 58.97,
+    "lng": 5.73,
+    "qid": "Q25416"
+   },
+   "death": null
+  },
+  "Q46972918": {
+   "birth": "1966",
+   "birthplace": {
+    "country": "United States",
+    "label": "Manhattan",
+    "lat": 40.73,
+    "lng": -73.99,
+    "qid": "Q11299"
+   },
+   "death": null
+  },
+  "Q4739765": {
+   "birth": "1837",
+   "birthplace": {
+    "country": "United States",
+    "label": "Long Green",
+    "lat": 39.47,
+    "lng": -76.52,
+    "qid": "Q6672567"
+   },
+   "death": "1915"
+  },
+  "Q47542153": {
+   "birth": "1971",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q4762493": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Johannesburg",
+    "lat": -26.2,
+    "lng": 28.04,
+    "qid": "Q34647"
+   },
+   "death": null
+  },
+  "Q4768659": {
+   "birth": "1940",
+   "birthplace": {
+    "country": "United States",
+    "label": "Centreville",
+    "lat": 31.09,
+    "lng": -91.07,
+    "qid": "Q2303326"
+   },
+   "death": "2015"
+  },
+  "Q481874": {
+   "birth": "1896",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": "1973"
+  },
+  "Q4850076": {
+   "birth": "1959",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Kano",
+    "lat": 12,
+    "lng": 8.52,
+    "qid": "Q182984"
+   },
+   "death": null
+  },
+  "Q4859184": {
+   "birth": "1941",
+   "birthplace": {
+    "country": "United States",
+    "label": "Pittsburgh",
+    "lat": 40.44,
+    "lng": -80,
+    "qid": "Q1342"
+   },
+   "death": "2020"
+  },
+  "Q4896071": {
+   "birth": "1924",
+   "birthplace": {
+    "country": "Guyana",
+    "label": "Guyana",
+    "lat": 5.73,
+    "lng": -59.32,
+    "qid": "Q734"
+   },
+   "death": "2001"
+  },
+  "Q4897788": {
+   "birth": "1813",
+   "birthplace": {
+    "country": "United States",
+    "label": "Shenandoah County",
+    "lat": 38.86,
+    "lng": -78.57,
+    "qid": "Q510947"
+   },
+   "death": "1916"
+  },
+  "Q4907821": {
+   "birth": "1962",
+   "birthplace": null,
+   "death": null
+  },
+  "Q4937233": {
+   "birth": "1969",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Gqeberha",
+    "lat": -33.96,
+    "lng": 25.6,
+    "qid": "Q125434"
+   },
+   "death": null
+  },
+  "Q4937239": {
+   "birth": "1955",
+   "birthplace": {
+    "country": "Ghana",
+    "label": "Tamale",
+    "lat": 9.41,
+    "lng": -0.85,
+    "qid": "Q217040"
+   },
+   "death": null
+  },
+  "Q4963456": {
+   "birth": "1964",
+   "birthplace": {
+    "country": "United Kingdom",
+    "label": "Dundee",
+    "lat": 56.46,
+    "lng": -2.97,
+    "qid": "Q123709"
+   },
+   "death": null
+  },
+  "Q4966332": {
+   "birth": "1985",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Pretoria",
+    "lat": -25.75,
+    "lng": 28.19,
+    "qid": "Q3926"
+   },
+   "death": null
+  },
+  "Q50361895": {
+   "birth": "1953",
+   "birthplace": {
+    "country": "United States",
+    "label": "Temple",
+    "lat": 31.1,
+    "lng": -97.34,
+    "qid": "Q427075"
+   },
+   "death": null
+  },
+  "Q5045451": {
+   "birth": "1940",
+   "birthplace": {
+    "country": "United States",
+    "label": "Chicago",
+    "lat": 41.88,
+    "lng": -87.63,
+    "qid": "Q1297"
+   },
+   "death": "2010"
+  },
+  "Q5052851": {
+   "birth": "1951",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Orlu",
+    "lat": 5.8,
+    "lng": 7.04,
+    "qid": "Q3508985"
+   },
+   "death": "2014"
+  },
+  "Q511432": {
+   "birth": "1963",
+   "birthplace": {
+    "country": "United States",
+    "label": "Fort Knox",
+    "lat": 37.92,
+    "lng": -85.96,
+    "qid": "Q983650"
+   },
+   "death": null
+  },
+  "Q5191401": {
+   "birth": "1962",
+   "birthplace": {
+    "country": "United States",
+    "label": "Hamilton",
+    "lat": 39.4,
+    "lng": -84.56,
+    "qid": "Q852673"
+   },
+   "death": null
+  },
+  "Q5200088": {
+   "birth": null,
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Mpumalanga",
+    "lat": -26,
+    "lng": 30,
+    "qid": "Q132410"
+   },
+   "death": null
+  },
+  "Q5221478": {
+   "birth": "1970",
+   "birthplace": {
+    "country": "United States",
+    "label": "Boston",
+    "lat": 42.36,
+    "lng": -71.06,
+    "qid": "Q100"
+   },
+   "death": null
+  },
+  "Q53567514": {
+   "birth": null,
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Trinidad and Tobago",
+    "lat": 10.67,
+    "lng": -61.52,
+    "qid": "Q754"
+   },
+   "death": null
+  },
+  "Q535856": {
+   "birth": "1951",
+   "birthplace": {
+    "country": "United States",
+    "label": "Port Huron",
+    "lat": 42.98,
+    "lng": -82.42,
+    "qid": "Q1000222"
+   },
+   "death": null
+  },
+  "Q5362183": {
+   "birth": "1820",
+   "birthplace": {
+    "country": "United States",
+    "label": "Cincinnati",
+    "lat": 39.1,
+    "lng": -84.51,
+    "qid": "Q43196"
+   },
+   "death": "1893"
+  },
+  "Q5363271": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Diego Martin Regional Corporation",
+    "lat": 10.72,
+    "lng": -61.57,
+    "qid": "Q2679107"
+   },
+   "death": "2024"
+  },
+  "Q5365031": {
+   "birth": "1906",
+   "birthplace": {
+    "country": "United States",
+    "label": "Birmingham",
+    "lat": 33.52,
+    "lng": -86.81,
+    "qid": "Q79867"
+   },
+   "death": "2008"
+  },
+  "Q5384773": {
+   "birth": "1905",
+   "birthplace": {
+    "country": "United States",
+    "label": "Des Moines",
+    "lat": 41.59,
+    "lng": -93.62,
+    "qid": "Q39709"
+   },
+   "death": "1986"
+  },
+  "Q539214": {
+   "birth": "1933",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Doornfontein",
+    "lat": -26.18,
+    "lng": 28.05,
+    "qid": "Q5297240"
+   },
+   "death": "2017"
+  },
+  "Q5431220": {
+   "birth": "1930",
+   "birthplace": {
+    "country": "United States",
+    "label": null,
+    "lat": 40.81,
+    "lng": -73.95,
+    "qid": "Q189074"
+   },
+   "death": "2024"
+  },
+  "Q5433943": {
+   "birth": "1855",
+   "birthplace": {
+    "country": "United States",
+    "label": "Brockport",
+    "lat": 43.21,
+    "lng": -77.94,
+    "qid": "Q3473405"
+   },
+   "death": "1944"
+  },
+  "Q5451132": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Saint Thomas Parish",
+    "lat": 17.9,
+    "lng": -76.43,
+    "qid": "Q1422332"
+   },
+   "death": null
+  },
+  "Q55237284": {
+   "birth": "1976",
+   "birthplace": null,
+   "death": null
+  },
+  "Q5553286": {
+   "birth": "1855",
+   "birthplace": {
+    "country": "United States",
+    "label": "Philadelphia",
+    "lat": 39.95,
+    "lng": -75.16,
+    "qid": "Q1345"
+   },
+   "death": "1948"
+  },
+  "Q55720957": {
+   "birth": "1836",
+   "birthplace": {
+    "country": "United States",
+    "label": "New Bern",
+    "lat": 35.11,
+    "lng": -77.04,
+    "qid": "Q1002490"
+   },
+   "death": "1918"
+  },
+  "Q577826": {
+   "birth": "1955",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q5896794": {
+   "birth": "1951",
+   "birthplace": {
+    "country": "Canada",
+    "label": "Montreal",
+    "lat": 45.5,
+    "lng": -73.59,
+    "qid": "Q340"
+   },
+   "death": null
+  },
+  "Q6120237": {
+   "birth": "1963",
+   "birthplace": {
+    "country": "United States",
+    "label": "Columbus",
+    "lat": 39.96,
+    "lng": -83.0,
+    "qid": "Q16567"
+   },
+   "death": null
+  },
+  "Q61484411": {
+   "birth": "1940",
+   "birthplace": {
+    "country": null,
+    "label": "Jamaica",
+    "lat": 18.18,
+    "lng": -77.4,
+    "qid": "Q766"
+   },
+   "death": "2018"
+  },
+  "Q6150210": {
+   "birth": "1948",
+   "birthplace": null,
+   "death": null
+  },
+  "Q6160129": {
+   "birth": "1783",
+   "birthplace": {
+    "country": "United States",
+    "label": "Cape May",
+    "lat": 38.93,
+    "lng": -74.92,
+    "qid": "Q138548"
+   },
+   "death": "1850"
+  },
+  "Q61834412": {
+   "birth": "1814",
+   "birthplace": {
+    "country": "United States",
+    "label": "Philadelphia",
+    "lat": 39.95,
+    "lng": -75.16,
+    "qid": "Q1345"
+   },
+   "death": "1884"
+  },
+  "Q6205399": {
+   "birth": "1958",
+   "birthplace": {
+    "country": null,
+    "label": "Jamaica",
+    "lat": 18.18,
+    "lng": -77.4,
+    "qid": "Q766"
+   },
+   "death": null
+  },
+  "Q6288450": {
+   "birth": "1842",
+   "birthplace": {
+    "country": "United States",
+    "label": "Boston",
+    "lat": 42.36,
+    "lng": -71.06,
+    "qid": "Q100"
+   },
+   "death": "1924"
+  },
+  "Q6688548": {
+   "birth": "1828",
+   "birthplace": {
+    "country": "United States",
+    "label": "Columbia",
+    "lat": 34.0,
+    "lng": -81.04,
+    "qid": "Q38453"
+   },
+   "death": "1896"
+  },
+  "Q6721463": {
+   "birth": "1890",
+   "birthplace": {
+    "country": "Barbados",
+    "label": "Barbados",
+    "lat": 13.17,
+    "lng": -59.55,
+    "qid": "Q244"
+   },
+   "death": "1989"
+  },
+  "Q6721519": {
+   "birth": "1930",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ondo State",
+    "lat": 7.17,
+    "lng": 5.08,
+    "qid": "Q836654"
+   },
+   "death": "2025"
+  },
+  "Q6739424": {
+   "birth": "1957",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Greytown",
+    "lat": -29.07,
+    "lng": 30.58,
+    "qid": "Q1021891"
+   },
+   "death": null
+  },
+  "Q6763902": {
+   "birth": "2000",
+   "birthplace": {
+    "country": "Trinidad and Tobago",
+    "label": "Diego Martin",
+    "lat": 10.71,
+    "lng": -61.56,
+    "qid": "Q1220518"
+   },
+   "death": null
+  },
+  "Q6780949": {
+   "birth": "1844",
+   "birthplace": null,
+   "death": "1905"
+  },
+  "Q6796559": {
+   "birth": "1899",
+   "birthplace": {
+    "country": "United States",
+    "label": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "qid": "Q61"
+   },
+   "death": "1995"
+  },
+  "Q6819673": {
+   "birth": "1950",
+   "birthplace": {
+    "country": "Aruba",
+    "label": "Aruba",
+    "lat": 12.52,
+    "lng": -69.97,
+    "qid": "Q21203"
+   },
+   "death": null
+  },
+  "Q6850960": {
+   "birth": "1943",
+   "birthplace": {
+    "country": "United States",
+    "label": "Jackson",
+    "lat": 32.3,
+    "lng": -90.18,
+    "qid": "Q28198"
+   },
+   "death": null
+  },
+  "Q6895686": {
+   "birth": "1940",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Lagos",
+    "lat": 6.46,
+    "lng": 3.39,
+    "qid": "Q8673"
+   },
+   "death": "2019"
+  },
+  "Q6957690": {
+   "birth": "1977",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Cape Town",
+    "lat": -33.93,
+    "lng": 18.42,
+    "qid": "Q5465"
+   },
+   "death": null
+  },
+  "Q6962698": {
+   "birth": "1799",
+   "birthplace": {
+    "country": "United States",
+    "label": "Newburyport",
+    "lat": 42.81,
+    "lng": -70.88,
+    "qid": "Q54134"
+   },
+   "death": "1856"
+  },
+  "Q6962929": {
+   "birth": "1958",
+   "birthplace": null,
+   "death": null
+  },
+  "Q7095548": {
+   "birth": "1954",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q7107309": {
+   "birth": "1955",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ogwashi-Uku",
+    "lat": 6.18,
+    "lng": 6.52,
+    "qid": "Q7080311"
+   },
+   "death": null
+  },
+  "Q7129220": {
+   "birth": "1942",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": null
+  },
+  "Q7143899": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "United States",
+    "label": "Houston",
+    "lat": 29.76,
+    "lng": -95.38,
+    "qid": "Q16555"
+   },
+   "death": "1989"
+  },
+  "Q7145651": {
+   "birth": "1951",
+   "birthplace": {
+    "country": "United States",
+    "label": "Boston",
+    "lat": 42.36,
+    "lng": -71.06,
+    "qid": "Q100"
+   },
+   "death": null
+  },
+  "Q7145736": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "United States",
+    "label": "Smyrna",
+    "lat": 35.98,
+    "lng": -86.52,
+    "qid": "Q996433"
+   },
+   "death": "2017"
+  },
+  "Q7145797": {
+   "birth": "1966",
+   "birthplace": {
+    "country": null,
+    "label": "Jamaica",
+    "lat": 18.18,
+    "lng": -77.4,
+    "qid": "Q766"
+   },
+   "death": null
+  },
+  "Q7196200": {
+   "birth": "1923",
+   "birthplace": {
+    "country": "United States",
+    "label": "Philadelphia",
+    "lat": 39.95,
+    "lng": -75.16,
+    "qid": "Q1345"
+   },
+   "death": "2008"
+  },
+  "Q72851983": {
+   "birth": "1766",
+   "birthplace": null,
+   "death": "1867"
+  },
+  "Q7484811": {
+   "birth": "1979",
+   "birthplace": {
+    "country": "United Kingdom",
+    "label": "London",
+    "lat": 51.51,
+    "lng": -0.13,
+    "qid": "Q84"
+   },
+   "death": null
+  },
+  "Q7491634": {
+   "birth": "1959",
+   "birthplace": {
+    "country": "United States",
+    "label": "Columbus",
+    "lat": 32.49,
+    "lng": -84.94,
+    "qid": "Q239870"
+   },
+   "death": "2024"
+  },
+  "Q7495068": {
+   "birth": "1944",
+   "birthplace": {
+    "country": "United States",
+    "label": "Bakersfield",
+    "lat": 35.37,
+    "lng": -119.02,
+    "qid": "Q49256"
+   },
+   "death": "1999"
+  },
+  "Q7634004": {
+   "birth": "1903",
+   "birthplace": {
+    "country": "United States",
+    "label": "Pine Bluff",
+    "lat": 34.23,
+    "lng": -92.0,
+    "qid": "Q80012"
+   },
+   "death": "1996"
+  },
+  "Q7799902": {
+   "birth": "1938",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Yaoundé",
+    "lat": 3.86,
+    "lng": 11.52,
+    "qid": "Q3808"
+   },
+   "death": null
+  },
+  "Q7882122": {
+   "birth": "1905",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Santa Cruz",
+    "lat": 18.05,
+    "lng": -77.7,
+    "qid": "Q2222888"
+   },
+   "death": "1965"
+  },
+  "Q7926692": {
+   "birth": "1861",
+   "birthplace": {
+    "country": "United States",
+    "label": "Fort Valley",
+    "lat": 32.55,
+    "lng": -83.88,
+    "qid": "Q260197"
+   },
+   "death": "1907"
+  },
+  "Q7934257": {
+   "birth": "1856",
+   "birthplace": {
+    "country": "United States",
+    "label": "Nashville",
+    "lat": 36.16,
+    "lng": -86.77,
+    "qid": "Q23197"
+   },
+   "death": "1934"
+  },
+  "Q8062363": {
+   "birth": "1950",
+   "birthplace": {
+    "country": "South Africa",
+    "label": "Johannesburg",
+    "lat": -26.2,
+    "lng": 28.04,
+    "qid": "Q34647"
+   },
+   "death": null
+  },
+  "Q8062424": {
+   "birth": "1938",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": "2025"
+  },
+  "Q8066091": {
+   "birth": "1967",
+   "birthplace": {
+    "country": "United States",
+    "label": "United States",
+    "lat": 39.83,
+    "lng": -98.58,
+    "qid": "Q30"
+   },
+   "death": null
+  },
+  "Q8075084": {
+   "birth": "1976",
+   "birthplace": {
+    "country": "Zambia",
+    "label": "Lusaka",
+    "lat": -15.42,
+    "lng": 28.28,
+    "qid": "Q3881"
+   },
+   "death": null
+  },
+  "Q8075200": {
+   "birth": "1935",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Issele-Uku",
+    "lat": 6.32,
+    "lng": 6.48,
+    "qid": "Q6088180"
+   },
+   "death": "1995"
+  },
+  "Q80868405": {
+   "birth": null,
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Benin City",
+    "lat": 6.32,
+    "lng": 5.61,
+    "qid": "Q320704"
+   },
+   "death": null
+  },
+  "Q8404077": {
+   "birth": "1973",
+   "birthplace": {
+    "country": "Cameroon",
+    "label": "Douala",
+    "lat": 4.05,
+    "lng": 9.7,
+    "qid": "Q132830"
+   },
+   "death": null
+  },
+  "Q94259212": {
+   "birth": "1947",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Ubiaja",
+    "lat": 6.66,
+    "lng": 6.38,
+    "qid": "Q7876516"
+   },
+   "death": null
+  },
+  "Q94644147": {
+   "birth": "1927",
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Osun State",
+    "lat": 7.5,
+    "lng": 4.5,
+    "qid": "Q682721"
+   },
+   "death": "2020"
+  },
+  "Q94954887": {
+   "birth": null,
+   "birthplace": {
+    "country": "Nigeria",
+    "label": "Imo State",
+    "lat": 5.48,
+    "lng": 7.03,
+    "qid": "Q842939"
+   },
+   "death": null
+  },
+  "Q965821": {
+   "birth": "1919",
+   "birthplace": {
+    "country": "Jamaica",
+    "label": "Kingston",
+    "lat": 17.97,
+    "lng": -76.79,
+    "qid": "Q34692"
+   },
+   "death": "2006"
+  }
+ },
+ "titles": {
+  "Abuja": {
+   "lat": 9.06,
+   "lng": 7.49,
+   "qid": "Q3787"
+  },
+  "Accra": {
+   "lat": 5.56,
+   "lng": -0.2,
+   "qid": "Q3761"
+  },
+  "Alabama": {
+   "lat": 32.7,
+   "lng": -86.7,
+   "qid": "Q173"
+  },
+  "Antigua": {
+   "lat": 17.09,
+   "lng": -61.8,
+   "qid": "Q316390"
+  },
+  "Antwerp": {
+   "lat": 51.22,
+   "lng": 4.4,
+   "qid": "Q12892"
+  },
+  "Baltimore": {
+   "lat": 39.29,
+   "lng": -76.61,
+   "qid": "Q5092"
+  },
+  "Belo Horizonte": {
+   "lat": -19.93,
+   "lng": -43.94,
+   "qid": "Q42800"
+  },
+  "Berkeley, California": {
+   "lat": 37.87,
+   "lng": -122.27,
+   "qid": "Q484678"
+  },
+  "Birmingham, Alabama": {
+   "lat": 33.52,
+   "lng": -86.81,
+   "qid": "Q79867"
+  },
+  "Boston": {
+   "lat": 42.36,
+   "lng": -71.06,
+   "qid": "Q100"
+  },
+  "Brixton": {
+   "lat": 51.46,
+   "lng": -0.12,
+   "qid": "Q146690"
+  },
+  "Brooklyn": {
+   "lat": 40.65,
+   "lng": -73.95,
+   "qid": "Q18419"
+  },
+  "Cachoeira": {
+   "lat": -12.62,
+   "lng": -38.96,
+   "qid": "Q985576"
+  },
+  "Cachoeira, Bahia": null,
+  "Cachoeira, Bahia (municipality)": null,
+  "Cameroon": {
+   "lat": 5.13,
+   "lng": 12.65,
+   "qid": "Q1009"
+  },
+  "Campinas": {
+   "lat": -22.9,
+   "lng": -47.06,
+   "qid": "Q171617"
+  },
+  "Campo Limpo (district of São Paulo)": {
+   "lat": -23.63,
+   "lng": -46.77,
+   "qid": "Q9686033"
+  },
+  "Cane River National Heritage Area": null,
+  "Cape Town": {
+   "lat": -33.93,
+   "lng": 18.42,
+   "qid": "Q5465"
+  },
+  "Centreville, Mississippi": {
+   "lat": 31.09,
+   "lng": -91.07,
+   "qid": "Q2303326"
+  },
+  "Charleston, South Carolina": {
+   "lat": 32.78,
+   "lng": -79.93,
+   "qid": "Q47716"
+  },
+  "Charlotte, North Carolina": {
+   "lat": 35.23,
+   "lng": -80.84,
+   "qid": "Q16565"
+  },
+  "Cincinnati": {
+   "lat": 39.1,
+   "lng": -84.51,
+   "qid": "Q43196"
+  },
+  "Corriverton": {
+   "lat": 5.89,
+   "lng": -57.14,
+   "qid": "Q1018369"
+  },
+  "Cuba": {
+   "lat": 22,
+   "lng": -79.5,
+   "qid": "Q241"
+  },
+  "Detroit": {
+   "lat": 42.33,
+   "lng": -83.05,
+   "qid": "Q12439"
+  },
+  "District Six": {
+   "lat": -33.93,
+   "lng": 18.43,
+   "qid": "Q1229689"
+  },
+  "Docena, Alabama": {
+   "lat": 33.56,
+   "lng": -86.93,
+   "qid": "Q14679065"
+  },
+  "England": {
+   "lat": 53,
+   "lng": -1,
+   "qid": "Q21"
+  },
+  "Fort Valley, Georgia": {
+   "lat": 32.55,
+   "lng": -83.88,
+   "qid": "Q260197"
+  },
+  "Freetown": {
+   "lat": 8.49,
+   "lng": -13.24,
+   "qid": "Q3780"
+  },
+  "French Camp, California": {
+   "lat": 37.88,
+   "lng": -121.28,
+   "qid": "Q600331"
+  },
+  "Funtua": {
+   "lat": 11.53,
+   "lng": 7.32,
+   "qid": "Q3056264"
+  },
+  "Georgia (U.S. state)": {
+   "lat": 33,
+   "lng": -83.5,
+   "qid": "Q1428"
+  },
+  "Germany": {
+   "lat": 51,
+   "lng": 10,
+   "qid": "Q183"
+  },
+  "Ghana": {
+   "lat": 7.95,
+   "lng": -1.02,
+   "qid": "Q117"
+  },
+  "Greenville, South Carolina": {
+   "lat": 34.84,
+   "lng": -82.39,
+   "qid": "Q574192"
+  },
+  "Grenada": {
+   "lat": 12.1,
+   "lng": -61.7,
+   "qid": "Q769"
+  },
+  "Harlem": {
+   "lat": 40.81,
+   "lng": -73.95,
+   "qid": "Q189074"
+  },
+  "India": {
+   "lat": 22.8,
+   "lng": 83,
+   "qid": "Q668"
+  },
+  "Jamaica": {
+   "lat": 18.18,
+   "lng": -77.4,
+   "qid": "Q766"
+  },
+  "Johannesburg": {
+   "lat": -26.2,
+   "lng": 28.04,
+   "qid": "Q34647"
+  },
+  "Kano": null,
+  "Kano (city)": {
+   "lat": 12,
+   "lng": 8.52,
+   "qid": "Q182984"
+  },
+  "Kumasi": {
+   "lat": 6.7,
+   "lng": -1.62,
+   "qid": "Q182059"
+  },
+  "Lagos": {
+   "lat": 6.46,
+   "lng": 3.39,
+   "qid": "Q8673"
+  },
+  "London": {
+   "lat": 51.51,
+   "lng": -0.13,
+   "qid": "Q84"
+  },
+  "Los Angeles": {
+   "lat": 34.05,
+   "lng": -118.24,
+   "qid": "Q65"
+  },
+  "Luray, Virginia": {
+   "lat": 38.66,
+   "lng": -78.45,
+   "qid": "Q1373971"
+  },
+  "Makoko": {
+   "lat": 6.5,
+   "lng": 3.39,
+   "qid": "Q6739858"
+  },
+  "Manhattan": {
+   "lat": 40.73,
+   "lng": -73.99,
+   "qid": "Q11299"
+  },
+  "Maplewood, New Jersey": {
+   "lat": 40.73,
+   "lng": -74.27,
+   "qid": "Q32525"
+  },
+  "Marseille": {
+   "lat": 43.3,
+   "lng": 5.38,
+   "qid": "Q23482"
+  },
+  "Martinique": {
+   "lat": 14.65,
+   "lng": -61.02,
+   "qid": "Q17054"
+  },
+  "Maryland": {
+   "lat": 39,
+   "lng": -76.7,
+   "qid": "Q1391"
+  },
+  "Medford, Massachusetts": {
+   "lat": 42.42,
+   "lng": -71.11,
+   "qid": "Q54145"
+  },
+  "Michigan": {
+   "lat": 44.34,
+   "lng": -85.58,
+   "qid": "Q1166"
+  },
+  "Middleburg, Kentucky": {
+   "lat": 37.36,
+   "lng": -84.82,
+   "qid": "Q6841731"
+  },
+  "Mississippi": {
+   "lat": 33,
+   "lng": -90,
+   "qid": "Q1494"
+  },
+  "Mobile, Alabama": {
+   "lat": 30.73,
+   "lng": -88.05,
+   "qid": "Q79875"
+  },
+  "Montgomery, Alabama": {
+   "lat": 32.37,
+   "lng": -86.3,
+   "qid": "Q29364"
+  },
+  "Montserrat": {
+   "lat": 16.75,
+   "lng": -62.2,
+   "qid": "Q13353"
+  },
+  "Natal, Rio Grande do Norte": {
+   "lat": -5.79,
+   "lng": -35.21,
+   "qid": "Q131620"
+  },
+  "Natchitoches Parish, Louisiana": {
+   "lat": 31.73,
+   "lng": -93.1,
+   "qid": "Q507047"
+  },
+  "New Orleans": {
+   "lat": 29.98,
+   "lng": -90.08,
+   "qid": "Q34404"
+  },
+  "New York City": {
+   "lat": 40.71,
+   "lng": -74.01,
+   "qid": "Q60"
+  },
+  "Nigeria": {
+   "lat": 9,
+   "lng": 8,
+   "qid": "Q1033"
+  },
+  "Nova Lima": {
+   "lat": -19.99,
+   "lng": -43.85,
+   "qid": "Q1642662"
+  },
+  "Oberlin, Ohio": {
+   "lat": 41.29,
+   "lng": -82.22,
+   "qid": "Q988384"
+  },
+  "Oklahoma": {
+   "lat": 35.5,
+   "lng": -98,
+   "qid": "Q1649"
+  },
+  "Ondo City": {
+   "lat": 7.08,
+   "lng": 4.83,
+   "qid": "Q1853310"
+  },
+  "Paris": {
+   "lat": 48.86,
+   "lng": 2.35,
+   "qid": "Q90"
+  },
+  "Parnamirim, Rio Grande do Norte": {
+   "lat": -5.92,
+   "lng": -35.26,
+   "qid": "Q986261"
+  },
+  "Paulista": {
+   "lat": -7.94,
+   "lng": -34.87,
+   "qid": "Q949833"
+  },
+  "Paulista (Pernambuco)": null,
+  "Paulista (city)": null,
+  "Paulista, Brazil": null,
+  "Paulista, PE": null,
+  "Paulista, Pernambuco": null,
+  "Paulista, Pernambuco (city)": null,
+  "Paulista, Pernambuco, Brazil": null,
+  "Philadelphia": {
+   "lat": 39.95,
+   "lng": -75.16,
+   "qid": "Q1345"
+  },
+  "Port of Spain": {
+   "lat": 10.67,
+   "lng": -61.52,
+   "qid": "Q39178"
+  },
+  "Porto Alegre": {
+   "lat": -30.03,
+   "lng": -51.23,
+   "qid": "Q40269"
+  },
+  "Prieska": {
+   "lat": -29.67,
+   "lng": 22.74,
+   "qid": "Q1021731"
+  },
+  "Providence, Rhode Island": {
+   "lat": 41.82,
+   "lng": -71.41,
+   "qid": "Q18383"
+  },
+  "Rio de Janeiro": {
+   "lat": -22.91,
+   "lng": -43.21,
+   "qid": "Q8678"
+  },
+  "Robben Island": {
+   "lat": -33.8,
+   "lng": 18.37,
+   "qid": "Q192493"
+  },
+  "Rocinha": {
+   "lat": -22.99,
+   "lng": -43.25,
+   "qid": "Q1238732"
+  },
+  "Saint Petersburg": {
+   "lat": 59.95,
+   "lng": 30.32,
+   "qid": "Q656"
+  },
+  "Salaga": {
+   "lat": 8.55,
+   "lng": -0.52,
+   "qid": "Q995578"
+  },
+  "Salvador, Bahia": {
+   "lat": -12.98,
+   "lng": -38.49,
+   "qid": "Q36947"
+  },
+  "Santana do Livramento": {
+   "lat": -30.89,
+   "lng": -55.53,
+   "qid": "Q917693"
+  },
+  "Santo André, São Paulo": {
+   "lat": -23.65,
+   "lng": -46.53,
+   "qid": "Q191652"
+  },
+  "Santos, São Paulo": {
+   "lat": -23.93,
+   "lng": -46.33,
+   "qid": "Q81882"
+  },
+  "Saratoga Springs, New York": {
+   "lat": 43.08,
+   "lng": -73.78,
+   "qid": "Q1144357"
+  },
+  "Savannah, Georgia": {
+   "lat": 32.05,
+   "lng": -81.1,
+   "qid": "Q83813"
+  },
+  "South Africa": {
+   "lat": -29,
+   "lng": 24,
+   "qid": "Q258"
+  },
+  "Soweto": {
+   "lat": -26.27,
+   "lng": 27.86,
+   "qid": "Q217426"
+  },
+  "São Manuel": {
+   "lat": -22.73,
+   "lng": -48.57,
+   "qid": "Q1760298"
+  },
+  "São Paulo": {
+   "lat": -23.55,
+   "lng": -46.63,
+   "qid": "Q174"
+  },
+  "São Sebastião do Paraíso": {
+   "lat": -20.92,
+   "lng": -46.99,
+   "qid": "Q1755708"
+  },
+  "Taguatinga": null,
+  "Taguatinga (Distrito Federal)": {
+   "lat": -15.83,
+   "lng": -48.06,
+   "qid": "Q734609"
+  },
+  "Taguatinga, Federal District": null,
+  "Teodoro Sampaio, Bahia": {
+   "lat": -12.3,
+   "lng": -38.64,
+   "qid": "Q22062859"
+  },
+  "Toronto": {
+   "lat": 43.67,
+   "lng": -79.39,
+   "qid": "Q172"
+  },
+  "Tougaloo College": {
+   "lat": 32.4,
+   "lng": -90.16,
+   "qid": "Q6603941"
+  },
+  "Trinidad": {
+   "lat": 10.46,
+   "lng": -61.25,
+   "qid": "Q128323"
+  },
+  "Visconde do Rio Branco, Minas Gerais": {
+   "lat": -21.01,
+   "lng": -42.84,
+   "qid": "Q1754796"
+  },
+  "Vitória, Espírito Santo": {
+   "lat": -20.31,
+   "lng": -40.3,
+   "qid": "Q168376"
+  },
+  "Washington, D.C.": {
+   "lat": 38.9,
+   "lng": -77.04,
+   "qid": "Q61"
+  },
+  "Yaoundé": {
+   "lat": 3.86,
+   "lng": 11.52,
+   "qid": "Q3808"
+  }
+ }
+}

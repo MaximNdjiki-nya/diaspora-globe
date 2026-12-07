@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "title": "Wikipedia: List of Cameroonian writers (women only)",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Cameroonian_writers",
+    "coverage": "Linked from List of African writers by country. 86 entries parsed, from 'Boé A-Amang' to 'Donald Besong'; 50 have articles, of which 22 are women per Wikidata P21.",
+    "selection": "Women (Wikidata P21) born in Cameroon to Cameroonian families with at least one confirmed work centering Black women. Entries without articles (gender and details unconfirmable) are left out.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'cm_'. Birthplaces from Wikidata P19/P625 (current country); setting coordinates from Wikidata P625. Mbue's works and Tang's associated birthplace were supplied by the project owner.",
+    "author_count": 9,
+    "work_count": 10,
+    "place_count": 6,
+    "duplicates_skipped": [
+      {
+        "name": "Calixthe Beyala",
+        "reason": "already listed as Calixthe Beyala in black_women_writers.json"
+      },
+      {
+        "name": "Werewere Liking",
+        "reason": "already listed as Werewere Liking in black_women_writers.json"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Denise Epoté",
+        "reason": "television journalist; no literary work"
+      },
+      {
+        "name": "Rose Epie Mbole",
+        "reason": "television presenter; no literary work"
+      },
+      {
+        "name": "Anne Mireille Nzouankeu",
+        "reason": "journalist; no book-length work"
+      },
+      {
+        "name": "Ernestine Ouandié",
+        "reason": "journalist; no named work"
+      },
+      {
+        "name": "Veye Tatah",
+        "reason": "computer scientist and journalist; no literary work"
+      }
+    ],
+    "needs_review": [
+      {
+        "name": "Marie-Therese Assiga Ahanda",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Philomène Bassek",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Jeanne-Louise Djanga",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Suzanne Kala Lobè",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Jeanne Ngo Mai",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Careen Pilo",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "cm_a1",
+      "name": "Hemley Boum",
+      "years": "b. 1973",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Douala",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 4.05,
+        "lng": 9.7,
+        "place_id": "cm_p1"
+      },
+      "bio": "Cameroonian novelist, winner of the Grand prix littéraire d'Afrique noire.",
+      "wikidata": "Q8404077",
+      "works": [
+        {
+          "id": "cm_a1w1",
+          "title": "Le Clan des femmes",
+          "year": "2010",
+          "description": "The story of an African woman in the early 20th century, drawn from memories of the author's grandmother, dealing with polygamy.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a2",
+      "name": "Lydie Dooh Bunya",
+      "years": "1933–2020",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Douala",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 4.05,
+        "lng": 9.7,
+        "place_id": "cm_p1"
+      },
+      "bio": "Paris-based Cameroonian journalist, writer and feminist.",
+      "wikidata": "Q27973875",
+      "works": [
+        {
+          "id": "cm_a2w1",
+          "title": "La Brise du jour",
+          "year": "1977",
+          "description": "A novel drawn from her childhood in Cameroon and a testimony on the condition of women, likening marriage to the sale of a deed.",
+          "settings": [
+            {
+              "place": "Cameroon",
+              "country": "Cameroon",
+              "lat": 5.13,
+              "lng": 12.65,
+              "note": "",
+              "place_id": "cm_p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm_a3",
+      "name": "Frieda Ekotto",
+      "years": "b. 1959",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Cameroon (town not recorded)",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 5.13,
+        "lng": 12.65,
+        "place_id": "cm_p2"
+      },
+      "bio": "Francophone novelist and critic, professor at the University of Michigan.",
+      "wikidata": "Q15430709",
+      "works": [
+        {
+          "id": "cm_a3w1",
+          "title": "Chuchote pas trop (Don't Whisper Too Much)",
+          "year": "2005",
+          "description": "A love affair between two women, Siliki and Ada, described as the first positive depiction of love between women in an African setting.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a4",
+      "name": "Thérèse Kuoh-Moukouri",
+      "years": "b. 1938",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Yaoundé",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 3.86,
+        "lng": 11.52,
+        "place_id": "cm_p3"
+      },
+      "bio": "Feminist and author, president of the Union of African and Malagasy Women.",
+      "wikidata": "Q7799902",
+      "works": [
+        {
+          "id": "cm_a4w1",
+          "title": "Rencontres essentielles (Essential Encounters)",
+          "year": "1969",
+          "description": "One of the earliest novels by a woman in francophone Africa: Flo struggles to keep her husband after she is found to be infertile.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a5",
+      "name": "Evelyne Mpoudi Ngolé",
+      "years": "b. 1953",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Yaoundé",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 3.86,
+        "lng": 11.52,
+        "place_id": "cm_p3"
+      },
+      "bio": "French-language novelist and educator.",
+      "wikidata": "Q22957919",
+      "works": [
+        {
+          "id": "cm_a5w1",
+          "title": "Sous la cendre le feu (Fire under the Ashes)",
+          "year": "1990",
+          "description": "On African women caught between traditional life and the modern world, and the barriers to their education.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a6",
+      "name": "Florence Tsagué Assopgoum",
+      "years": "b. 1977",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Bafou-Djuttitsa",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 5.47,
+        "lng": 10.12,
+        "place_id": "cm_p4"
+      },
+      "bio": "Political scientist, poet and novelist.",
+      "wikidata": "Q3074036",
+      "works": [
+        {
+          "id": "cm_a6w1",
+          "title": "Famous Women, Unknown Co-Wives",
+          "year": "2009",
+          "description": "A novel on discrimination against women and girls in Cameroonian inheritance, polygamy and child abuse.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a7",
+      "name": "Delphine Zanga Tsogo",
+      "years": "1935–2020",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lomié",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 3.17,
+        "lng": 13.65,
+        "place_id": "cm_p5"
+      },
+      "bio": "Writer, feminist and member of the National Assembly (1965–1972).",
+      "wikidata": "Q19364927",
+      "works": [
+        {
+          "id": "cm_a7w1",
+          "title": "Vies de femmes (Women's Lives)",
+          "year": "1983",
+          "description": "Her first novel, joining storytelling with feminist advocacy for Cameroonian women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a8",
+      "name": "Alice Delphine Tang",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Yaoundé (taught there; birthplace unconfirmed)",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 3.86,
+        "lng": 11.52,
+        "place_id": "cm_p3"
+      },
+      "bio": "Literary scholar at the University of Yaoundé I who writes on francophone women novelists.",
+      "wikidata": "Q110063085",
+      "works": [
+        {
+          "id": "cm_a8w1",
+          "title": "Feminine Writing and African Tradition: The Introduction of \"Mbock Bassa\" into the Novelistic Aesthetics of Werewere Liking",
+          "year": "2009",
+          "description": "A study of how Werewere Liking draws Bassa tradition into her novels.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cm_a9",
+      "name": "Imbolo Mbue",
+      "years": "b. 1982",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Limbe",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 4.02,
+        "lng": 9.22,
+        "place_id": "cm_p6"
+      },
+      "bio": "Cameroonian-American novelist and PEN/Faulkner Award winner based in New York.",
+      "wikidata": "Q23816363",
+      "works": [
+        {
+          "id": "cm_a9w1",
+          "title": "How Beautiful We Were",
+          "year": "2021",
+          "description": "Thula, a girl from a fictional African village, grows up to lead its resistance against an American oil company.",
+          "settings": []
+        },
+        {
+          "id": "cm_a9w2",
+          "title": "Behold the Dreamers",
+          "year": "2016",
+          "description": "Alternates between Jende, a Cameroonian immigrant in New York, and his wife Neni, whose story of immigration and motherhood fills half the book.",
+          "settings": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "cm_p1",
+      "name": "Douala",
+      "country": "Cameroon",
+      "lat": 4.05,
+      "lng": 9.7,
+      "authors_born_here": [
+        "cm_a1",
+        "cm_a2"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "cm_p2",
+      "name": "Cameroon",
+      "country": "Cameroon",
+      "lat": 5.13,
+      "lng": 12.65,
+      "authors_born_here": [
+        "cm_a3"
+      ],
+      "books_set_here": [
+        "cm_a2w1"
+      ]
+    },
+    {
+      "id": "cm_p3",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.86,
+      "lng": 11.52,
+      "authors_born_here": [
+        "cm_a4",
+        "cm_a5",
+        "cm_a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "cm_p4",
+      "name": "Bafou-Djuttitsa",
+      "country": "Cameroon",
+      "lat": 5.47,
+      "lng": 10.12,
+      "authors_born_here": [
+        "cm_a6"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "cm_p5",
+      "name": "Lomié",
+      "country": "Cameroon",
+      "lat": 3.17,
+      "lng": 13.65,
+      "authors_born_here": [
+        "cm_a7"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "cm_p6",
+      "name": "Limbe",
+      "country": "Cameroon",
+      "lat": 4.02,
+      "lng": 9.22,
+      "authors_born_here": [
+        "cm_a9"
+      ],
+      "books_set_here": []
+    }
+  ]
+}

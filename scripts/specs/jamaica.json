@@ -1,0 +1,597 @@
+{
+ "file": "wikipedia_jamaica.json",
+ "prefix": "jm",
+ "meta": {
+  "title": "Wikipedia: List of Jamaican women writers",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_Jamaican_women_writers",
+  "coverage": "Full list: 60 entries, from 'Opal Palmer Adisa' to 'Fiona Zedde' (59 with articles).",
+  "selection": "Only writers whose African descent is stated in the article or categories, or who appear in Margaret Busby's Daughters of Africa anthologies (writing by women of African descent), with a confirmed work centering Black women. White, Lebanese and other stated non-African backgrounds are in meta.excluded; writers whose identity isn't stated are flagged as probable in meta.needs_review.",
+  "notes": "Same schema as black_women_writers.json. IDs are prefixed 'jm_'. Birthplaces from Wikidata P19/P625 (current country); setting coordinates from Wikidata P625. Honor Ford-Smith (mixed race) was included on the project owner's decision. Works for Pollard (Homestretch), Cooper, Silvera, Bennett-Coverley, Brewster, Adisa, Hazel Campbell, Powell, Shepherd, Shirley and Zedde were supplied by the project owner."
+ },
+ "authors": [
+  {
+   "name": "Amy Jacques Garvey",
+   "qid": "Q481874",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Journalist, Black feminist and Pan-Africanist; second wife of Marcus Garvey.",
+   "works": [
+    {
+     "title": "“Our Women and What They Think” (Negro World page)",
+     "year": "",
+     "description": "Her section of the UNIA newspaper on the struggles of Black women and the importance of their education.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Beverley Bryan",
+   "qid": "Q43680810",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Educationist, founding member of the Brixton Black Women's Group and former British Black Panther.",
+   "works": [
+    {
+     "title": "The Heart of the Race: Black Women's Lives in Britain",
+     "year": "1985",
+     "description": "Co-written with Stella Dadzie and Suzanne Scafe from the stories of Black women in Britain.",
+     "settings": [
+      {
+       "place": "Brixton, London",
+       "country": "United Kingdom",
+       "wiki": "Brixton",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Claudia Rankine",
+   "qid": "Q2978433",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican-American poet, essayist and playwright.",
+   "works": [
+    {
+     "title": "Citizen: An American Lyric",
+     "year": "2014",
+     "description": "Poems and essays on everyday racism in America. Won the National Book Critics Circle Award.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Elean Thomas",
+   "qid": "Q20827618",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, novelist and activist for Caribbean women's rights.",
+   "works": [
+    {
+     "title": "Word Rhythms from the Life of a Woman",
+     "year": "1986",
+     "description": "Her first poetry collection.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jean \"Binta\" Breeze",
+   "qid": "Q3170263",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "The first woman to write and perform dub poetry.",
+   "works": [
+    {
+     "title": "Riddym Ravings",
+     "year": "1988",
+     "description": "Her first book, whose title poem is also known as \"The Mad Woman's Poem\".",
+     "settings": []
+    },
+    {
+     "title": "The Fifth Figure",
+     "year": "2006",
+     "description": "A book in verse about five generations of Black British women.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Jacqueline Bishop",
+   "qid": "Q47542153",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Writer, artist and NYU professor, founder of the journal Calabash.",
+   "works": [
+    {
+     "title": "My Mother Who Is Me: Life Stories from Jamaican Women in New York",
+     "year": "2006",
+     "description": "Life stories of Jamaican women who migrated to New York.",
+     "settings": [
+      {
+       "place": "New York City",
+       "country": "United States",
+       "wiki": "New York City",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Joan Riley",
+   "qid": "Q6205399",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican-British novelist.",
+   "works": [
+    {
+     "title": "The Unbelonging",
+     "year": "1985",
+     "description": "Her debut novel, considered the first by a woman about the Black experience in Britain.",
+     "settings": [
+      {
+       "place": "England",
+       "country": "United Kingdom",
+       "wiki": "England",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "birthplace": {
+    "city": "Jamaica (town not recorded)",
+    "country": "Jamaica"
+   }
+  },
+  {
+   "name": "Lorna Goodison",
+   "qid": "Q15499660",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, essayist and memoirist, professor emerita at the University of Michigan.",
+   "works": [
+    {
+     "title": "I Am Becoming My Mother",
+     "year": "1986",
+     "description": "Poems; won the Commonwealth Writers' Prize.",
+     "settings": []
+    },
+    {
+     "title": "From Harvey River: A Memoir of My Mother and Her Island",
+     "year": "2007",
+     "description": "A memoir of her mother and Jamaica.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Pamela Mordecai",
+   "qid": "Q7129220",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, novelist and anthologist who lives in Canada.",
+   "works": [
+    {
+     "title": "Jamaica Woman (co-editor, with Mervyn Morris)",
+     "year": "1980",
+     "description": "A landmark anthology of poems by Jamaican women.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Olive Senior",
+   "qid": "Q14020832",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, novelist and non-fiction writer based in Toronto.",
+   "works": [
+    {
+     "title": "Working Miracles: Women's Lives in the English-Speaking Caribbean",
+     "year": "1991",
+     "description": "A study of Caribbean women's lives.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Velma Pollard",
+   "qid": "Q19666215",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet and fiction writer.",
+   "works": [
+    {
+     "title": "Considering Woman",
+     "year": "1989",
+     "description": "Short stories centered on Jamaican women.",
+     "settings": []
+    },
+    {
+     "title": "Homestretch",
+     "year": "1994",
+     "description": "A novella centered on Jamaican women.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Una Marson",
+   "qid": "Q7882122",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Feminist, activist and writer, the first Black woman employed by the BBC.",
+   "works": [
+    {
+     "title": "Tropic Reveries",
+     "year": "1930",
+     "description": "Her first poetry collection, on love and nature with feminist elements.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Nicole Dennis-Benn",
+   "qid": "Q27942334",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican novelist living in New York.",
+   "works": [
+    {
+     "title": "Here Comes the Sun",
+     "year": "2016",
+     "description": "Her debut novel; her fiction takes on homophobia, the sexualization of young girls, race and class.",
+     "settings": []
+    },
+    {
+     "title": "“The Day I Learnt to Accept that My Dark Skin was Beautiful”",
+     "year": "",
+     "description": "An essay on colorism and her own dark skin.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Beverley East",
+   "qid": "Q16185325",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Handwriting analyst and the first woman of colour qualified as a graphologist and forensic document examiner.",
+   "works": [
+    {
+     "title": "Bat Mitzvah Girl – Memories of a Jamaican Child",
+     "year": "2013",
+     "description": "Her memoir of a Jamaican childhood.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Honor Ford-Smith",
+   "qid": "Q5896794",
+   "region": "North America",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican actress, playwright, scholar and poet of mixed heritage; co-founder and artistic director of the Sistren Theatre Collective of working-class Jamaican women.",
+   "works": [
+    {
+     "title": "Lionheart Gal: Life Stories of Jamaican Women (editor)",
+     "year": "1986",
+     "description": "Life stories of the working-class Jamaican women of Sistren, which she edited and contributed to.",
+     "settings": [
+      {
+       "place": "Jamaica",
+       "country": "Jamaica",
+       "wiki": "Jamaica",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "title": "My Mother's Last Dance",
+     "year": "1996",
+     "description": "A poetry collection, later adapted for the stage.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Carolyn Cooper",
+   "qid": "Q1044636",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Author, essayist and literary scholar, former professor of literary and cultural studies at UWI Mona.",
+   "works": [
+    {
+     "title": "Noises in the Blood",
+     "year": "1993",
+     "description": "Scholarship on gender, women's sexuality and voice in Jamaican popular culture.",
+     "settings": []
+    },
+    {
+     "title": "Sound Clash",
+     "year": "2004",
+     "description": "Further work on gender and women's sexuality in Jamaican popular culture.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Makeda Silvera",
+   "qid": "Q577826",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican Canadian writer and co-founder of Sister Vision Press, a press for women of colour.",
+   "works": [
+    {
+     "title": "Silenced",
+     "year": "1983",
+     "description": "Oral histories of Caribbean women domestic workers in Canada.",
+     "settings": []
+    },
+    {
+     "title": "The Heart Does Not Bend",
+     "year": "2002",
+     "description": "A Jamaican family held together by its grandmother.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Louise Bennett-Coverley",
+   "qid": "Q965821",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Poet, folklorist and actress (\"Miss Lou\") who wrote in Jamaican Patois; the first Black student at RADA.",
+   "works": [
+    {
+     "title": "Jamaica Labrish",
+     "year": "1966",
+     "description": "Patois poems, many spoken by Jamaican women such as market women and gossiping neighbors.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Yvonne Brewster",
+   "qid": "Q8062424",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Actress, director and founder of Talawa Theatre; the UK's first Black woman drama student.",
+   "works": [
+    {
+     "title": "The Undertaker's Daughter",
+     "year": "2004",
+     "description": "Her memoir.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Opal Palmer Adisa",
+   "qid": "Q7095548",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican and American poet, novelist and performance artist.",
+   "works": [
+    {
+     "title": "It Begins with Tears",
+     "year": "1997",
+     "description": "A novel set among women in a Jamaican village.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Hazel Campbell",
+   "qid": "Q61484411",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Short story writer, children's author, teacher and editor.",
+   "works": [
+    {
+     "title": "Woman's Tongue",
+     "year": "1985",
+     "description": "Short stories.",
+     "settings": []
+    }
+   ],
+   "birthplace": {
+    "city": "Jamaica (town not recorded)",
+    "country": "Jamaica"
+   }
+  },
+  {
+   "name": "Patricia Powell",
+   "qid": "Q7145797",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican novelist who moved to the US in her late teens.",
+   "works": [
+    {
+     "title": "Me Dying Trial",
+     "year": "1993",
+     "description": "A Jamaican woman leaves an abusive marriage.",
+     "settings": []
+    }
+   ],
+   "birthplace": {
+    "city": "Jamaica (town not recorded)",
+    "country": "Jamaica"
+   }
+  },
+  {
+   "name": "Verene Shepherd",
+   "qid": "Q15095144",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Social historian at UWI Mona and director of its Institute for Gender and Development Studies.",
+   "works": [
+    {
+     "title": "Women in Caribbean History (editor)",
+     "year": "1999",
+     "description": "A history of Caribbean women.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Tanya Shirley",
+   "qid": "Q55237284",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican poet.",
+   "works": [
+    {
+     "title": "She Who Sleeps with Bones",
+     "year": "2009",
+     "description": "Her debut poetry collection.",
+     "settings": []
+    }
+   ],
+   "birthplace": {
+    "wiki": "Jamaica",
+    "city": "Jamaica (town not recorded)",
+    "country": "Jamaica"
+   }
+  },
+  {
+   "name": "Fiona Zedde",
+   "qid": "Q5451132",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Jamaican-born American novelist (pen name of Fiona Lewis).",
+   "works": [
+    {
+     "title": "Bliss",
+     "year": "2005",
+     "description": "Her debut romance, centered on Black Caribbean women; a Lambda Literary Award finalist.",
+     "settings": []
+    }
+   ]
+  }
+ ],
+ "duplicates_skipped": [
+  {
+   "name": "Erna Brodber",
+   "reason": "already listed as Erna Brodber in black_women_writers.json"
+  },
+  {
+   "name": "Michelle Cliff",
+   "reason": "already listed as Michelle Cliff in black_women_writers.json"
+  },
+  {
+   "name": "Nalo Hopkinson",
+   "reason": "already listed as Nalo Hopkinson in black_women_writers.json"
+  },
+  {
+   "name": "Andrea Levy",
+   "reason": "already listed as Andrea Levy in black_women_writers.json"
+  },
+  {
+   "name": "Mary Seacole",
+   "reason": "already listed as Mary Seacole in black_women_writers.json"
+  },
+  {
+   "name": "Sylvia Wynter",
+   "reason": "already listed as Sylvia Wynter in black_women_writers.json"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Louisa Wells Aikman",
+   "reason": "American loyalist author"
+  },
+  {
+   "name": "Mary Anne Barker",
+   "reason": "English author"
+  },
+  {
+   "name": "Eliot Bliss",
+   "reason": "Jamaican-born English novelist of Anglo-Irish descent"
+  },
+  {
+   "name": "Lady Colin Campbell",
+   "reason": "of Lebanese and European descent"
+  }
+ ],
+ "needs_review": [
+  {
+   "name": "Tonya R. Moore",
+   "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+  },
+  {
+   "name": "Vera Bell",
+   "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+  },
+  {
+   "name": "Amy Bailey",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Gwyneth Barber Wood",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Cedella Booker",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Margaret Cezair-Thompson",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Christine Craig",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Jean D'Costa",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Delores Gauntlett",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Olive Lewin",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Heather Little-White",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Alecia McKenzie",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Kellie Magnus",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Kara Miller",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Kayla Perrin",
+   "reason": "identity and genre confirmed by the project owner (romance and suspense with Black women protagonists); a specific title is still needed"
+  },
+  {
+   "name": "Helen Pyne-Timothy",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Heather Royes",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Stephanie Saulter",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  },
+  {
+   "name": "Vanessa Spence",
+   "reason": "probably of African descent, but the article doesn't state it; confirm identity and a work"
+  }
+ ]
+}

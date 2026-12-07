@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "A Celebration of Women Writers (UPenn): West Indies Writers",
+    "source_url": "https://digital.library.upenn.edu/women/_generate/WEST%20INDIES.html",
+    "coverage": "Full page: 92 entries parsed, from 'Anim-Addo, Joan' to 'Wilson, Cynthia'.",
+    "selection": "Only women whose Black/African-descended identity is confirmed by the fetched Wikipedia article text or its categories (e.g. 'Black British women writers'), with at least one confirmed work that centers Black women or the Black woman's experience. Entries with no Wikipedia/Wikidata record, and people whose identity could not be confirmed, are left out entirely (not logged). Women confirmed to be of other backgrounds are listed in meta.excluded.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'pennwi_'. Birthplaces from Wikidata P19/P625 unless noted; setting coordinates from Wikidata P625 of the named place. Settings listed only where a fetched source states them.",
+    "author_count": 9,
+    "work_count": 12,
+    "place_count": 9,
+    "duplicates_skipped": [
+      {
+        "name": "Dionne Brand",
+        "reason": "already listed as Dionne Brand in black_women_writers.json"
+      },
+      {
+        "name": "Rosa Guy",
+        "reason": "already listed as Rosa Guy in penn_african_american_A-K.json"
+      },
+      {
+        "name": "Merle Hodge",
+        "reason": "already listed as Merle Hodge in black_women_writers.json"
+      },
+      {
+        "name": "Paule Marshall",
+        "reason": "already listed as Paule Marshall in black_women_writers.json"
+      },
+      {
+        "name": "Elizabeth Nunez",
+        "reason": "already listed as Elizabeth Nunez in penn_african_american_L-Z.json"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Ramabai Espinet",
+        "reason": "Indo-Trinidadian (not of African descent)"
+      },
+      {
+        "name": "Shani Mootoo",
+        "reason": "of Indian descent (not of African descent)"
+      },
+      {
+        "name": "Lakshmi Persaud",
+        "reason": "of Indian descent (not of African descent)"
+      },
+      {
+        "name": "Mary Fisher",
+        "reason": "17th-century English Quaker missionary"
+      },
+      {
+        "name": "Henrietta A. Huxley",
+        "reason": "English poet born in the West Indies"
+      },
+      {
+        "name": "Maria Riddell",
+        "reason": "Scottish-resident poet, daughter of a colonial governor"
+      },
+      {
+        "name": "Ella M. Hart Bennett",
+        "reason": "English author (An English Girl in Japan)"
+      }
+    ],
+    "needs_review": [
+      {
+        "name": "M. NourbeSe Philip",
+        "reason": "fetched sources don't describe Harriet's Daughter or She Tries Her Tongue, Her Silence Softly Breaks; Zong! (2008) is about a massacre of enslaved Africans"
+      },
+      {
+        "name": "Dorothea Smartt",
+        "reason": "fetched sources don't describe Connecting Medium, Ship Shape, or Medusa"
+      },
+      {
+        "name": "Althea Romeo-Mark",
+        "reason": "fetched sources don't describe her poetry collections"
+      },
+      {
+        "name": "Rita Cox",
+        "reason": "storyteller and Black community leader; no named written work in fetched sources"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "pennwi_a1",
+      "name": "Joan Anim-Addo",
+      "years": "b. 1948",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Grenada",
+        "state": "",
+        "country": "Grenada",
+        "lat": 12.1,
+        "lng": -61.7,
+        "place_id": "pennwi_p1"
+      },
+      "bio": "Grenadian-born scholar, poet, and publisher who co-founded the world's first MA in Black British Literature at Goldsmiths.",
+      "wikidata": "Q43998314",
+      "works": [
+        {
+          "id": "pennwi_a1w1",
+          "title": "Touching the Body: History, Language and African-Caribbean Women's Writing",
+          "year": "2007",
+          "description": "A literary history of African Caribbean women's writing.",
+          "settings": []
+        },
+        {
+          "id": "pennwi_a1w2",
+          "title": "Imoinda",
+          "year": "2008",
+          "description": "A libretto rewriting Aphra Behn's Oroonoko around its African heroine, Imoinda.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a2",
+      "name": "Mayotte Capécia",
+      "years": "1916–1955",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Le Carbet",
+        "state": "",
+        "country": "Martinique",
+        "lat": 14.65,
+        "lng": -61.02,
+        "place_id": "pennwi_p2"
+      },
+      "bio": "Martinican writer (born Lucette Céranus) whose first novel was the first book published in France by a woman of color.",
+      "wikidata": "Q18421742",
+      "works": [
+        {
+          "id": "pennwi_a2w1",
+          "title": "I Am a Martinican Woman (Je suis martiniquaise)",
+          "year": "1948",
+          "description": "A semi-autobiographical novel whose heroine shares the author's pen name; Frantz Fanon attacked it, and later critics have reread it.",
+          "settings": [
+            {
+              "place": "Martinique",
+              "country": "Martinique",
+              "lat": 14.65,
+              "lng": -61.02,
+              "note": "",
+              "place_id": "pennwi_p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a3",
+      "name": "Ina Césaire",
+      "years": "1942–2025",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Fort-de-France",
+        "state": "",
+        "country": "Martinique",
+        "lat": 14.6,
+        "lng": -61.07,
+        "place_id": "pennwi_p2"
+      },
+      "bio": "Martinican playwright and ethnographer, daughter of Aimé and Suzanne Césaire, whose plays draw on Caribbean oral storytelling.",
+      "wikidata": "Q12891665",
+      "works": [
+        {
+          "id": "pennwi_a3w1",
+          "title": "Mémoires d'Isles, Maman N. et Maman F. (Island Memories)",
+          "year": "1985",
+          "description": "A play named for its two women, Maman N. and Maman F., built from Caribbean memory and storytelling.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a4",
+      "name": "Merle Collins",
+      "years": "b. 1950",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Aruba (raised in Grenada)",
+        "state": "",
+        "country": "Aruba",
+        "lat": 12.52,
+        "lng": -69.97,
+        "place_id": "pennwi_p3"
+      },
+      "bio": "Grenadian poet, novelist, and professor at the University of Maryland.",
+      "wikidata": "Q6819673",
+      "works": [
+        {
+          "id": "pennwi_a4w1",
+          "title": "Angel",
+          "year": "1987",
+          "description": "Her first novel, about a young woman coming of age through Grenada's political turmoil.",
+          "settings": [
+            {
+              "place": "Grenada",
+              "country": "Grenada",
+              "lat": 12.1,
+              "lng": -61.7,
+              "note": "",
+              "place_id": "pennwi_p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a5",
+      "name": "Françoise Ega",
+      "years": "1920–1976",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Le Morne-Rouge",
+        "state": "",
+        "country": "Martinique",
+        "lat": 14.77,
+        "lng": -61.13,
+        "place_id": "pennwi_p2"
+      },
+      "bio": "Martinican writer and community organizer for Caribbean migrants in Marseille.",
+      "wikidata": "Q16946228",
+      "works": [
+        {
+          "id": "pennwi_a5w1",
+          "title": "Le temps des Madras",
+          "year": "1966",
+          "description": "An autobiographical novel of her childhood in the Martinican countryside.",
+          "settings": [
+            {
+              "place": "Martinique",
+              "country": "Martinique",
+              "lat": 14.65,
+              "lng": -61.02,
+              "note": "",
+              "place_id": "pennwi_p2"
+            }
+          ]
+        },
+        {
+          "id": "pennwi_a5w2",
+          "title": "Lettres à une noire (Letters to a Black Woman)",
+          "year": "1979",
+          "description": "An autobiographical novel of her years working as a cleaner in the south of France while trying to write.",
+          "settings": [
+            {
+              "place": "Marseille",
+              "country": "France",
+              "lat": 43.3,
+              "lng": 5.38,
+              "note": "",
+              "place_id": "pennwi_p4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a6",
+      "name": "Beryl Gilroy",
+      "years": "1924–2001",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Springlands (now Corriverton), British Guiana",
+        "state": "",
+        "country": "Guyana",
+        "lat": 5.89,
+        "lng": -57.14,
+        "place_id": "pennwi_p5"
+      },
+      "bio": "Guyanese educator, novelist, and psychotherapist who became London's first Black head teacher.",
+      "wikidata": "Q4896071",
+      "works": [
+        {
+          "id": "pennwi_a6w1",
+          "title": "Black Teacher",
+          "year": "1976",
+          "description": "A memoir, part fiction, of her experiences as a Black teacher in London schools.",
+          "settings": [
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "pennwi_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a7",
+      "name": "Amryl Johnson",
+      "years": "1944–2001",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Tunapuna",
+        "state": "",
+        "country": "Trinidad and Tobago",
+        "lat": 10.63,
+        "lng": -61.38,
+        "place_id": "pennwi_p7"
+      },
+      "bio": "Trinidad-born poet and travel writer who lived most of her life in Britain.",
+      "wikidata": "Q27966492",
+      "works": [
+        {
+          "id": "pennwi_a7w1",
+          "title": "Sequins for a Ragged Hem",
+          "year": "1988",
+          "description": "An account of her return to Trinidad as a troubled homecoming; the house where she was born had been torn down.",
+          "settings": [
+            {
+              "place": "Trinidad",
+              "country": "Trinidad and Tobago",
+              "lat": 10.46,
+              "lng": -61.25,
+              "note": "",
+              "place_id": "pennwi_p7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a8",
+      "name": "Althea Prince",
+      "years": "b. 1945",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Antigua",
+        "state": "",
+        "country": "Antigua and Barbuda",
+        "lat": 17.09,
+        "lng": -61.8,
+        "place_id": "pennwi_p8"
+      },
+      "bio": "Antiguan-born Black Canadian author, editor, and professor.",
+      "wikidata": "Q19276871",
+      "works": [
+        {
+          "id": "pennwi_a8w1",
+          "title": "The Politics of Black Women's Hair",
+          "year": "2009",
+          "description": "A study of what hair means for Black women's identity and experience of discrimination.",
+          "settings": []
+        },
+        {
+          "id": "pennwi_a8w2",
+          "title": "The Black Notes: Fresh Writing by Black Women and Girls (editor)",
+          "year": "2017",
+          "description": "An anthology of new writing by Black women and girls.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "pennwi_a9",
+      "name": "Yvonne Weekes",
+      "years": "b. 1958",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "London (parents from Montserrat)",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 51.51,
+        "lng": -0.13,
+        "place_id": "pennwi_p6"
+      },
+      "bio": "Montserratian writer and theater director, the island's first director of culture.",
+      "wikidata": "Q100200684",
+      "works": [
+        {
+          "id": "pennwi_a9w1",
+          "title": "Volcano",
+          "year": "2006",
+          "description": "A memoir of living through the Soufrière Hills eruption on Montserrat in the 1990s.",
+          "settings": [
+            {
+              "place": "Montserrat",
+              "country": "Montserrat",
+              "lat": 16.75,
+              "lng": -62.2,
+              "note": "",
+              "place_id": "pennwi_p9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "pennwi_p1",
+      "name": "Grenada",
+      "country": "Grenada",
+      "lat": 12.1,
+      "lng": -61.7,
+      "authors_born_here": [
+        "pennwi_a1"
+      ],
+      "books_set_here": [
+        "pennwi_a4w1"
+      ]
+    },
+    {
+      "id": "pennwi_p2",
+      "name": "Fort-de-France",
+      "country": "Martinique",
+      "lat": 14.65,
+      "lng": -61.02,
+      "authors_born_here": [
+        "pennwi_a2",
+        "pennwi_a3",
+        "pennwi_a5"
+      ],
+      "books_set_here": [
+        "pennwi_a2w1",
+        "pennwi_a5w1"
+      ]
+    },
+    {
+      "id": "pennwi_p3",
+      "name": "Aruba",
+      "country": "Aruba",
+      "lat": 12.52,
+      "lng": -69.97,
+      "authors_born_here": [
+        "pennwi_a4"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "pennwi_p4",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.3,
+      "lng": 5.38,
+      "authors_born_here": [],
+      "books_set_here": [
+        "pennwi_a5w2"
+      ]
+    },
+    {
+      "id": "pennwi_p5",
+      "name": "Springlands",
+      "country": "Guyana",
+      "lat": 5.89,
+      "lng": -57.14,
+      "authors_born_here": [
+        "pennwi_a6"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "pennwi_p6",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lng": -0.13,
+      "authors_born_here": [
+        "pennwi_a9"
+      ],
+      "books_set_here": [
+        "pennwi_a6w1"
+      ]
+    },
+    {
+      "id": "pennwi_p7",
+      "name": "Tunapuna",
+      "country": "Trinidad and Tobago",
+      "lat": 10.63,
+      "lng": -61.38,
+      "authors_born_here": [
+        "pennwi_a7"
+      ],
+      "books_set_here": [
+        "pennwi_a7w1"
+      ]
+    },
+    {
+      "id": "pennwi_p8",
+      "name": "Antigua",
+      "country": "Antigua and Barbuda",
+      "lat": 17.09,
+      "lng": -61.8,
+      "authors_born_here": [
+        "pennwi_a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "pennwi_p9",
+      "name": "Montserrat",
+      "country": "Montserrat",
+      "lat": 16.75,
+      "lng": -62.2,
+      "authors_born_here": [],
+      "books_set_here": [
+        "pennwi_a9w1"
+      ]
+    }
+  ]
+}

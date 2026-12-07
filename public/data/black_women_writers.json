@@ -1,0 +1,5546 @@
+{
+  "meta": {
+    "title": "Black Women Writers of the Diaspora",
+    "notes": "Coordinates are approximate (city level). Places within ~0.25 degrees are merged in `places`. Settings with note 'fictional' are invented places plotted at the real area they are modeled on. Essays and theory without a specific place have empty settings.",
+    "author_count": 92,
+    "work_count": 130,
+    "place_count": 137
+  },
+  "authors": [
+    {
+      "id": "a1",
+      "name": "Maria W. Stewart",
+      "years": "1803–1879",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Hartford",
+        "state": "Connecticut",
+        "country": "United States",
+        "lat": 41.76,
+        "lng": -72.68,
+        "place_id": "p1"
+      },
+      "bio": "An abolitionist, teacher, and the first American-born woman known to give public political speeches to mixed audiences. Her lectures in Boston in the early 1830s called on Black women to pursue education, economic independence, and moral leadership.",
+      "works": [
+        {
+          "id": "a1w1",
+          "title": "Lectures and essays (1831–1833)",
+          "year": "",
+          "description": "Speeches and writings, collected in Maria W. Stewart, America's First Black Woman Political Writer (ed. Marilyn Richardson, 1987), urging Black women to claim public voice and resist both racial and gender subordination.",
+          "settings": [
+            {
+              "place": "Boston",
+              "country": "United States",
+              "lat": 42.36,
+              "lng": -71.06,
+              "note": "where the lectures were delivered",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Sojourner Truth",
+      "years": "c. 1797–1883",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Swartekill (Ulster County)",
+        "state": "New York",
+        "country": "United States",
+        "lat": 41.83,
+        "lng": -74.04,
+        "place_id": "p3"
+      },
+      "bio": "Born into slavery in Dutch-speaking upstate New York, she freed herself in 1826 and became one of the most powerful abolitionist and women's rights speakers of the 19th century.",
+      "works": [
+        {
+          "id": "a2w1",
+          "title": "Narrative of Sojourner Truth",
+          "year": "1850",
+          "description": "Her life story, dictated to Olive Gilbert, describing enslavement, separation from her children, and her successful lawsuit to recover her son.",
+          "settings": [
+            {
+              "place": "Ulster County, NY",
+              "country": "United States",
+              "lat": 41.83,
+              "lng": -74.04,
+              "note": "",
+              "place_id": "p3"
+            }
+          ]
+        },
+        {
+          "id": "a2w2",
+          "title": "“Ain’t I a Woman?” (Akron speech)",
+          "year": "1851",
+          "description": "Her famous address to the Ohio Women's Rights Convention, challenging the idea that womanhood meant fragility by pointing to the labor and suffering of enslaved women.",
+          "settings": [
+            {
+              "place": "Akron, OH",
+              "country": "United States",
+              "lat": 41.08,
+              "lng": -81.52,
+              "note": "where the speech was given",
+              "place_id": "p4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Harriet Jacobs",
+      "years": "1813–1897",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Edenton",
+        "state": "North Carolina",
+        "country": "United States",
+        "lat": 36.06,
+        "lng": -76.61,
+        "place_id": "p5"
+      },
+      "bio": "Escaped slavery after hiding for nearly seven years in a tiny crawlspace in her grandmother's attic, later working as an abolitionist and relief worker.",
+      "works": [
+        {
+          "id": "a3w1",
+          "title": "Incidents in the Life of a Slave Girl",
+          "year": "1861",
+          "description": "Written under the name Linda Brent, it exposes the sexual exploitation enslaved women faced and Jacobs's fight to protect her children and win freedom.",
+          "settings": [
+            {
+              "place": "Edenton, NC",
+              "country": "United States",
+              "lat": 36.06,
+              "lng": -76.61,
+              "note": "",
+              "place_id": "p5"
+            },
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.71,
+              "lng": -74.01,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "name": "Harriet E. Wilson",
+      "years": "1825–1900",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Milford",
+        "state": "New Hampshire",
+        "country": "United States",
+        "lat": 42.84,
+        "lng": -71.65,
+        "place_id": "p7"
+      },
+      "bio": "Considered the first African American woman to publish a novel in North America. She was an indentured servant in New Hampshire as a child.",
+      "works": [
+        {
+          "id": "a4w1",
+          "title": "Our Nig; or, Sketches from the Life of a Free Black",
+          "year": "1859",
+          "description": "A semi-autobiographical novel about Frado, a mixed-race girl abused as an indentured servant in a white Northern household, showing that racism was not confined to the South.",
+          "settings": [
+            {
+              "place": "Milford, NH",
+              "country": "United States",
+              "lat": 42.84,
+              "lng": -71.65,
+              "note": "modeled on",
+              "place_id": "p7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "name": "Frances Ellen Watkins Harper",
+      "years": "1825–1911",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Baltimore",
+        "state": "Maryland",
+        "country": "United States",
+        "lat": 39.29,
+        "lng": -76.61,
+        "place_id": "p8"
+      },
+      "bio": "Poet, novelist, abolitionist, and suffragist born free in a slave state. She was one of the best-known Black writers and lecturers of her century.",
+      "works": [
+        {
+          "id": "a5w1",
+          "title": "Iola Leroy, or Shadows Uplifted",
+          "year": "1892",
+          "description": "A Reconstruction-era novel about a light-skinned woman raised as white who is sold into slavery, then chooses to embrace her Black identity and work for her people.",
+          "settings": [
+            {
+              "place": "North Carolina",
+              "country": "United States",
+              "lat": 35.55,
+              "lng": -79.0,
+              "note": "region",
+              "place_id": "p9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "name": "Pauline Hopkins",
+      "years": "1859–1930",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Portland",
+        "state": "Maine",
+        "country": "United States",
+        "lat": 43.66,
+        "lng": -70.26,
+        "place_id": "p10"
+      },
+      "bio": "Novelist, playwright, and editor of the Colored American Magazine, one of the most influential Black periodicals of the early 1900s.",
+      "works": [
+        {
+          "id": "a6w1",
+          "title": "Contending Forces: A Romance Illustrative of Negro Life North and South",
+          "year": "1900",
+          "description": "A multigenerational novel centered on Sappho Clark, a woman hiding a history of sexual assault, tying personal trauma to lynching and racial violence.",
+          "settings": [
+            {
+              "place": "Boston",
+              "country": "United States",
+              "lat": 42.35,
+              "lng": -71.07,
+              "note": "",
+              "place_id": "p2"
+            },
+            {
+              "place": "New Bern, NC",
+              "country": "United States",
+              "lat": 35.11,
+              "lng": -77.04,
+              "note": "",
+              "place_id": "p11"
+            },
+            {
+              "place": "Bermuda",
+              "country": "Bermuda",
+              "lat": 32.3,
+              "lng": -64.78,
+              "note": "",
+              "place_id": "p12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "name": "Anna Julia Cooper",
+      "years": "1858–1964",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Raleigh",
+        "state": "North Carolina",
+        "country": "United States",
+        "lat": 35.78,
+        "lng": -78.64,
+        "place_id": "p13"
+      },
+      "bio": "Born enslaved, she became an educator, scholar, and the fourth African American woman to earn a PhD (Sorbonne, 1925). She is often called the mother of Black feminism.",
+      "works": [
+        {
+          "id": "a7w1",
+          "title": "A Voice from the South",
+          "year": "1892",
+          "description": "Essays arguing that Black women's progress is the measure of the whole race's progress, and that Black women hold a unique perspective on both racism and sexism.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "name": "Ida B. Wells",
+      "years": "1862–1931",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Holly Springs",
+        "state": "Mississippi",
+        "country": "United States",
+        "lat": 34.77,
+        "lng": -89.45,
+        "place_id": "p14"
+      },
+      "bio": "Investigative journalist, anti-lynching crusader, suffragist, and co-founder of the NAACP. She was born into slavery during the Civil War.",
+      "works": [
+        {
+          "id": "a8w1",
+          "title": "Southern Horrors: Lynch Law in All Its Phases",
+          "year": "1892",
+          "description": "A pamphlet using data and case studies to expose the myths used to justify lynching, including how white society treated Black women's own sexual victimization.",
+          "settings": [
+            {
+              "place": "Memphis, TN",
+              "country": "United States",
+              "lat": 35.15,
+              "lng": -90.05,
+              "note": "",
+              "place_id": "p15"
+            }
+          ]
+        },
+        {
+          "id": "a8w2",
+          "title": "Crusade for Justice",
+          "year": "1970 (posthumous)",
+          "description": "Her autobiography, edited by her daughter Alfreda Duster.",
+          "settings": [
+            {
+              "place": "Memphis, TN",
+              "country": "United States",
+              "lat": 35.15,
+              "lng": -90.05,
+              "note": "",
+              "place_id": "p15"
+            },
+            {
+              "place": "Chicago",
+              "country": "United States",
+              "lat": 41.88,
+              "lng": -87.63,
+              "note": "",
+              "place_id": "p16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "name": "Jessie Redmon Fauset",
+      "years": "1882–1961",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Camden County",
+        "state": "New Jersey",
+        "country": "United States",
+        "lat": 39.87,
+        "lng": -75.03,
+        "place_id": "p17"
+      },
+      "bio": "Literary editor of The Crisis and a central figure of the Harlem Renaissance who published Langston Hughes and others. She wrote four novels about middle-class Black women.",
+      "works": [
+        {
+          "id": "a9w1",
+          "title": "Plum Bun",
+          "year": "1928",
+          "description": "Angela Murray passes for white in New York to pursue art and freedom, and gradually learns the cost of denying her family and herself.",
+          "settings": [
+            {
+              "place": "Philadelphia",
+              "country": "United States",
+              "lat": 39.95,
+              "lng": -75.17,
+              "note": "",
+              "place_id": "p18"
+            },
+            {
+              "place": "New York City (Greenwich Village)",
+              "country": "United States",
+              "lat": 40.73,
+              "lng": -74.0,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "name": "Nella Larsen",
+      "years": "1891–1964",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Chicago",
+        "state": "Illinois",
+        "country": "United States",
+        "lat": 41.88,
+        "lng": -87.63,
+        "place_id": "p16"
+      },
+      "bio": "Harlem Renaissance novelist and nurse, daughter of a Danish mother and a West Indian father. She was the first Black woman to win a Guggenheim Fellowship for creative writing.",
+      "works": [
+        {
+          "id": "a10w1",
+          "title": "Quicksand",
+          "year": "1928",
+          "description": "Helga Crane moves between the South, Harlem, Copenhagen, and rural Alabama, searching for a place where she can belong as a mixed-race woman.",
+          "settings": [
+            {
+              "place": "Chicago",
+              "country": "United States",
+              "lat": 41.88,
+              "lng": -87.63,
+              "note": "",
+              "place_id": "p16"
+            },
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            },
+            {
+              "place": "Copenhagen",
+              "country": "Denmark",
+              "lat": 55.68,
+              "lng": 12.57,
+              "note": "",
+              "place_id": "p19"
+            },
+            {
+              "place": "Rural Alabama",
+              "country": "United States",
+              "lat": 32.4,
+              "lng": -86.3,
+              "note": "",
+              "place_id": "p20"
+            }
+          ]
+        },
+        {
+          "id": "a10w2",
+          "title": "Passing",
+          "year": "1929",
+          "description": "Two childhood friends meet again in 1920s Harlem: Irene, who lives as a Black woman, and Clare, who passes as white and is married to a racist.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            },
+            {
+              "place": "Chicago",
+              "country": "United States",
+              "lat": 41.88,
+              "lng": -87.63,
+              "note": "",
+              "place_id": "p16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "name": "Zora Neale Hurston",
+      "years": "1891–1960",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Notasulga (raised in Eatonville, FL)",
+        "state": "Alabama",
+        "country": "United States",
+        "lat": 32.56,
+        "lng": -85.67,
+        "place_id": "p21"
+      },
+      "bio": "Novelist, folklorist, and anthropologist who documented Black Southern and Caribbean culture, including field research in Haiti and Jamaica.",
+      "works": [
+        {
+          "id": "a11w1",
+          "title": "Their Eyes Were Watching God",
+          "year": "1937",
+          "description": "Janie Crawford tells her friend the story of her three marriages and her journey toward self-possession and love in all-Black Eatonville and the Florida Everglades.",
+          "settings": [
+            {
+              "place": "Eatonville, FL",
+              "country": "United States",
+              "lat": 28.61,
+              "lng": -81.39,
+              "note": "",
+              "place_id": "p22"
+            },
+            {
+              "place": "Florida Everglades (Belle Glade)",
+              "country": "United States",
+              "lat": 26.68,
+              "lng": -80.67,
+              "note": "",
+              "place_id": "p23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "name": "Ann Petry",
+      "years": "1908–1997",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Old Saybrook",
+        "state": "Connecticut",
+        "country": "United States",
+        "lat": 41.29,
+        "lng": -72.38,
+        "place_id": "p24"
+      },
+      "bio": "Pharmacist turned journalist and novelist. She was the first Black woman novelist to sell over a million copies.",
+      "works": [
+        {
+          "id": "a12w1",
+          "title": "The Street",
+          "year": "1946",
+          "description": "Lutie Johnson, a single mother in 1940s Harlem, struggles to build a better life for her son against poverty, racism, and sexual predation.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "name": "Dorothy West",
+      "years": "1907–1998",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "lat": 42.36,
+        "lng": -71.06,
+        "place_id": "p2"
+      },
+      "bio": "One of the youngest members of the Harlem Renaissance, she later lived on Martha's Vineyard and wrote about Black Boston's upper middle class.",
+      "works": [
+        {
+          "id": "a13w1",
+          "title": "The Living Is Easy",
+          "year": "1948",
+          "description": "Cleo Judson, a fierce and controlling Southern-born woman, schemes to gather her sisters under her roof in elite Black Boston.",
+          "settings": [
+            {
+              "place": "Boston",
+              "country": "United States",
+              "lat": 42.34,
+              "lng": -71.08,
+              "note": "",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "name": "Gwendolyn Brooks",
+      "years": "1917–2000",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Topeka (raised in Chicago)",
+        "state": "Kansas",
+        "country": "United States",
+        "lat": 39.05,
+        "lng": -95.68,
+        "place_id": "p25"
+      },
+      "bio": "Poet and the first Black author to win the Pulitzer Prize (1950). She later served as Poet Laureate of Illinois.",
+      "works": [
+        {
+          "id": "a14w1",
+          "title": "Maud Martha",
+          "year": "1953",
+          "description": "Her only novel: short vignettes following a dark-skinned girl in Chicago's South Side through childhood, marriage, and motherhood.",
+          "settings": [
+            {
+              "place": "Chicago (South Side)",
+              "country": "United States",
+              "lat": 41.8,
+              "lng": -87.62,
+              "note": "",
+              "place_id": "p26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "name": "Paule Marshall",
+      "years": "1929–2019",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Brooklyn",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.68,
+        "lng": -73.94,
+        "place_id": "p6"
+      },
+      "bio": "Daughter of Barbadian immigrants, she wrote some of the first fiction about Caribbean immigrant life in the U.S. and the ties across the diaspora.",
+      "works": [
+        {
+          "id": "a15w1",
+          "title": "Brown Girl, Brownstones",
+          "year": "1959",
+          "description": "Selina Boyce comes of age in a Barbadian community in Brooklyn, torn between her ambitious mother and her dreamer father.",
+          "settings": [
+            {
+              "place": "Brooklyn (Bedford-Stuyvesant)",
+              "country": "United States",
+              "lat": 40.69,
+              "lng": -73.94,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        },
+        {
+          "id": "a15w2",
+          "title": "Praisesong for the Widow",
+          "year": "1983",
+          "description": "A middle-aged widow on a Caribbean cruise is drawn into a journey of ancestral memory on the island of Carriacou.",
+          "settings": [
+            {
+              "place": "Carriacou",
+              "country": "Grenada",
+              "lat": 12.48,
+              "lng": -61.45,
+              "note": "",
+              "place_id": "p27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "name": "Gayl Jones",
+      "years": "b. 1949",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lexington",
+        "state": "Kentucky",
+        "country": "United States",
+        "lat": 38.04,
+        "lng": -84.5,
+        "place_id": "p28"
+      },
+      "bio": "Novelist and poet whose first book was edited by Toni Morrison. Her 2021 novel Palmares was a Pulitzer finalist.",
+      "works": [
+        {
+          "id": "a16w1",
+          "title": "Corregidora",
+          "year": "1975",
+          "description": "Blues singer Ursa Corregidora carries the memory of the Brazilian slaveholder who abused her great-grandmother and grandmother, and wrestles with what it means to pass that history down.",
+          "settings": [
+            {
+              "place": "Kentucky",
+              "country": "United States",
+              "lat": 38.04,
+              "lng": -84.5,
+              "note": "region",
+              "place_id": "p28"
+            },
+            {
+              "place": "Brazil",
+              "country": "Brazil",
+              "lat": -14.2,
+              "lng": -51.9,
+              "note": "family memory",
+              "place_id": "p29"
+            }
+          ]
+        },
+        {
+          "id": "a16w2",
+          "title": "Palmares",
+          "year": "2021",
+          "description": "An enslaved girl in 17th-century Brazil travels to the free maroon settlement of Palmares.",
+          "settings": [
+            {
+              "place": "Palmares (Serra da Barriga, Alagoas)",
+              "country": "Brazil",
+              "lat": -9.17,
+              "lng": -36.08,
+              "note": "",
+              "place_id": "p30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "name": "Ntozake Shange",
+      "years": "1948–2018",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Trenton",
+        "state": "New Jersey",
+        "country": "United States",
+        "lat": 40.22,
+        "lng": -74.76,
+        "place_id": "p31"
+      },
+      "bio": "Playwright, poet, and novelist who coined the term “choreopoem” for her blend of poetry, music, and dance.",
+      "works": [
+        {
+          "id": "a17w1",
+          "title": "for colored girls who have considered suicide / when the rainbow is enuf",
+          "year": "1976",
+          "description": "Seven women, named only by colors, share stories of love, abandonment, violence, and survival, ending in a declaration of self-love.",
+          "settings": [
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.71,
+              "lng": -74.01,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "name": "Octavia E. Butler",
+      "years": "1947–2006",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Pasadena",
+        "state": "California",
+        "country": "United States",
+        "lat": 34.15,
+        "lng": -118.14,
+        "place_id": "p32"
+      },
+      "bio": "Science fiction writer and the first SF author to receive a MacArthur Fellowship. She centered Black women in speculative worlds.",
+      "works": [
+        {
+          "id": "a18w1",
+          "title": "Kindred",
+          "year": "1979",
+          "description": "Dana, a Black writer in 1976 Los Angeles, is repeatedly pulled back in time to an antebellum Maryland plantation, where she must keep her white slaveholding ancestor alive.",
+          "settings": [
+            {
+              "place": "Los Angeles",
+              "country": "United States",
+              "lat": 34.05,
+              "lng": -118.24,
+              "note": "",
+              "place_id": "p33"
+            },
+            {
+              "place": "Eastern Shore, Maryland",
+              "country": "United States",
+              "lat": 38.77,
+              "lng": -76.08,
+              "note": "",
+              "place_id": "p34"
+            }
+          ]
+        },
+        {
+          "id": "a18w2",
+          "title": "Parable of the Sower",
+          "year": "1993",
+          "description": "Teenager Lauren Olamina survives the collapse of near-future California and founds a new belief system.",
+          "settings": [
+            {
+              "place": "Southern California (Robledo)",
+              "country": "United States",
+              "lat": 34.1,
+              "lng": -117.9,
+              "note": "fictional",
+              "place_id": "p35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a19",
+      "name": "Toni Cade Bambara",
+      "years": "1939–1995",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "New York City (Harlem)",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.81,
+        "lng": -73.95,
+        "place_id": "p6"
+      },
+      "bio": "Writer, filmmaker, and activist who edited the landmark anthology The Black Woman (1970).",
+      "works": [
+        {
+          "id": "a19w1",
+          "title": "The Black Woman: An Anthology (editor)",
+          "year": "1970",
+          "description": "Essays, poems, and stories by Nikki Giovanni, Audre Lorde, Alice Walker, and others, often seen as a founding text of Black feminism.",
+          "settings": []
+        },
+        {
+          "id": "a19w2",
+          "title": "The Salt Eaters",
+          "year": "1980",
+          "description": "Velma Henry, a burned-out activist, sits through a community healing session in Georgia as the novel explores spiritual and political renewal.",
+          "settings": [
+            {
+              "place": "Claybourne, Georgia",
+              "country": "United States",
+              "lat": 32.7,
+              "lng": -83.4,
+              "note": "fictional",
+              "place_id": "p36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "name": "Alice Walker",
+      "years": "b. 1944",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Eatonton",
+        "state": "Georgia",
+        "country": "United States",
+        "lat": 33.33,
+        "lng": -83.39,
+        "place_id": "p37"
+      },
+      "bio": "Novelist, poet, and essayist who coined the term “womanist” and helped revive Zora Neale Hurston's reputation.",
+      "works": [
+        {
+          "id": "a20w1",
+          "title": "The Color Purple",
+          "year": "1982",
+          "description": "Celie, abused and separated from her sister, writes letters to God and slowly finds love, voice, and independence. Won the Pulitzer Prize.",
+          "settings": [
+            {
+              "place": "Rural Georgia",
+              "country": "United States",
+              "lat": 33.2,
+              "lng": -83.6,
+              "note": "",
+              "place_id": "p37"
+            },
+            {
+              "place": "Olinka village, West Africa",
+              "country": "Liberia",
+              "lat": 6.4,
+              "lng": -9.4,
+              "note": "fictional; approximate",
+              "place_id": "p38"
+            }
+          ]
+        },
+        {
+          "id": "a20w2",
+          "title": "In Search of Our Mothers' Gardens",
+          "year": "1983",
+          "description": "Essays defining womanism and recovering the hidden creativity of Black women in quilts, gardens, and songs.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "name": "Gloria Naylor",
+      "years": "1950–2016",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "New York City",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.71,
+        "lng": -74.01,
+        "place_id": "p6"
+      },
+      "bio": "Novelist who won the National Book Award for her first book.",
+      "works": [
+        {
+          "id": "a21w1",
+          "title": "The Women of Brewster Place",
+          "year": "1982",
+          "description": "Seven women living on a dead-end street support, judge, and protect one another through loss and violence.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a22",
+      "name": "Audre Lorde",
+      "years": "1934–1992",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "New York City (Harlem)",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.81,
+        "lng": -73.94,
+        "place_id": "p6"
+      },
+      "bio": "Self-described “Black, lesbian, mother, warrior, poet,” daughter of Caribbean immigrants from Grenada and Barbados.",
+      "works": [
+        {
+          "id": "a22w1",
+          "title": "Zami: A New Spelling of My Name",
+          "year": "1982",
+          "description": "A “biomythography” blending memoir and myth about growing up in Harlem, her Caribbean mother, and her relationships with women.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.94,
+              "note": "",
+              "place_id": "p6"
+            },
+            {
+              "place": "Carriacou",
+              "country": "Grenada",
+              "lat": 12.48,
+              "lng": -61.45,
+              "note": "mother's home",
+              "place_id": "p27"
+            },
+            {
+              "place": "Cuernavaca",
+              "country": "Mexico",
+              "lat": 18.92,
+              "lng": -99.23,
+              "note": "",
+              "place_id": "p39"
+            }
+          ]
+        },
+        {
+          "id": "a22w2",
+          "title": "Sister Outsider",
+          "year": "1984",
+          "description": "Essays and speeches including “The Master's Tools Will Never Dismantle the Master's House” and “Uses of the Erotic,” on difference, anger, and power.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "name": "Toni Morrison",
+      "years": "1931–2019",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lorain",
+        "state": "Ohio",
+        "country": "United States",
+        "lat": 41.45,
+        "lng": -82.18,
+        "place_id": "p40"
+      },
+      "bio": "Novelist, editor at Random House, and Princeton professor. She won the Nobel Prize in Literature in 1993.",
+      "works": [
+        {
+          "id": "a23w1",
+          "title": "The Bluest Eye",
+          "year": "1970",
+          "description": "Pecola Breedlove, a young Black girl in Lorain, Ohio, prays for blue eyes, as the novel exposes how white beauty standards destroy.",
+          "settings": [
+            {
+              "place": "Lorain, OH",
+              "country": "United States",
+              "lat": 41.45,
+              "lng": -82.18,
+              "note": "",
+              "place_id": "p40"
+            }
+          ]
+        },
+        {
+          "id": "a23w2",
+          "title": "Sula",
+          "year": "1973",
+          "description": "The friendship of Sula and Nel, two girls who grow into very different women in the Bottom, a Black community in Ohio.",
+          "settings": [
+            {
+              "place": "Medallion, Ohio (the Bottom)",
+              "country": "United States",
+              "lat": 41.45,
+              "lng": -82.2,
+              "note": "fictional",
+              "place_id": "p40"
+            }
+          ]
+        },
+        {
+          "id": "a23w3",
+          "title": "Beloved",
+          "year": "1987",
+          "description": "Sethe, who escaped slavery, is haunted by the ghost of the daughter she killed to save her from bondage. Won the Pulitzer Prize.",
+          "settings": [
+            {
+              "place": "Cincinnati, OH",
+              "country": "United States",
+              "lat": 39.1,
+              "lng": -84.51,
+              "note": "",
+              "place_id": "p41"
+            },
+            {
+              "place": "Sweet Home, Kentucky",
+              "country": "United States",
+              "lat": 38.9,
+              "lng": -84.6,
+              "note": "fictional",
+              "place_id": "p41"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "name": "Sapphire",
+      "years": "b. 1950",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Fort Ord",
+        "state": "California",
+        "country": "United States",
+        "lat": 36.65,
+        "lng": -121.8,
+        "place_id": "p42"
+      },
+      "bio": "Poet and novelist (born Ramona Lofton) whose work centers on survivors of abuse.",
+      "works": [
+        {
+          "id": "a24w1",
+          "title": "Push",
+          "year": "1996",
+          "description": "Precious Jones, a pregnant, illiterate Harlem teenager, finds her voice through an alternative school and a dedicated teacher. Adapted as the film Precious.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a25",
+      "name": "Jesmyn Ward",
+      "years": "b. 1977",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Berkeley (raised in DeLisle, MS)",
+        "state": "California",
+        "country": "United States",
+        "lat": 37.87,
+        "lng": -122.27,
+        "place_id": "p43"
+      },
+      "bio": "Novelist and the only woman to win the National Book Award for Fiction twice.",
+      "works": [
+        {
+          "id": "a25w1",
+          "title": "Salvage the Bones",
+          "year": "2011",
+          "description": "Fourteen-year-old Esch, pregnant and motherless, and her brothers prepare for Hurricane Katrina on the Mississippi coast.",
+          "settings": [
+            {
+              "place": "Bois Sauvage, Mississippi",
+              "country": "United States",
+              "lat": 30.38,
+              "lng": -89.26,
+              "note": "fictional, modeled on DeLisle",
+              "place_id": "p44"
+            }
+          ]
+        },
+        {
+          "id": "a25w2",
+          "title": "Let Us Descend",
+          "year": "2023",
+          "description": "Annis, an enslaved girl, is sold south and forced to march to New Orleans, guided by spirits.",
+          "settings": [
+            {
+              "place": "South Carolina",
+              "country": "United States",
+              "lat": 33.8,
+              "lng": -80.9,
+              "note": "",
+              "place_id": "p45"
+            },
+            {
+              "place": "New Orleans",
+              "country": "United States",
+              "lat": 29.95,
+              "lng": -90.07,
+              "note": "",
+              "place_id": "p46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a26",
+      "name": "N. K. Jemisin",
+      "years": "b. 1972",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Iowa City",
+        "state": "Iowa",
+        "country": "United States",
+        "lat": 41.66,
+        "lng": -91.53,
+        "place_id": "p47"
+      },
+      "bio": "Fantasy and science fiction writer, the first author to win three consecutive Hugo Awards for Best Novel.",
+      "works": [
+        {
+          "id": "a26w1",
+          "title": "The Fifth Season",
+          "year": "2015",
+          "description": "Essun, a woman with the power to control seismic energy, searches for her stolen daughter as the world ends around her.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a27",
+      "name": "Nnedi Okorafor",
+      "years": "b. 1974",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "country": "United States",
+        "lat": 39.1,
+        "lng": -84.51,
+        "place_id": "p41"
+      },
+      "bio": "Nigerian-American writer of what she calls Africanfuturism and Africanjujuism.",
+      "works": [
+        {
+          "id": "a27w1",
+          "title": "Who Fears Death",
+          "year": "2010",
+          "description": "Onyesonwu, a girl born of violence in a post-apocalyptic Sudan, discovers magical powers and sets out to confront her father.",
+          "settings": [
+            {
+              "place": "Post-apocalyptic Sudan",
+              "country": "Sudan",
+              "lat": 15.5,
+              "lng": 32.5,
+              "note": "fictional future",
+              "place_id": "p48"
+            }
+          ]
+        },
+        {
+          "id": "a27w2",
+          "title": "Binti",
+          "year": "2015",
+          "description": "A Himba girl leaves Earth to attend an intergalactic university.",
+          "settings": [
+            {
+              "place": "Namibia (Himba homeland)",
+              "country": "Namibia",
+              "lat": -17.9,
+              "lng": 13.3,
+              "note": "",
+              "place_id": "p49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a28",
+      "name": "Elizabeth Acevedo",
+      "years": "b. 1988",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "New York City (Harlem)",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.82,
+        "lng": -73.95,
+        "place_id": "p6"
+      },
+      "bio": "Afro-Dominican poet and novelist, daughter of Dominican immigrants.",
+      "works": [
+        {
+          "id": "a28w1",
+          "title": "The Poet X",
+          "year": "2018",
+          "description": "A novel in verse: Xiomara, an Afro-Latina teen in Harlem, finds her voice through slam poetry despite her strict religious mother. Won the National Book Award for Young People's Literature.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.82,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a29",
+      "name": "Brit Bennett",
+      "years": "b. 1990",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Oceanside",
+        "state": "California",
+        "country": "United States",
+        "lat": 33.2,
+        "lng": -117.38,
+        "place_id": "p50"
+      },
+      "bio": "Novelist and essayist whose fiction examines race, family, and identity.",
+      "works": [
+        {
+          "id": "a29w1",
+          "title": "The Vanishing Half",
+          "year": "2020",
+          "description": "Identical twin sisters run away from their small Black Louisiana town; one later lives as a Black woman, the other secretly passes as white.",
+          "settings": [
+            {
+              "place": "Mallard, Louisiana",
+              "country": "United States",
+              "lat": 30.2,
+              "lng": -92.0,
+              "note": "fictional",
+              "place_id": "p51"
+            },
+            {
+              "place": "New Orleans",
+              "country": "United States",
+              "lat": 29.95,
+              "lng": -90.07,
+              "note": "",
+              "place_id": "p46"
+            },
+            {
+              "place": "Los Angeles",
+              "country": "United States",
+              "lat": 34.05,
+              "lng": -118.24,
+              "note": "",
+              "place_id": "p33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a30",
+      "name": "Honorée Fanonne Jeffers",
+      "years": "b. 1967",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Durham (raised partly in Atlanta)",
+        "state": "North Carolina",
+        "country": "United States",
+        "lat": 35.99,
+        "lng": -78.9,
+        "place_id": "p52"
+      },
+      "bio": "Poet and novelist whose poetry collection The Age of Phillis reimagines the life of Phillis Wheatley.",
+      "works": [
+        {
+          "id": "a30w1",
+          "title": "The Love Songs of W.E.B. Du Bois",
+          "year": "2021",
+          "description": "Ailey Pearl Garfield traces her family's roots through generations in a small Georgia town, from enslavement and Indigenous dispossession to the present.",
+          "settings": [
+            {
+              "place": "Chicasetta, Georgia",
+              "country": "United States",
+              "lat": 33.0,
+              "lng": -82.5,
+              "note": "fictional",
+              "place_id": "p53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a31",
+      "name": "Frances Beal",
+      "years": "b. 1940",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Binghamton",
+        "state": "New York",
+        "country": "United States",
+        "lat": 42.1,
+        "lng": -75.91,
+        "place_id": "p54"
+      },
+      "bio": "Civil rights activist with SNCC and co-founder of the Third World Women's Alliance.",
+      "works": [
+        {
+          "id": "a31w1",
+          "title": "“Double Jeopardy: To Be Black and Female”",
+          "year": "1969",
+          "description": "An early essay arguing that Black women face combined racial, gender, and economic oppression, and criticizing both white feminism and sexism in Black liberation movements.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a32",
+      "name": "Combahee River Collective",
+      "years": "1974–1980",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "lat": 42.35,
+        "lng": -71.08,
+        "place_id": "p2"
+      },
+      "bio": "A Black feminist lesbian group named after Harriet Tubman's 1863 raid on the Combahee River. Its statement was written by Barbara Smith, Beverly Smith, and Demita Frazier.",
+      "works": [
+        {
+          "id": "a32w1",
+          "title": "“A Black Feminist Statement”",
+          "year": "1977",
+          "description": "Lays out the idea that oppressions of race, sex, class, and sexuality are “interlocking,” and introduces the term “identity politics.”",
+          "settings": [
+            {
+              "place": "Boston",
+              "country": "United States",
+              "lat": 42.35,
+              "lng": -71.08,
+              "note": "",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a33",
+      "name": "Barbara Smith",
+      "years": "b. 1946",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Cleveland",
+        "state": "Ohio",
+        "country": "United States",
+        "lat": 41.5,
+        "lng": -81.69,
+        "place_id": "p55"
+      },
+      "bio": "Writer, activist, and co-founder of the Combahee River Collective and Kitchen Table: Women of Color Press.",
+      "works": [
+        {
+          "id": "a33w1",
+          "title": "“Toward a Black Feminist Criticism”",
+          "year": "1977",
+          "description": "A pioneering essay arguing for a literary criticism rooted in Black women's and Black lesbian experience.",
+          "settings": []
+        },
+        {
+          "id": "a33w2",
+          "title": "Home Girls: A Black Feminist Anthology (editor)",
+          "year": "1983",
+          "description": "A landmark collection of Black women's writing.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a34",
+      "name": "bell hooks",
+      "years": "1952–2021",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Hopkinsville",
+        "state": "Kentucky",
+        "country": "United States",
+        "lat": 36.87,
+        "lng": -87.49,
+        "place_id": "p56"
+      },
+      "bio": "Author, professor, and cultural critic (born Gloria Jean Watkins) who wrote more than 30 books on race, gender, class, and love.",
+      "works": [
+        {
+          "id": "a34w1",
+          "title": "Ain't I a Woman: Black Women and Feminism",
+          "year": "1981",
+          "description": "Traces how slavery and its legacy shaped Black womanhood and how both feminism and Black movements sidelined Black women.",
+          "settings": []
+        },
+        {
+          "id": "a34w2",
+          "title": "Feminist Theory: From Margin to Center",
+          "year": "1984",
+          "description": "Argues that feminism must be built from the perspectives of the most marginalized women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a35",
+      "name": "Hortense J. Spillers",
+      "years": "b. 1942",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Memphis",
+        "state": "Tennessee",
+        "country": "United States",
+        "lat": 35.15,
+        "lng": -90.05,
+        "place_id": "p15"
+      },
+      "bio": "Literary critic and professor at Vanderbilt, one of the most cited Black feminist theorists.",
+      "works": [
+        {
+          "id": "a35w1",
+          "title": "“Mama's Baby, Papa's Maybe: An American Grammar Book”",
+          "year": "1987",
+          "description": "Shows how slavery stripped enslaved women of gender and kinship and how that “grammar” still shapes how Black women are seen.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a36",
+      "name": "Kimberlé Crenshaw",
+      "years": "b. 1959",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Canton",
+        "state": "Ohio",
+        "country": "United States",
+        "lat": 40.8,
+        "lng": -81.38,
+        "place_id": "p57"
+      },
+      "bio": "Legal scholar at Columbia and UCLA who coined the term “intersectionality.”",
+      "works": [
+        {
+          "id": "a36w1",
+          "title": "“Demarginalizing the Intersection of Race and Sex”",
+          "year": "1989",
+          "description": "Introduces intersectionality through employment discrimination cases involving Black women.",
+          "settings": []
+        },
+        {
+          "id": "a36w2",
+          "title": "“Mapping the Margins”",
+          "year": "1991",
+          "description": "Applies intersectionality to violence against women of color.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a37",
+      "name": "Patricia Hill Collins",
+      "years": "b. 1948",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "lat": 39.95,
+        "lng": -75.17,
+        "place_id": "p18"
+      },
+      "bio": "Sociologist and the first African American woman to serve as president of the American Sociological Association.",
+      "works": [
+        {
+          "id": "a37w1",
+          "title": "Black Feminist Thought",
+          "year": "1990",
+          "description": "Defines Black feminist thought as knowledge produced from Black women's lived experience. Chapter 2 is “Distinguishing Features of Black Feminist Thought.”",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a38",
+      "name": "Farah Jasmine Griffin",
+      "years": "b. 1963",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "lat": 39.96,
+        "lng": -75.16,
+        "place_id": "p18"
+      },
+      "bio": "Professor at Columbia University and founding chair of its African American and African Diaspora Studies department.",
+      "works": [
+        {
+          "id": "a38w1",
+          "title": "“That the Mothers May Soar and the Daughters May Know Their Names”",
+          "year": "2007",
+          "description": "A retrospective of Black feminist literary criticism published in the journal Signs, tracing how Black women recovered their own literary tradition.",
+          "settings": []
+        },
+        {
+          "id": "a38w2",
+          "title": "If You Can't Be Free, Be a Mystery: In Search of Billie Holiday",
+          "year": "2001",
+          "description": "A study of how Billie Holiday has been imagined and mythologized.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a39",
+      "name": "Saidiya Hartman",
+      "years": "b. 1961",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Brooklyn",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.67,
+        "lng": -73.95,
+        "place_id": "p6"
+      },
+      "bio": "Scholar at Columbia University and MacArthur Fellow known for her method of “critical fabulation.”",
+      "works": [
+        {
+          "id": "a39w1",
+          "title": "“Venus in Two Acts”",
+          "year": "2008",
+          "description": "Asks how to tell the stories of enslaved women who survive in the archive only as names or numbers.",
+          "settings": []
+        },
+        {
+          "id": "a39w2",
+          "title": "Wayward Lives, Beautiful Experiments",
+          "year": "2019",
+          "description": "Reconstructs the lives of young Black women in early 1900s Philadelphia and New York who sought freedom in love and city life.",
+          "settings": [
+            {
+              "place": "Philadelphia",
+              "country": "United States",
+              "lat": 39.95,
+              "lng": -75.17,
+              "note": "",
+              "place_id": "p18"
+            },
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a40",
+      "name": "Régine Michelle Jean-Charles",
+      "years": "Contemporary",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "lat": 42.34,
+        "lng": -71.09,
+        "place_id": "p2"
+      },
+      "bio": "A Black feminist literary scholar and cultural critic and the daughter of Haitian immigrants to Boston. She taught at Boston College for 13 years before joining Northeastern University in 2021, where she is Director of Africana Studies, Dean's Professor of Culture and Social Justice, and Professor of Africana Studies and Women's, Gender, and Sexuality Studies. Her expertise spans Black France, sub-Saharan Africa, Caribbean literature, Black girlhood, Haiti, and the diaspora, and she writes for outlets including the Boston Globe and Ms. Magazine.",
+      "works": [
+        {
+          "id": "a40w1",
+          "title": "Conflict Bodies: The Politics of Rape Representation in the Francophone Imaginary",
+          "year": "2014",
+          "description": "Examines how sexual violence is represented in literature, film, and art from Haiti and francophone Africa, including the Rwandan genocide, and argues for reading those representations ethically.",
+          "settings": [
+            {
+              "place": "Haiti",
+              "country": "Haiti",
+              "lat": 18.54,
+              "lng": -72.34,
+              "note": "",
+              "place_id": "p58"
+            },
+            {
+              "place": "Rwanda",
+              "country": "Rwanda",
+              "lat": -1.94,
+              "lng": 30.06,
+              "note": "",
+              "place_id": "p59"
+            }
+          ]
+        },
+        {
+          "id": "a40w2",
+          "title": "Martin Luther King and The Trumpet of Conscience Today",
+          "year": "2021",
+          "description": "Uses King's final lectures as a lens for contemporary justice movements, including Black Lives Matter, #MeToo, and the fight against mass incarceration.",
+          "settings": []
+        },
+        {
+          "id": "a40w3",
+          "title": "Looking for Other Worlds: Black Feminism and Haitian Fiction",
+          "year": "2022",
+          "description": "Studies the “ethical imagination” of contemporary Haitian women novelists Yanick Lahens, Kettly Mars, and Évelyne Trouillot, combining Black feminism, literary ethics, and Haitian studies. Includes the chapter “An Environmental Ethic: Land and Sea.” Honorable mention for the MLA's James Russell Lowell Prize.",
+          "settings": [
+            {
+              "place": "Port-au-Prince",
+              "country": "Haiti",
+              "lat": 18.54,
+              "lng": -72.34,
+              "note": "",
+              "place_id": "p58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a41",
+      "name": "Mary Prince",
+      "years": "c. 1788–after 1833",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Brackish Pond (Devonshire Parish)",
+        "state": "",
+        "country": "Bermuda",
+        "lat": 32.31,
+        "lng": -64.74,
+        "place_id": "p12"
+      },
+      "bio": "Born enslaved in Bermuda and later held in Turks Islands and Antigua, she left her enslaver in London in 1828.",
+      "works": [
+        {
+          "id": "a41w1",
+          "title": "The History of Mary Prince, a West Indian Slave",
+          "year": "1831",
+          "description": "The first account of a Black woman's life published in Britain. It describes brutal labor and abuse and fueled the campaign to abolish slavery in the British Empire.",
+          "settings": [
+            {
+              "place": "Bermuda",
+              "country": "Bermuda",
+              "lat": 32.31,
+              "lng": -64.74,
+              "note": "",
+              "place_id": "p12"
+            },
+            {
+              "place": "Grand Turk, Turks Islands",
+              "country": "Turks and Caicos",
+              "lat": 21.47,
+              "lng": -71.14,
+              "note": "",
+              "place_id": "p60"
+            },
+            {
+              "place": "St. John's",
+              "country": "Antigua and Barbuda",
+              "lat": 17.12,
+              "lng": -61.85,
+              "note": "",
+              "place_id": "p61"
+            },
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "p62"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a42",
+      "name": "Mary Seacole",
+      "years": "1805–1881",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kingston",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.0,
+        "lng": -76.79,
+        "place_id": "p63"
+      },
+      "bio": "Jamaican nurse and businesswoman of mixed African and Scottish heritage who cared for soldiers during the Crimean War.",
+      "works": [
+        {
+          "id": "a42w1",
+          "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
+          "year": "1857",
+          "description": "One of the earliest autobiographies by a Black woman in Britain, recounting her travels in Panama and her work in Crimea.",
+          "settings": [
+            {
+              "place": "Kingston",
+              "country": "Jamaica",
+              "lat": 18.0,
+              "lng": -76.79,
+              "note": "",
+              "place_id": "p63"
+            },
+            {
+              "place": "Panama (Cruces)",
+              "country": "Panama",
+              "lat": 9.2,
+              "lng": -79.6,
+              "note": "",
+              "place_id": "p64"
+            },
+            {
+              "place": "Balaklava, Crimea",
+              "country": "Ukraine",
+              "lat": 44.5,
+              "lng": 33.6,
+              "note": "",
+              "place_id": "p65"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a43",
+      "name": "Erna Brodber",
+      "years": "b. 1940",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Woodside (St. Mary Parish)",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.25,
+        "lng": -76.9,
+        "place_id": "p66"
+      },
+      "bio": "Sociologist, historian, and novelist who still lives in her home village of Woodside.",
+      "works": [
+        {
+          "id": "a43w1",
+          "title": "Jane and Louisa Will Soon Come Home",
+          "year": "1980",
+          "description": "Nellie, a young Jamaican woman, recovers from a breakdown by piecing together her family and community history.",
+          "settings": [
+            {
+              "place": "Rural St. Mary, Jamaica",
+              "country": "Jamaica",
+              "lat": 18.25,
+              "lng": -76.9,
+              "note": "",
+              "place_id": "p66"
+            },
+            {
+              "place": "Kingston",
+              "country": "Jamaica",
+              "lat": 18.02,
+              "lng": -76.8,
+              "note": "",
+              "place_id": "p63"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a44",
+      "name": "Michelle Cliff",
+      "years": "1946–2016",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kingston",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.02,
+        "lng": -76.8,
+        "place_id": "p63"
+      },
+      "bio": "Jamaican-American novelist and essayist who wrote about colonialism, color, and sexuality.",
+      "works": [
+        {
+          "id": "a44w1",
+          "title": "Abeng",
+          "year": "1984",
+          "description": "Clare Savage, a light-skinned girl in 1950s Jamaica, discovers the hidden history of slavery and resistance behind her family's privilege.",
+          "settings": [
+            {
+              "place": "Kingston",
+              "country": "Jamaica",
+              "lat": 18.02,
+              "lng": -76.8,
+              "note": "",
+              "place_id": "p63"
+            },
+            {
+              "place": "St. Elizabeth (countryside)",
+              "country": "Jamaica",
+              "lat": 18.05,
+              "lng": -77.7,
+              "note": "",
+              "place_id": "p67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a45",
+      "name": "Nalo Hopkinson",
+      "years": "b. 1960",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kingston (later Toronto)",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.01,
+        "lng": -76.79,
+        "place_id": "p63"
+      },
+      "bio": "Jamaican-Canadian speculative fiction writer who weaves Caribbean folklore into science fiction and fantasy.",
+      "works": [
+        {
+          "id": "a45w1",
+          "title": "Brown Girl in the Ring",
+          "year": "1998",
+          "description": "In a collapsed future Toronto, Ti-Jeanne, a young mother, must draw on her grandmother's Afro-Caribbean spiritual traditions to fight a crime lord.",
+          "settings": [
+            {
+              "place": "Toronto",
+              "country": "Canada",
+              "lat": 43.65,
+              "lng": -79.38,
+              "note": "",
+              "place_id": "p68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a46",
+      "name": "Safiya Sinclair",
+      "years": "b. 1984",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Montego Bay",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.47,
+        "lng": -77.92,
+        "place_id": "p69"
+      },
+      "bio": "Poet and memoirist whose first collection, Cannibal, won the Whiting Award.",
+      "works": [
+        {
+          "id": "a46w1",
+          "title": "How to Say Babylon",
+          "year": "2023",
+          "description": "A memoir of growing up under her father's strict Rastafarian rule in Jamaica and her escape through poetry. Winner of the National Book Critics Circle Award for Autobiography.",
+          "settings": [
+            {
+              "place": "Montego Bay",
+              "country": "Jamaica",
+              "lat": 18.47,
+              "lng": -77.92,
+              "note": "",
+              "place_id": "p69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "name": "Sylvia Wynter",
+      "years": "b. 1928",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Born in Holguín, Cuba; raised in Jamaica",
+        "state": "",
+        "country": "Jamaica",
+        "lat": 18.01,
+        "lng": -76.78,
+        "place_id": "p63"
+      },
+      "bio": "Jamaican novelist, playwright, and philosopher whose work challenges Western definitions of what it means to be human.",
+      "works": [
+        {
+          "id": "a47w1",
+          "title": "“Beyond Miranda's Meanings: Un/silencing the 'Demonic Ground' of Caliban's 'Woman'”",
+          "year": "1990",
+          "description": "Uses Shakespeare's The Tempest to show how Black women have been written out of both colonial and feminist frameworks.",
+          "settings": []
+        },
+        {
+          "id": "a47w2",
+          "title": "The Hills of Hebron",
+          "year": "1962",
+          "description": "Her novel about a Jamaican religious community.",
+          "settings": [
+            {
+              "place": "Rural Jamaica (Hebron)",
+              "country": "Jamaica",
+              "lat": 18.2,
+              "lng": -77.3,
+              "note": "fictional",
+              "place_id": "p70"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a48",
+      "name": "Évelyne Trouillot",
+      "years": "b. 1954",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Port-au-Prince",
+        "state": "",
+        "country": "Haiti",
+        "lat": 18.54,
+        "lng": -72.34,
+        "place_id": "p58"
+      },
+      "bio": "Haitian novelist, poet, and educator who writes in French and Haitian Kreyòl. Her siblings include anthropologist Michel-Rolph Trouillot.",
+      "works": [
+        {
+          "id": "a48w1",
+          "title": "The Infamous Rosalie (Rosalie l'infâme)",
+          "year": "2003; English 2013",
+          "description": "In 18th-century Saint-Domingue, Lisette, an enslaved Creole woman, learns her grandmother's and great-aunt's histories, including the secret cord on which the midwife Rosalie tied a knot for every baby she spared from slavery.",
+          "settings": [
+            {
+              "place": "Saint-Domingue (colonial Haiti)",
+              "country": "Haiti",
+              "lat": 19.76,
+              "lng": -72.2,
+              "note": "near Cap-Français",
+              "place_id": "p71"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "name": "Marie Vieux-Chauvet",
+      "years": "1916–1973",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Port-au-Prince",
+        "state": "",
+        "country": "Haiti",
+        "lat": 18.55,
+        "lng": -72.33,
+        "place_id": "p58"
+      },
+      "bio": "Haitian novelist and playwright whose criticism of the Duvalier dictatorship forced her into exile in New York.",
+      "works": [
+        {
+          "id": "a49w1",
+          "title": "Love, Anger, Madness (Amour, colère et folie)",
+          "year": "1968; English 2009",
+          "description": "A trilogy of novellas about terror under dictatorship, beginning with Claire, an unmarried dark-skinned woman whose inner life explodes under oppression.",
+          "settings": [
+            {
+              "place": "Provincial Haitian town",
+              "country": "Haiti",
+              "lat": 18.6,
+              "lng": -72.3,
+              "note": "unnamed; approximate",
+              "place_id": "p58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a50",
+      "name": "Edwidge Danticat",
+      "years": "b. 1969",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Port-au-Prince (later Brooklyn and Miami)",
+        "state": "",
+        "country": "Haiti",
+        "lat": 18.53,
+        "lng": -72.34,
+        "place_id": "p58"
+      },
+      "bio": "Haitian-American novelist, story writer, and MacArthur Fellow.",
+      "works": [
+        {
+          "id": "a50w1",
+          "title": "Breath, Eyes, Memory",
+          "year": "1994",
+          "description": "Sophie leaves her aunt in Haiti to join her mother in New York and confronts the trauma of sexual violence and virginity testing passed between generations of women.",
+          "settings": [
+            {
+              "place": "Croix-des-Rosets, Haiti",
+              "country": "Haiti",
+              "lat": 18.5,
+              "lng": -72.6,
+              "note": "approximate",
+              "place_id": "p72"
+            },
+            {
+              "place": "Brooklyn (Flatbush)",
+              "country": "United States",
+              "lat": 40.65,
+              "lng": -73.96,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        },
+        {
+          "id": "a50w2",
+          "title": "Krik? Krak!",
+          "year": "1995",
+          "description": "Linked stories about Haitian women across generations and borders.",
+          "settings": [
+            {
+              "place": "Haiti",
+              "country": "Haiti",
+              "lat": 18.6,
+              "lng": -72.4,
+              "note": "",
+              "place_id": "p72"
+            },
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.65,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a51",
+      "name": "Myriam J. A. Chancy",
+      "years": "b. 1970",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Port-au-Prince (raised in Canada)",
+        "state": "",
+        "country": "Haiti",
+        "lat": 18.54,
+        "lng": -72.35,
+        "place_id": "p58"
+      },
+      "bio": "Haitian-Canadian-American novelist and scholar.",
+      "works": [
+        {
+          "id": "a51w1",
+          "title": "Framing Silence: Revolutionary Novels by Haitian Women",
+          "year": "1997",
+          "description": "One of the first book-length studies of Haitian women's fiction.",
+          "settings": [
+            {
+              "place": "Haiti",
+              "country": "Haiti",
+              "lat": 18.54,
+              "lng": -72.34,
+              "note": "",
+              "place_id": "p58"
+            }
+          ]
+        },
+        {
+          "id": "a51w2",
+          "title": "What Storm, What Thunder",
+          "year": "2021",
+          "description": "A novel tracing the lives of characters affected by the 2010 Haiti earthquake.",
+          "settings": [
+            {
+              "place": "Port-au-Prince",
+              "country": "Haiti",
+              "lat": 18.54,
+              "lng": -72.34,
+              "note": "",
+              "place_id": "p58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a52",
+      "name": "Maryse Condé",
+      "years": "1934–2024",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Pointe-à-Pitre",
+        "state": "",
+        "country": "Guadeloupe",
+        "lat": 16.24,
+        "lng": -61.53,
+        "place_id": "p73"
+      },
+      "bio": "Guadeloupean novelist who taught at Columbia University and won the alternative Nobel Prize (New Academy Prize) in 2018.",
+      "works": [
+        {
+          "id": "a52w1",
+          "title": "I, Tituba, Black Witch of Salem (Moi, Tituba sorcière… noire de Salem)",
+          "year": "1986",
+          "description": "Imagines the life of Tituba, the enslaved Barbadian woman accused during the Salem witch trials, as a healer with her own voice.",
+          "settings": [
+            {
+              "place": "Bridgetown",
+              "country": "Barbados",
+              "lat": 13.1,
+              "lng": -59.62,
+              "note": "",
+              "place_id": "p74"
+            },
+            {
+              "place": "Salem, MA",
+              "country": "United States",
+              "lat": 42.52,
+              "lng": -70.9,
+              "note": "",
+              "place_id": "p75"
+            }
+          ]
+        },
+        {
+          "id": "a52w2",
+          "title": "Segu (Ségou)",
+          "year": "1984",
+          "description": "An epic of the Bambara kingdom in 18th–19th century Mali.",
+          "settings": [
+            {
+              "place": "Ségou",
+              "country": "Mali",
+              "lat": 13.43,
+              "lng": -6.26,
+              "note": "",
+              "place_id": "p76"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a53",
+      "name": "Simone Schwarz-Bart",
+      "years": "1938–2023",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Born in Saintes, France; raised in Guadeloupe",
+        "state": "",
+        "country": "Guadeloupe",
+        "lat": 16.2,
+        "lng": -61.65,
+        "place_id": "p77"
+      },
+      "bio": "Guadeloupean novelist and playwright.",
+      "works": [
+        {
+          "id": "a53w1",
+          "title": "The Bridge of Beyond (Pluie et vent sur Télumée Miracle)",
+          "year": "1972",
+          "description": "Télumée, a Guadeloupean woman, recounts a life of love, loss, and labor in the cane fields, sustained by the wisdom of the women before her.",
+          "settings": [
+            {
+              "place": "Fond-Zombi, Guadeloupe",
+              "country": "Guadeloupe",
+              "lat": 16.05,
+              "lng": -61.6,
+              "note": "fictional",
+              "place_id": "p78"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a54",
+      "name": "Gisèle Pineau",
+      "years": "b. 1956",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Born in Paris; raised in Guadeloupe",
+        "state": "",
+        "country": "Guadeloupe",
+        "lat": 16.27,
+        "lng": -61.5,
+        "place_id": "p73"
+      },
+      "bio": "Guadeloupean novelist and psychiatric nurse.",
+      "works": [
+        {
+          "id": "a54w1",
+          "title": "Macadam Dreams (L'Espérance-macadam)",
+          "year": "1995",
+          "description": "Éliette, an older woman in a poor Guadeloupean neighborhood, confronts buried memories of violence after a hurricane.",
+          "settings": [
+            {
+              "place": "Savane Mulet, Guadeloupe",
+              "country": "Guadeloupe",
+              "lat": 16.25,
+              "lng": -61.55,
+              "note": "fictional",
+              "place_id": "p73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a55",
+      "name": "Paulette Nardal",
+      "years": "1896–1985",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Le François",
+        "state": "",
+        "country": "Martinique",
+        "lat": 14.62,
+        "lng": -60.9,
+        "place_id": "p79"
+      },
+      "bio": "Martinican journalist and the first Black woman to study at the Sorbonne. Her Paris salon helped inspire the Négritude movement.",
+      "works": [
+        {
+          "id": "a55w1",
+          "title": "“L'Éveil de la conscience de race” (“The Awakening of Race Consciousness”)",
+          "year": "1932",
+          "description": "An essay in La Revue du monde noir that argued Black women from the Antilles were among the first to feel the need for racial solidarity.",
+          "settings": [
+            {
+              "place": "Paris",
+              "country": "France",
+              "lat": 48.86,
+              "lng": 2.35,
+              "note": "",
+              "place_id": "p80"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a56",
+      "name": "Suzanne Césaire",
+      "years": "1915–1966",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Trois-Îlets",
+        "state": "",
+        "country": "Martinique",
+        "lat": 14.54,
+        "lng": -61.04,
+        "place_id": "p79"
+      },
+      "bio": "Martinican writer and co-founder of the journal Tropiques.",
+      "works": [
+        {
+          "id": "a56w1",
+          "title": "The Great Camouflage: Writings of Dissent (1941–1945)",
+          "year": "English 2012",
+          "description": "Her collected essays, including “Le grand camouflage” (1945), on Caribbean identity, surrealism, and colonialism.",
+          "settings": [
+            {
+              "place": "Fort-de-France",
+              "country": "Martinique",
+              "lat": 14.6,
+              "lng": -61.07,
+              "note": "",
+              "place_id": "p79"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a57",
+      "name": "Jamaica Kincaid",
+      "years": "b. 1949",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "St. John's",
+        "state": "",
+        "country": "Antigua and Barbuda",
+        "lat": 17.12,
+        "lng": -61.85,
+        "place_id": "p61"
+      },
+      "bio": "Antiguan-American novelist and essayist (born Elaine Potter Richardson).",
+      "works": [
+        {
+          "id": "a57w1",
+          "title": "Annie John",
+          "year": "1985",
+          "description": "A girl in Antigua grows from adoring her mother to resenting her, mirroring her island's colonial relationship to Britain.",
+          "settings": [
+            {
+              "place": "St. John's",
+              "country": "Antigua and Barbuda",
+              "lat": 17.12,
+              "lng": -61.85,
+              "note": "",
+              "place_id": "p61"
+            }
+          ]
+        },
+        {
+          "id": "a57w2",
+          "title": "Lucy",
+          "year": "1990",
+          "description": "A young Antiguan woman works as an au pair in the U.S. and builds a new self away from her mother.",
+          "settings": [
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.78,
+              "lng": -73.97,
+              "note": "unnamed city",
+              "place_id": "p6"
+            }
+          ]
+        },
+        {
+          "id": "a57w3",
+          "title": "The Autobiography of My Mother",
+          "year": "1996",
+          "description": "A Dominican woman tells her life story, shaped by the mother she never knew.",
+          "settings": [
+            {
+              "place": "Dominica",
+              "country": "Dominica",
+              "lat": 15.3,
+              "lng": -61.39,
+              "note": "",
+              "place_id": "p81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a58",
+      "name": "Merle Hodge",
+      "years": "b. 1944",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Calcutta Settlement",
+        "state": "",
+        "country": "Trinidad and Tobago",
+        "lat": 10.45,
+        "lng": -61.42,
+        "place_id": "p82"
+      },
+      "bio": "Trinidadian novelist and critic, one of the first Caribbean women to publish a novel.",
+      "works": [
+        {
+          "id": "a58w1",
+          "title": "Crick Crack, Monkey",
+          "year": "1970",
+          "description": "Tee, a young girl, is pulled between her loving grandmother's rural life and her aunt's middle-class, Anglicized aspirations.",
+          "settings": [
+            {
+              "place": "Rural Trinidad",
+              "country": "Trinidad and Tobago",
+              "lat": 10.45,
+              "lng": -61.3,
+              "note": "",
+              "place_id": "p83"
+            },
+            {
+              "place": "Port of Spain",
+              "country": "Trinidad and Tobago",
+              "lat": 10.66,
+              "lng": -61.51,
+              "note": "",
+              "place_id": "p84"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a59",
+      "name": "Dionne Brand",
+      "years": "b. 1953",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Guayaguayare (later Toronto)",
+        "state": "",
+        "country": "Trinidad and Tobago",
+        "lat": 10.14,
+        "lng": -61.03,
+        "place_id": "p85"
+      },
+      "bio": "Trinidadian-Canadian poet, novelist, and former Poet Laureate of Toronto.",
+      "works": [
+        {
+          "id": "a59w1",
+          "title": "In Another Place, Not Here",
+          "year": "1996",
+          "description": "Two women, a cane cutter and an activist, fall in love amid political upheaval in a Caribbean island and Toronto.",
+          "settings": [
+            {
+              "place": "Unnamed Caribbean island",
+              "country": "Trinidad and Tobago",
+              "lat": 10.4,
+              "lng": -61.2,
+              "note": "fictional; approximate",
+              "place_id": "p83"
+            },
+            {
+              "place": "Toronto",
+              "country": "Canada",
+              "lat": 43.65,
+              "lng": -79.38,
+              "note": "",
+              "place_id": "p68"
+            }
+          ]
+        },
+        {
+          "id": "a59w2",
+          "title": "A Map to the Door of No Return",
+          "year": "2001",
+          "description": "Essays on diaspora and belonging.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a60",
+      "name": "Claudia Jones",
+      "years": "1915–1964",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Belmont, Port of Spain",
+        "state": "",
+        "country": "Trinidad and Tobago",
+        "lat": 10.67,
+        "lng": -61.5,
+        "place_id": "p84"
+      },
+      "bio": "Journalist and activist who was deported from the U.S. for her politics, then founded the West Indian Gazette and helped start the Notting Hill Carnival in London.",
+      "works": [
+        {
+          "id": "a60w1",
+          "title": "“An End to the Neglect of the Problems of the Negro Woman!”",
+          "year": "1949",
+          "description": "Argues that Black women's position as workers, women, and Black people made them central to the struggle for justice.",
+          "settings": [
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.71,
+              "lng": -74.01,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61",
+      "name": "Zee Edgell",
+      "years": "1940–2020",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Belize City",
+        "state": "",
+        "country": "Belize",
+        "lat": 17.5,
+        "lng": -88.2,
+        "place_id": "p86"
+      },
+      "bio": "Belizean novelist and journalist.",
+      "works": [
+        {
+          "id": "a61w1",
+          "title": "Beka Lamb",
+          "year": "1982",
+          "description": "In 1950s Belize, schoolgirl Beka grows up as her friend's pregnancy and the country's push for independence unfold. The first Belizean novel to gain international recognition.",
+          "settings": [
+            {
+              "place": "Belize City",
+              "country": "Belize",
+              "lat": 17.5,
+              "lng": -88.2,
+              "note": "",
+              "place_id": "p86"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a62",
+      "name": "Mayra Santos-Febres",
+      "years": "b. 1966",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Carolina",
+        "state": "",
+        "country": "Puerto Rico",
+        "lat": 18.38,
+        "lng": -65.96,
+        "place_id": "p87"
+      },
+      "bio": "Afro-Puerto Rican novelist, poet, and professor at the University of Puerto Rico.",
+      "works": [
+        {
+          "id": "a62w1",
+          "title": "Nuestra Señora de la Noche",
+          "year": "2006",
+          "description": "A fictionalized life of Isabel “La Negra” Luberza, a Black Puerto Rican woman who became a powerful brothel owner and philanthropist in Ponce.",
+          "settings": [
+            {
+              "place": "Ponce",
+              "country": "Puerto Rico",
+              "lat": 18.01,
+              "lng": -66.61,
+              "note": "",
+              "place_id": "p88"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a63",
+      "name": "Yolanda Arroyo Pizarro",
+      "years": "b. 1970",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Guaynabo",
+        "state": "",
+        "country": "Puerto Rico",
+        "lat": 18.36,
+        "lng": -66.11,
+        "place_id": "p89"
+      },
+      "bio": "Afro-Puerto Rican writer and activist who founded a program of Afro-Puerto Rican studies.",
+      "works": [
+        {
+          "id": "a63w1",
+          "title": "las negras",
+          "year": "2012",
+          "description": "Linked stories of enslaved African women in colonial Puerto Rico who resist and rebel.",
+          "settings": [
+            {
+              "place": "Colonial Puerto Rico",
+              "country": "Puerto Rico",
+              "lat": 18.47,
+              "lng": -66.11,
+              "note": "",
+              "place_id": "p87"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a64",
+      "name": "Tiphanie Yanique",
+      "years": "b. 1978",
+      "region": "Caribbean",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Charlotte Amalie, St. Thomas",
+        "state": "",
+        "country": "U.S. Virgin Islands",
+        "lat": 18.34,
+        "lng": -64.93,
+        "place_id": "p90"
+      },
+      "bio": "Novelist and poet from St. Thomas.",
+      "works": [
+        {
+          "id": "a64w1",
+          "title": "Land of Love and Drowning",
+          "year": "2014",
+          "description": "Two sisters in the Virgin Islands live through the 20th century, as the islands pass from Danish to American rule.",
+          "settings": [
+            {
+              "place": "St. Thomas",
+              "country": "U.S. Virgin Islands",
+              "lat": 18.34,
+              "lng": -64.93,
+              "note": "",
+              "place_id": "p90"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a65",
+      "name": "Barbara Christian",
+      "years": "1943–2000",
+      "region": "Caribbean",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Charlotte Amalie, St. Thomas",
+        "state": "",
+        "country": "U.S. Virgin Islands",
+        "lat": 18.35,
+        "lng": -64.92,
+        "place_id": "p90"
+      },
+      "bio": "Literary scholar at UC Berkeley and the first Black woman to receive tenure there.",
+      "works": [
+        {
+          "id": "a65w1",
+          "title": "Black Women Novelists: The Development of a Tradition, 1892–1976",
+          "year": "1980",
+          "description": "One of the first books to define a Black women's literary tradition.",
+          "settings": []
+        },
+        {
+          "id": "a65w2",
+          "title": "“The Race for Theory”",
+          "year": "1987",
+          "description": "Argues that Black women have always theorized through stories and language, and criticizes academic theory that shuts them out.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a66",
+      "name": "Flora Nwapa",
+      "years": "1931–1993",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Oguta",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 5.71,
+        "lng": 6.8,
+        "place_id": "p91"
+      },
+      "bio": "Called the mother of modern African literature, she was one of the first African women to publish a novel in English and founded her own publishing house.",
+      "works": [
+        {
+          "id": "a66w1",
+          "title": "Efuru",
+          "year": "1966",
+          "description": "Efuru, a beautiful and successful Igbo woman, struggles with marriage and childlessness and finds her place as a devotee of the lake goddess Uhamiri.",
+          "settings": [
+            {
+              "place": "Oguta",
+              "country": "Nigeria",
+              "lat": 5.71,
+              "lng": 6.8,
+              "note": "",
+              "place_id": "p91"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a67",
+      "name": "Buchi Emecheta",
+      "years": "1944–2017",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.52,
+        "lng": 3.38,
+        "place_id": "p92"
+      },
+      "bio": "Nigerian novelist who moved to London as a young wife and mother and wrote over 20 books.",
+      "works": [
+        {
+          "id": "a67w1",
+          "title": "The Joys of Motherhood",
+          "year": "1979",
+          "description": "Nnu Ego gives her whole life to her children in colonial Lagos, only to find that traditional motherhood no longer brings the rewards it promised.",
+          "settings": [
+            {
+              "place": "Lagos",
+              "country": "Nigeria",
+              "lat": 6.45,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "p92"
+            },
+            {
+              "place": "Ibusa",
+              "country": "Nigeria",
+              "lat": 6.18,
+              "lng": 6.64,
+              "note": "",
+              "place_id": "p93"
+            }
+          ]
+        },
+        {
+          "id": "a67w2",
+          "title": "Second-Class Citizen",
+          "year": "1974",
+          "description": "A young Nigerian woman builds a life in London despite racism and an abusive marriage.",
+          "settings": [
+            {
+              "place": "Lagos",
+              "country": "Nigeria",
+              "lat": 6.45,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "p92"
+            },
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "p62"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a68",
+      "name": "Ayọ̀bámi Adébáyọ̀",
+      "years": "b. 1988",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos (raised in Ile-Ife)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.45,
+        "lng": 3.4,
+        "place_id": "p92"
+      },
+      "bio": "Nigerian novelist whose debut was shortlisted for the Women's Prize for Fiction.",
+      "works": [
+        {
+          "id": "a68w1",
+          "title": "Stay With Me",
+          "year": "2017",
+          "description": "Yejide's marriage in 1980s Nigeria is shaken when her husband's family pressures him to take a second wife because she has not had a child.",
+          "settings": [
+            {
+              "place": "Ilesa",
+              "country": "Nigeria",
+              "lat": 7.63,
+              "lng": 4.74,
+              "note": "",
+              "place_id": "p94"
+            },
+            {
+              "place": "Ile-Ife",
+              "country": "Nigeria",
+              "lat": 7.49,
+              "lng": 4.55,
+              "note": "",
+              "place_id": "p95"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a69",
+      "name": "Chimamanda Ngozi Adichie",
+      "years": "b. 1977",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Enugu (raised in Nsukka)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.45,
+        "lng": 7.51,
+        "place_id": "p96"
+      },
+      "bio": "Nigerian novelist and essayist, MacArthur Fellow, and author of We Should All Be Feminists.",
+      "works": [
+        {
+          "id": "a69w1",
+          "title": "Purple Hibiscus",
+          "year": "2003",
+          "description": "Fifteen-year-old Kambili lives under her wealthy, violently religious father until a visit to her aunt in Nsukka opens her world.",
+          "settings": [
+            {
+              "place": "Enugu",
+              "country": "Nigeria",
+              "lat": 6.45,
+              "lng": 7.51,
+              "note": "",
+              "place_id": "p96"
+            },
+            {
+              "place": "Nsukka",
+              "country": "Nigeria",
+              "lat": 6.86,
+              "lng": 7.4,
+              "note": "",
+              "place_id": "p97"
+            }
+          ]
+        },
+        {
+          "id": "a69w2",
+          "title": "Americanah",
+          "year": "2013",
+          "description": "Ifemelu leaves Nigeria for the U.S., where she discovers what it means to be Black in America, and later returns home.",
+          "settings": [
+            {
+              "place": "Lagos",
+              "country": "Nigeria",
+              "lat": 6.45,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "p92"
+            },
+            {
+              "place": "Princeton, NJ",
+              "country": "United States",
+              "lat": 40.35,
+              "lng": -74.66,
+              "note": "",
+              "place_id": "p31"
+            },
+            {
+              "place": "Philadelphia",
+              "country": "United States",
+              "lat": 39.95,
+              "lng": -75.17,
+              "note": "",
+              "place_id": "p18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a70",
+      "name": "Amina Mama",
+      "years": "b. 1958",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Kaduna",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 10.52,
+        "lng": 7.44,
+        "place_id": "p98"
+      },
+      "bio": "Nigerian-British feminist scholar who led the African Gender Institute at the University of Cape Town and co-founded the journal Feminist Africa.",
+      "works": [
+        {
+          "id": "a70w1",
+          "title": "Beyond the Masks: Race, Gender and Subjectivity",
+          "year": "1995",
+          "description": "Examines how Black women's identities are formed under racism and colonialism.",
+          "settings": []
+        },
+        {
+          "id": "a70w2",
+          "title": "“African Feminist Thought”",
+          "year": "2019",
+          "description": "An overview of the history and key ideas of African feminism, published in the Oxford Research Encyclopedia of African History.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a71",
+      "name": "Oyèrónkẹ́ Oyěwùmí",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Ogbomoso",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 8.13,
+        "lng": 4.25,
+        "place_id": "p99"
+      },
+      "bio": "Nigerian sociologist at Stony Brook University.",
+      "works": [
+        {
+          "id": "a71w1",
+          "title": "The Invention of Women: Making an African Sense of Western Gender Discourses",
+          "year": "1997",
+          "description": "Argues that in Yoruba society, seniority rather than gender was the main basis of social hierarchy, and that colonialism imposed Western gender categories.",
+          "settings": [
+            {
+              "place": "Oyo (Yorubaland)",
+              "country": "Nigeria",
+              "lat": 7.85,
+              "lng": 3.93,
+              "note": "",
+              "place_id": "p100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a72",
+      "name": "Ama Ata Aidoo",
+      "years": "1940–2023",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Abeadzi Kyiakor",
+        "state": "",
+        "country": "Ghana",
+        "lat": 5.2,
+        "lng": -1.06,
+        "place_id": "p101"
+      },
+      "bio": "Ghanaian playwright, novelist, and poet who served as Ghana's Minister of Education.",
+      "works": [
+        {
+          "id": "a72w1",
+          "title": "The Girl Who Can and Other Stories",
+          "year": "1997",
+          "description": "Stories about Ghanaian girls and women claiming their abilities and independence in a changing society.",
+          "settings": [
+            {
+              "place": "Central Region",
+              "country": "Ghana",
+              "lat": 5.4,
+              "lng": -1.2,
+              "note": "region",
+              "place_id": "p102"
+            }
+          ]
+        },
+        {
+          "id": "a72w2",
+          "title": "Changes: A Love Story",
+          "year": "1991",
+          "description": "Esi, an educated woman in Accra, leaves her marriage and becomes a second wife.",
+          "settings": [
+            {
+              "place": "Accra",
+              "country": "Ghana",
+              "lat": 5.6,
+              "lng": -0.19,
+              "note": "",
+              "place_id": "p103"
+            }
+          ]
+        },
+        {
+          "id": "a72w3",
+          "title": "Our Sister Killjoy",
+          "year": "1977",
+          "description": "A young Ghanaian woman's travels in Europe.",
+          "settings": [
+            {
+              "place": "Bavaria",
+              "country": "Germany",
+              "lat": 48.14,
+              "lng": 11.58,
+              "note": "",
+              "place_id": "p104"
+            },
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "p62"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a73",
+      "name": "Yaa Gyasi",
+      "years": "b. 1989",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Mampong (raised in Huntsville, AL)",
+        "state": "",
+        "country": "Ghana",
+        "lat": 7.06,
+        "lng": -1.4,
+        "place_id": "p105"
+      },
+      "bio": "Ghanaian-American novelist.",
+      "works": [
+        {
+          "id": "a73w1",
+          "title": "Homegoing",
+          "year": "2016",
+          "description": "Two half-sisters in 18th-century Gold Coast take different paths: one marries a British slaver, the other is sold into slavery. The novel follows their descendants to the present.",
+          "settings": [
+            {
+              "place": "Cape Coast Castle",
+              "country": "Ghana",
+              "lat": 5.1,
+              "lng": -1.24,
+              "note": "",
+              "place_id": "p106"
+            },
+            {
+              "place": "Kumasi (Asante)",
+              "country": "Ghana",
+              "lat": 6.69,
+              "lng": -1.62,
+              "note": "",
+              "place_id": "p107"
+            },
+            {
+              "place": "Alabama",
+              "country": "United States",
+              "lat": 32.4,
+              "lng": -86.3,
+              "note": "",
+              "place_id": "p20"
+            },
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a74",
+      "name": "Mariama Bâ",
+      "years": "1929–1981",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Dakar",
+        "state": "",
+        "country": "Senegal",
+        "lat": 14.72,
+        "lng": -17.47,
+        "place_id": "p108"
+      },
+      "bio": "Senegalese teacher, feminist, and novelist.",
+      "works": [
+        {
+          "id": "a74w1",
+          "title": "So Long a Letter (Une si longue lettre)",
+          "year": "1979",
+          "description": "Ramatoulaye, recently widowed, writes to her friend Aïssatou about her husband's second marriage and the place of women in Senegalese society.",
+          "settings": [
+            {
+              "place": "Dakar",
+              "country": "Senegal",
+              "lat": 14.72,
+              "lng": -17.47,
+              "note": "",
+              "place_id": "p108"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a75",
+      "name": "Ken Bugul",
+      "years": "b. 1947",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ndoucoumane region",
+        "state": "",
+        "country": "Senegal",
+        "lat": 14.1,
+        "lng": -15.55,
+        "place_id": "p109"
+      },
+      "bio": "Pen name (Wolof for “no one wants it”) of Senegalese novelist Mariètou Mbaye Biléoma.",
+      "works": [
+        {
+          "id": "a75w1",
+          "title": "The Abandoned Baobab (Le baobab fou)",
+          "year": "1982",
+          "description": "An autobiographical novel about a young Senegalese woman who goes to Belgium to study and loses herself in a world that sees her as exotic.",
+          "settings": [
+            {
+              "place": "Rural Senegal",
+              "country": "Senegal",
+              "lat": 14.1,
+              "lng": -15.55,
+              "note": "",
+              "place_id": "p109"
+            },
+            {
+              "place": "Brussels",
+              "country": "Belgium",
+              "lat": 50.85,
+              "lng": 4.35,
+              "note": "",
+              "place_id": "p110"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a76",
+      "name": "Fatou Diome",
+      "years": "b. 1968",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Niodior (Saloum Islands)",
+        "state": "",
+        "country": "Senegal",
+        "lat": 13.85,
+        "lng": -16.75,
+        "place_id": "p111"
+      },
+      "bio": "Senegalese-French novelist.",
+      "works": [
+        {
+          "id": "a76w1",
+          "title": "The Belly of the Atlantic (Le ventre de l'Atlantique)",
+          "year": "2003",
+          "description": "Salie, a Senegalese woman in France, watches her brother back home dream of becoming a football star in Europe.",
+          "settings": [
+            {
+              "place": "Niodior",
+              "country": "Senegal",
+              "lat": 13.85,
+              "lng": -16.75,
+              "note": "",
+              "place_id": "p111"
+            },
+            {
+              "place": "Strasbourg",
+              "country": "France",
+              "lat": 48.57,
+              "lng": 7.75,
+              "note": "",
+              "place_id": "p112"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a77",
+      "name": "Calixthe Beyala",
+      "years": "b. 1961",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Douala",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 4.05,
+        "lng": 9.7,
+        "place_id": "p113"
+      },
+      "bio": "Cameroonian-French novelist who grew up in Douala's New Bell neighborhood.",
+      "works": [
+        {
+          "id": "a77w1",
+          "title": "The Sun Hath Looked Upon Me (C'est le soleil qui m'a brûlée)",
+          "year": "1987",
+          "description": "Ateba, a young woman in a Cameroonian slum, rebels against the men around her.",
+          "settings": [
+            {
+              "place": "Douala (“QG” slum)",
+              "country": "Cameroon",
+              "lat": 4.05,
+              "lng": 9.7,
+              "note": "fictionalized",
+              "place_id": "p113"
+            }
+          ]
+        },
+        {
+          "id": "a77w2",
+          "title": "Your Name Shall Be Tanga (Tu t'appelleras Tanga)",
+          "year": "1988",
+          "description": "A dying young woman tells her story to a fellow prisoner.",
+          "settings": [
+            {
+              "place": "Iningué",
+              "country": "Cameroon",
+              "lat": 4.0,
+              "lng": 9.8,
+              "note": "fictional; approximate",
+              "place_id": "p113"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a78",
+      "name": "Léonora Miano",
+      "years": "b. 1973",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Douala",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 4.06,
+        "lng": 9.76,
+        "place_id": "p113"
+      },
+      "bio": "Cameroonian-French novelist.",
+      "works": [
+        {
+          "id": "a78w1",
+          "title": "Season of the Shadow (La saison de l'ombre)",
+          "year": "2013",
+          "description": "In a village in Central Africa, mothers whose sons have disappeared search for the truth as the Atlantic slave trade begins.",
+          "settings": [
+            {
+              "place": "Central African coast (Mulongo)",
+              "country": "Cameroon",
+              "lat": 3.9,
+              "lng": 9.75,
+              "note": "fictional; approximate",
+              "place_id": "p113"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a79",
+      "name": "Djaïli Amadou Amal",
+      "years": "b. 1975",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Maroua",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 10.59,
+        "lng": 14.32,
+        "place_id": "p114"
+      },
+      "bio": "Cameroonian novelist from the Far North Region and women's rights activist.",
+      "works": [
+        {
+          "id": "a79w1",
+          "title": "The Impatient (Les Impatientes)",
+          "year": "2020; English 2022",
+          "description": "Three Fulani women in northern Cameroon are forced into marriages and polygamy and told to be patient. First published as Munyal, les larmes de la patience (2017).",
+          "settings": [
+            {
+              "place": "Maroua",
+              "country": "Cameroon",
+              "lat": 10.59,
+              "lng": 14.32,
+              "note": "",
+              "place_id": "p114"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a80",
+      "name": "Werewere Liking",
+      "years": "b. 1950",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Bondé",
+        "state": "",
+        "country": "Cameroon",
+        "lat": 3.8,
+        "lng": 10.13,
+        "place_id": "p115"
+      },
+      "bio": "Cameroonian artist, playwright, and novelist who founded the Ki-Yi Mbock artists' village in Abidjan, Côte d'Ivoire.",
+      "works": [
+        {
+          "id": "a80w1",
+          "title": "It Shall Be of Jasper and Coral (Elle sera de jaspe et de corail)",
+          "year": "1983",
+          "description": "A “song-novel” about a woman imagining a future in which African women and men are renewed.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a81",
+      "name": "NoViolet Bulawayo",
+      "years": "b. 1981",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Tsholotsho",
+        "state": "",
+        "country": "Zimbabwe",
+        "lat": -19.77,
+        "lng": 27.75,
+        "place_id": "p116"
+      },
+      "bio": "Zimbabwean novelist (born Elizabeth Zandile Tshele) shortlisted twice for the Booker Prize.",
+      "works": [
+        {
+          "id": "a81w1",
+          "title": "We Need New Names",
+          "year": "2013",
+          "description": "Ten-year-old Darling grows up in a shantytown called Paradise in Zimbabwe and later moves to Michigan.",
+          "settings": [
+            {
+              "place": "“Paradise” shantytown",
+              "country": "Zimbabwe",
+              "lat": -20.15,
+              "lng": 28.58,
+              "note": "fictionalized",
+              "place_id": "p117"
+            },
+            {
+              "place": "Kalamazoo, MI",
+              "country": "United States",
+              "lat": 42.29,
+              "lng": -85.59,
+              "note": "",
+              "place_id": "p118"
+            }
+          ]
+        },
+        {
+          "id": "a81w2",
+          "title": "Glory",
+          "year": "2022",
+          "description": "A fable about an animal kingdom after the fall of a long-ruling leader.",
+          "settings": [
+            {
+              "place": "Jidada",
+              "country": "Zimbabwe",
+              "lat": -17.83,
+              "lng": 31.05,
+              "note": "fictional allegory",
+              "place_id": "p119"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a82",
+      "name": "Tsitsi Dangarembga",
+      "years": "b. 1959",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Mutoko",
+        "state": "",
+        "country": "Zimbabwe",
+        "lat": -17.4,
+        "lng": 32.23,
+        "place_id": "p120"
+      },
+      "bio": "Zimbabwean novelist and filmmaker.",
+      "works": [
+        {
+          "id": "a82w1",
+          "title": "Nervous Conditions",
+          "year": "1988",
+          "description": "Tambu, a girl in colonial Rhodesia, gets the chance to attend a mission school after her brother's death, as her cousin Nyasha struggles with colonial and family pressures.",
+          "settings": [
+            {
+              "place": "Umtali (Mutare) mission",
+              "country": "Zimbabwe",
+              "lat": -18.97,
+              "lng": 32.67,
+              "note": "",
+              "place_id": "p121"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a83",
+      "name": "Yvonne Vera",
+      "years": "1964–2005",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Bulawayo",
+        "state": "",
+        "country": "Zimbabwe",
+        "lat": -20.15,
+        "lng": 28.58,
+        "place_id": "p117"
+      },
+      "bio": "Zimbabwean novelist and director of the National Gallery in Bulawayo.",
+      "works": [
+        {
+          "id": "a83w1",
+          "title": "Butterfly Burning",
+          "year": "1998",
+          "description": "Phephelaphi, a young woman in 1940s Bulawayo, longs for independence and a career as a nurse.",
+          "settings": [
+            {
+              "place": "Makokoba, Bulawayo",
+              "country": "Zimbabwe",
+              "lat": -20.16,
+              "lng": 28.57,
+              "note": "",
+              "place_id": "p117"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84",
+      "name": "Bessie Head",
+      "years": "1937–1986",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Pietermaritzburg (later Serowe, Botswana)",
+        "state": "",
+        "country": "South Africa",
+        "lat": -29.6,
+        "lng": 30.38,
+        "place_id": "p122"
+      },
+      "bio": "South African-born writer who went into exile in Botswana.",
+      "works": [
+        {
+          "id": "a84w1",
+          "title": "Maru",
+          "year": "1971",
+          "description": "Margaret, a Masarwa (San) woman, faces prejudice as a teacher in a Botswana village.",
+          "settings": [
+            {
+              "place": "Dilepe, Botswana",
+              "country": "Botswana",
+              "lat": -22.39,
+              "lng": 26.71,
+              "note": "fictional",
+              "place_id": "p123"
+            }
+          ]
+        },
+        {
+          "id": "a84w2",
+          "title": "A Question of Power",
+          "year": "1973",
+          "description": "Elizabeth, a mixed-race South African woman in exile, struggles with mental breakdown.",
+          "settings": [
+            {
+              "place": "Motabeng (Serowe)",
+              "country": "Botswana",
+              "lat": -22.39,
+              "lng": 26.71,
+              "note": "fictionalized",
+              "place_id": "p123"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a85",
+      "name": "Aminatta Forna",
+      "years": "b. 1964",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Born in Glasgow, UK; raised in Freetown",
+        "state": "",
+        "country": "Sierra Leone",
+        "lat": 8.48,
+        "lng": -13.23,
+        "place_id": "p124"
+      },
+      "bio": "Sierra Leonean-Scottish novelist and memoirist.",
+      "works": [
+        {
+          "id": "a85w1",
+          "title": "Ancestor Stones",
+          "year": "2006",
+          "description": "Four Sierra Leonean women of the same family recount their lives across the 20th century.",
+          "settings": [
+            {
+              "place": "Rural Sierra Leone",
+              "country": "Sierra Leone",
+              "lat": 8.6,
+              "lng": -12.2,
+              "note": "",
+              "place_id": "p125"
+            },
+            {
+              "place": "Freetown",
+              "country": "Sierra Leone",
+              "lat": 8.48,
+              "lng": -13.23,
+              "note": "",
+              "place_id": "p124"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a86",
+      "name": "Carolina Maria de Jesus",
+      "years": "1914–1977",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Sacramento (Minas Gerais)",
+        "state": "",
+        "country": "Brazil",
+        "lat": -19.86,
+        "lng": -47.44,
+        "place_id": "p126"
+      },
+      "bio": "Brazilian writer who lived in a São Paulo favela and wrote her diary on scraps of paper she found while collecting trash.",
+      "works": [
+        {
+          "id": "a86w1",
+          "title": "Child of the Dark (Quarto de Despejo)",
+          "year": "1960",
+          "description": "Her diary of hunger and survival in the Canindé favela became a bestseller in Brazil and abroad.",
+          "settings": [
+            {
+              "place": "Canindé favela, São Paulo",
+              "country": "Brazil",
+              "lat": -23.53,
+              "lng": -46.62,
+              "note": "",
+              "place_id": "p127"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a87",
+      "name": "Conceição Evaristo",
+      "years": "b. 1946",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Belo Horizonte (Minas Gerais)",
+        "state": "",
+        "country": "Brazil",
+        "lat": -19.92,
+        "lng": -43.94,
+        "place_id": "p128"
+      },
+      "bio": "Afro-Brazilian novelist and poet who coined the term “escrevivência” (writing-living).",
+      "works": [
+        {
+          "id": "a87w1",
+          "title": "Ponciá Vicêncio",
+          "year": "2003",
+          "description": "A young Afro-Brazilian woman leaves her rural village for the city, haunted by her grandfather's legacy of slavery.",
+          "settings": [
+            {
+              "place": "Rural Minas Gerais",
+              "country": "Brazil",
+              "lat": -19.0,
+              "lng": -44.0,
+              "note": "region",
+              "place_id": "p129"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a88",
+      "name": "Ana Maria Gonçalves",
+      "years": "b. 1970",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ibiá (Minas Gerais)",
+        "state": "",
+        "country": "Brazil",
+        "lat": -19.48,
+        "lng": -46.54,
+        "place_id": "p130"
+      },
+      "bio": "Afro-Brazilian novelist.",
+      "works": [
+        {
+          "id": "a88w1",
+          "title": "Um defeito de cor",
+          "year": "2006",
+          "description": "Kehinde, kidnapped from Dahomey and enslaved in Bahia, tells her life story as she searches for her lost son.",
+          "settings": [
+            {
+              "place": "Ouidah, Dahomey",
+              "country": "Benin",
+              "lat": 6.36,
+              "lng": 2.08,
+              "note": "",
+              "place_id": "p131"
+            },
+            {
+              "place": "Salvador, Bahia",
+              "country": "Brazil",
+              "lat": -12.97,
+              "lng": -38.5,
+              "note": "",
+              "place_id": "p132"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a89",
+      "name": "Lélia Gonzalez",
+      "years": "1935–1994",
+      "region": "Latin America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Belo Horizonte (Minas Gerais)",
+        "state": "",
+        "country": "Brazil",
+        "lat": -19.93,
+        "lng": -43.95,
+        "place_id": "p128"
+      },
+      "bio": "Afro-Brazilian anthropologist and co-founder of the Unified Black Movement in Brazil.",
+      "works": [
+        {
+          "id": "a89w1",
+          "title": "“Racismo e sexismo na cultura brasileira”",
+          "year": "1984",
+          "description": "Analyzes how racism and sexism combine in Brazil, especially in images of Black women.",
+          "settings": [
+            {
+              "place": "Rio de Janeiro",
+              "country": "Brazil",
+              "lat": -22.91,
+              "lng": -43.17,
+              "note": "",
+              "place_id": "p133"
+            }
+          ]
+        },
+        {
+          "id": "a89w2",
+          "title": "“A categoria político-cultural de amefricanidade”",
+          "year": "1988",
+          "description": "Coined amefricanidade, a framework for the shared Black experience across the Americas.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "a90",
+      "name": "Andrea Levy",
+      "years": "1956–2019",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "London",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 51.55,
+        "lng": -0.1,
+        "place_id": "p134"
+      },
+      "bio": "British novelist, daughter of Jamaican parents who came to Britain in 1948.",
+      "works": [
+        {
+          "id": "a90w1",
+          "title": "Small Island",
+          "year": "2004",
+          "description": "Hortense and Gilbert, Jamaican immigrants, build a life in post-war London alongside their white landlady.",
+          "settings": [
+            {
+              "place": "London (Earls Court)",
+              "country": "United Kingdom",
+              "lat": 51.49,
+              "lng": -0.19,
+              "note": "",
+              "place_id": "p62"
+            },
+            {
+              "place": "Kingston",
+              "country": "Jamaica",
+              "lat": 18.02,
+              "lng": -76.8,
+              "note": "",
+              "place_id": "p63"
+            }
+          ]
+        },
+        {
+          "id": "a90w2",
+          "title": "The Long Song",
+          "year": "2010",
+          "description": "July, an enslaved woman on a Jamaican plantation, tells her story through the end of slavery.",
+          "settings": [
+            {
+              "place": "Amity plantation, Jamaica",
+              "country": "Jamaica",
+              "lat": 18.2,
+              "lng": -77.5,
+              "note": "fictional",
+              "place_id": "p135"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a91",
+      "name": "Bernardine Evaristo",
+      "years": "b. 1959",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Eltham, London",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 51.45,
+        "lng": 0.05,
+        "place_id": "p134"
+      },
+      "bio": "British-Nigerian novelist and the first Black woman to win the Booker Prize (2019).",
+      "works": [
+        {
+          "id": "a91w1",
+          "title": "Girl, Woman, Other",
+          "year": "2019",
+          "description": "Twelve interlinked characters, mostly Black British women, spanning ages, sexualities, and classes.",
+          "settings": [
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "p62"
+            },
+            {
+              "place": "Newcastle",
+              "country": "United Kingdom",
+              "lat": 54.98,
+              "lng": -1.62,
+              "note": "",
+              "place_id": "p136"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a92",
+      "name": "Hazel Carby",
+      "years": "b. 1948",
+      "region": "Europe",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Okehampton (Devon)",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 50.74,
+        "lng": -4.0,
+        "place_id": "p137"
+      },
+      "bio": "British cultural theorist of Jamaican and Welsh heritage and professor emerita at Yale.",
+      "works": [
+        {
+          "id": "a92w1",
+          "title": "Reconstructing Womanhood: The Emergence of the Afro-American Woman Novelist",
+          "year": "1987",
+          "description": "Studies how 19th-century Black women writers responded to ideals of womanhood that excluded them.",
+          "settings": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "p1",
+      "name": "Hartford",
+      "country": "United States",
+      "lat": 41.76,
+      "lng": -72.68,
+      "authors_born_here": [
+        "a1"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p2",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.36,
+      "lng": -71.06,
+      "authors_born_here": [
+        "a13",
+        "a32",
+        "a40"
+      ],
+      "books_set_here": [
+        "a1w1",
+        "a6w1",
+        "a13w1",
+        "a32w1"
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Swartekill (Ulster County)",
+      "country": "United States",
+      "lat": 41.83,
+      "lng": -74.04,
+      "authors_born_here": [
+        "a2"
+      ],
+      "books_set_here": [
+        "a2w1"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Akron, OH",
+      "country": "United States",
+      "lat": 41.08,
+      "lng": -81.52,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a2w2"
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Edenton",
+      "country": "United States",
+      "lat": 36.06,
+      "lng": -76.61,
+      "authors_born_here": [
+        "a3"
+      ],
+      "books_set_here": [
+        "a3w1"
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "New York City",
+      "country": "United States",
+      "lat": 40.71,
+      "lng": -74.01,
+      "authors_born_here": [
+        "a15",
+        "a19",
+        "a21",
+        "a22",
+        "a28",
+        "a39"
+      ],
+      "books_set_here": [
+        "a3w1",
+        "a9w1",
+        "a10w1",
+        "a10w2",
+        "a12w1",
+        "a15w1",
+        "a17w1",
+        "a22w1",
+        "a24w1",
+        "a28w1",
+        "a39w2",
+        "a50w1",
+        "a50w2",
+        "a57w2",
+        "a60w1",
+        "a73w1"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Milford",
+      "country": "United States",
+      "lat": 42.84,
+      "lng": -71.65,
+      "authors_born_here": [
+        "a4"
+      ],
+      "books_set_here": [
+        "a4w1"
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.29,
+      "lng": -76.61,
+      "authors_born_here": [
+        "a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p9",
+      "name": "North Carolina",
+      "country": "United States",
+      "lat": 35.55,
+      "lng": -79.0,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a5w1"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Portland",
+      "country": "United States",
+      "lat": 43.66,
+      "lng": -70.26,
+      "authors_born_here": [
+        "a6"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p11",
+      "name": "New Bern, NC",
+      "country": "United States",
+      "lat": 35.11,
+      "lng": -77.04,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a6w1"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Bermuda",
+      "country": "Bermuda",
+      "lat": 32.3,
+      "lng": -64.78,
+      "authors_born_here": [
+        "a41"
+      ],
+      "books_set_here": [
+        "a6w1",
+        "a41w1"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Raleigh",
+      "country": "United States",
+      "lat": 35.78,
+      "lng": -78.64,
+      "authors_born_here": [
+        "a7"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p14",
+      "name": "Holly Springs",
+      "country": "United States",
+      "lat": 34.77,
+      "lng": -89.45,
+      "authors_born_here": [
+        "a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p15",
+      "name": "Memphis, TN",
+      "country": "United States",
+      "lat": 35.15,
+      "lng": -90.05,
+      "authors_born_here": [
+        "a35"
+      ],
+      "books_set_here": [
+        "a8w1",
+        "a8w2"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lng": -87.63,
+      "authors_born_here": [
+        "a10"
+      ],
+      "books_set_here": [
+        "a8w2",
+        "a10w1",
+        "a10w2"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Camden County",
+      "country": "United States",
+      "lat": 39.87,
+      "lng": -75.03,
+      "authors_born_here": [
+        "a9"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p18",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 39.95,
+      "lng": -75.17,
+      "authors_born_here": [
+        "a37",
+        "a38"
+      ],
+      "books_set_here": [
+        "a9w1",
+        "a39w2",
+        "a69w2"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.68,
+      "lng": 12.57,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a10w1"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Rural Alabama",
+      "country": "United States",
+      "lat": 32.4,
+      "lng": -86.3,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a10w1",
+        "a73w1"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Notasulga (raised in Eatonville, FL)",
+      "country": "United States",
+      "lat": 32.56,
+      "lng": -85.67,
+      "authors_born_here": [
+        "a11"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p22",
+      "name": "Eatonville, FL",
+      "country": "United States",
+      "lat": 28.61,
+      "lng": -81.39,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a11w1"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Florida Everglades (Belle Glade)",
+      "country": "United States",
+      "lat": 26.68,
+      "lng": -80.67,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a11w1"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Old Saybrook",
+      "country": "United States",
+      "lat": 41.29,
+      "lng": -72.38,
+      "authors_born_here": [
+        "a12"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p25",
+      "name": "Topeka (raised in Chicago)",
+      "country": "United States",
+      "lat": 39.05,
+      "lng": -95.68,
+      "authors_born_here": [
+        "a14"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p26",
+      "name": "Chicago (South Side)",
+      "country": "United States",
+      "lat": 41.8,
+      "lng": -87.62,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a14w1"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Carriacou",
+      "country": "Grenada",
+      "lat": 12.48,
+      "lng": -61.45,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a15w2",
+        "a22w1"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Lexington",
+      "country": "United States",
+      "lat": 38.04,
+      "lng": -84.5,
+      "authors_born_here": [
+        "a16"
+      ],
+      "books_set_here": [
+        "a16w1"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Brazil",
+      "country": "Brazil",
+      "lat": -14.2,
+      "lng": -51.9,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a16w1"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Palmares (Serra da Barriga, Alagoas)",
+      "country": "Brazil",
+      "lat": -9.17,
+      "lng": -36.08,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a16w2"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Trenton",
+      "country": "United States",
+      "lat": 40.22,
+      "lng": -74.76,
+      "authors_born_here": [
+        "a17"
+      ],
+      "books_set_here": [
+        "a69w2"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Pasadena",
+      "country": "United States",
+      "lat": 34.15,
+      "lng": -118.14,
+      "authors_born_here": [
+        "a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p33",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 34.05,
+      "lng": -118.24,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a18w1",
+        "a29w1"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "Eastern Shore, Maryland",
+      "country": "United States",
+      "lat": 38.77,
+      "lng": -76.08,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a18w1"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Southern California (Robledo)",
+      "country": "United States",
+      "lat": 34.1,
+      "lng": -117.9,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a18w2"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Claybourne, Georgia",
+      "country": "United States",
+      "lat": 32.7,
+      "lng": -83.4,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a19w2"
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "Eatonton",
+      "country": "United States",
+      "lat": 33.33,
+      "lng": -83.39,
+      "authors_born_here": [
+        "a20"
+      ],
+      "books_set_here": [
+        "a20w1"
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "Olinka village, West Africa",
+      "country": "Liberia",
+      "lat": 6.4,
+      "lng": -9.4,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a20w1"
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "Cuernavaca",
+      "country": "Mexico",
+      "lat": 18.92,
+      "lng": -99.23,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a22w1"
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "Lorain",
+      "country": "United States",
+      "lat": 41.45,
+      "lng": -82.18,
+      "authors_born_here": [
+        "a23"
+      ],
+      "books_set_here": [
+        "a23w1",
+        "a23w2"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Cincinnati, OH",
+      "country": "United States",
+      "lat": 39.1,
+      "lng": -84.51,
+      "authors_born_here": [
+        "a27"
+      ],
+      "books_set_here": [
+        "a23w3",
+        "a23w3"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Fort Ord",
+      "country": "United States",
+      "lat": 36.65,
+      "lng": -121.8,
+      "authors_born_here": [
+        "a24"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p43",
+      "name": "Berkeley (raised in DeLisle, MS)",
+      "country": "United States",
+      "lat": 37.87,
+      "lng": -122.27,
+      "authors_born_here": [
+        "a25"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p44",
+      "name": "Bois Sauvage, Mississippi",
+      "country": "United States",
+      "lat": 30.38,
+      "lng": -89.26,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a25w1"
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "South Carolina",
+      "country": "United States",
+      "lat": 33.8,
+      "lng": -80.9,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a25w2"
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.95,
+      "lng": -90.07,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a25w2",
+        "a29w1"
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "Iowa City",
+      "country": "United States",
+      "lat": 41.66,
+      "lng": -91.53,
+      "authors_born_here": [
+        "a26"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p48",
+      "name": "Post-apocalyptic Sudan",
+      "country": "Sudan",
+      "lat": 15.5,
+      "lng": 32.5,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a27w1"
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "Namibia (Himba homeland)",
+      "country": "Namibia",
+      "lat": -17.9,
+      "lng": 13.3,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a27w2"
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "Oceanside",
+      "country": "United States",
+      "lat": 33.2,
+      "lng": -117.38,
+      "authors_born_here": [
+        "a29"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p51",
+      "name": "Mallard, Louisiana",
+      "country": "United States",
+      "lat": 30.2,
+      "lng": -92.0,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a29w1"
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Durham (raised partly in Atlanta)",
+      "country": "United States",
+      "lat": 35.99,
+      "lng": -78.9,
+      "authors_born_here": [
+        "a30"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p53",
+      "name": "Chicasetta, Georgia",
+      "country": "United States",
+      "lat": 33.0,
+      "lng": -82.5,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a30w1"
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Binghamton",
+      "country": "United States",
+      "lat": 42.1,
+      "lng": -75.91,
+      "authors_born_here": [
+        "a31"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p55",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.5,
+      "lng": -81.69,
+      "authors_born_here": [
+        "a33"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p56",
+      "name": "Hopkinsville",
+      "country": "United States",
+      "lat": 36.87,
+      "lng": -87.49,
+      "authors_born_here": [
+        "a34"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p57",
+      "name": "Canton",
+      "country": "United States",
+      "lat": 40.8,
+      "lng": -81.38,
+      "authors_born_here": [
+        "a36"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p58",
+      "name": "Haiti",
+      "country": "Haiti",
+      "lat": 18.54,
+      "lng": -72.34,
+      "authors_born_here": [
+        "a48",
+        "a49",
+        "a50",
+        "a51"
+      ],
+      "books_set_here": [
+        "a40w1",
+        "a40w3",
+        "a49w1",
+        "a51w1",
+        "a51w2"
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Rwanda",
+      "country": "Rwanda",
+      "lat": -1.94,
+      "lng": 30.06,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a40w1"
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Grand Turk, Turks Islands",
+      "country": "Turks and Caicos",
+      "lat": 21.47,
+      "lng": -71.14,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a41w1"
+      ]
+    },
+    {
+      "id": "p61",
+      "name": "St. John's",
+      "country": "Antigua and Barbuda",
+      "lat": 17.12,
+      "lng": -61.85,
+      "authors_born_here": [
+        "a57"
+      ],
+      "books_set_here": [
+        "a41w1",
+        "a57w1"
+      ]
+    },
+    {
+      "id": "p62",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lng": -0.13,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a41w1",
+        "a67w2",
+        "a72w3",
+        "a90w1",
+        "a91w1"
+      ]
+    },
+    {
+      "id": "p63",
+      "name": "Kingston",
+      "country": "Jamaica",
+      "lat": 18.0,
+      "lng": -76.79,
+      "authors_born_here": [
+        "a42",
+        "a44",
+        "a45",
+        "a47"
+      ],
+      "books_set_here": [
+        "a42w1",
+        "a43w1",
+        "a44w1",
+        "a90w1"
+      ]
+    },
+    {
+      "id": "p64",
+      "name": "Panama (Cruces)",
+      "country": "Panama",
+      "lat": 9.2,
+      "lng": -79.6,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a42w1"
+      ]
+    },
+    {
+      "id": "p65",
+      "name": "Balaklava, Crimea",
+      "country": "Ukraine",
+      "lat": 44.5,
+      "lng": 33.6,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a42w1"
+      ]
+    },
+    {
+      "id": "p66",
+      "name": "Woodside (St. Mary Parish)",
+      "country": "Jamaica",
+      "lat": 18.25,
+      "lng": -76.9,
+      "authors_born_here": [
+        "a43"
+      ],
+      "books_set_here": [
+        "a43w1"
+      ]
+    },
+    {
+      "id": "p67",
+      "name": "St. Elizabeth (countryside)",
+      "country": "Jamaica",
+      "lat": 18.05,
+      "lng": -77.7,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a44w1"
+      ]
+    },
+    {
+      "id": "p68",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.65,
+      "lng": -79.38,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a45w1",
+        "a59w1"
+      ]
+    },
+    {
+      "id": "p69",
+      "name": "Montego Bay",
+      "country": "Jamaica",
+      "lat": 18.47,
+      "lng": -77.92,
+      "authors_born_here": [
+        "a46"
+      ],
+      "books_set_here": [
+        "a46w1"
+      ]
+    },
+    {
+      "id": "p70",
+      "name": "Rural Jamaica (Hebron)",
+      "country": "Jamaica",
+      "lat": 18.2,
+      "lng": -77.3,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a47w2"
+      ]
+    },
+    {
+      "id": "p71",
+      "name": "Saint-Domingue (colonial Haiti)",
+      "country": "Haiti",
+      "lat": 19.76,
+      "lng": -72.2,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a48w1"
+      ]
+    },
+    {
+      "id": "p72",
+      "name": "Croix-des-Rosets, Haiti",
+      "country": "Haiti",
+      "lat": 18.5,
+      "lng": -72.6,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a50w1",
+        "a50w2"
+      ]
+    },
+    {
+      "id": "p73",
+      "name": "Pointe-à-Pitre",
+      "country": "Guadeloupe",
+      "lat": 16.24,
+      "lng": -61.53,
+      "authors_born_here": [
+        "a52",
+        "a54"
+      ],
+      "books_set_here": [
+        "a54w1"
+      ]
+    },
+    {
+      "id": "p74",
+      "name": "Bridgetown",
+      "country": "Barbados",
+      "lat": 13.1,
+      "lng": -59.62,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a52w1"
+      ]
+    },
+    {
+      "id": "p75",
+      "name": "Salem, MA",
+      "country": "United States",
+      "lat": 42.52,
+      "lng": -70.9,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a52w1"
+      ]
+    },
+    {
+      "id": "p76",
+      "name": "Ségou",
+      "country": "Mali",
+      "lat": 13.43,
+      "lng": -6.26,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a52w2"
+      ]
+    },
+    {
+      "id": "p77",
+      "name": "Born in Saintes, France; raised in Guadeloupe",
+      "country": "Guadeloupe",
+      "lat": 16.2,
+      "lng": -61.65,
+      "authors_born_here": [
+        "a53"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p78",
+      "name": "Fond-Zombi, Guadeloupe",
+      "country": "Guadeloupe",
+      "lat": 16.05,
+      "lng": -61.6,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a53w1"
+      ]
+    },
+    {
+      "id": "p79",
+      "name": "Le François",
+      "country": "Martinique",
+      "lat": 14.62,
+      "lng": -60.9,
+      "authors_born_here": [
+        "a55",
+        "a56"
+      ],
+      "books_set_here": [
+        "a56w1"
+      ]
+    },
+    {
+      "id": "p80",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.86,
+      "lng": 2.35,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a55w1"
+      ]
+    },
+    {
+      "id": "p81",
+      "name": "Dominica",
+      "country": "Dominica",
+      "lat": 15.3,
+      "lng": -61.39,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a57w3"
+      ]
+    },
+    {
+      "id": "p82",
+      "name": "Calcutta Settlement",
+      "country": "Trinidad and Tobago",
+      "lat": 10.45,
+      "lng": -61.42,
+      "authors_born_here": [
+        "a58"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p83",
+      "name": "Rural Trinidad",
+      "country": "Trinidad and Tobago",
+      "lat": 10.45,
+      "lng": -61.3,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a58w1",
+        "a59w1"
+      ]
+    },
+    {
+      "id": "p84",
+      "name": "Port of Spain",
+      "country": "Trinidad and Tobago",
+      "lat": 10.66,
+      "lng": -61.51,
+      "authors_born_here": [
+        "a60"
+      ],
+      "books_set_here": [
+        "a58w1"
+      ]
+    },
+    {
+      "id": "p85",
+      "name": "Guayaguayare (later Toronto)",
+      "country": "Trinidad and Tobago",
+      "lat": 10.14,
+      "lng": -61.03,
+      "authors_born_here": [
+        "a59"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p86",
+      "name": "Belize City",
+      "country": "Belize",
+      "lat": 17.5,
+      "lng": -88.2,
+      "authors_born_here": [
+        "a61"
+      ],
+      "books_set_here": [
+        "a61w1"
+      ]
+    },
+    {
+      "id": "p87",
+      "name": "Carolina",
+      "country": "Puerto Rico",
+      "lat": 18.38,
+      "lng": -65.96,
+      "authors_born_here": [
+        "a62"
+      ],
+      "books_set_here": [
+        "a63w1"
+      ]
+    },
+    {
+      "id": "p88",
+      "name": "Ponce",
+      "country": "Puerto Rico",
+      "lat": 18.01,
+      "lng": -66.61,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a62w1"
+      ]
+    },
+    {
+      "id": "p89",
+      "name": "Guaynabo",
+      "country": "Puerto Rico",
+      "lat": 18.36,
+      "lng": -66.11,
+      "authors_born_here": [
+        "a63"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p90",
+      "name": "Charlotte Amalie, St. Thomas",
+      "country": "U.S. Virgin Islands",
+      "lat": 18.34,
+      "lng": -64.93,
+      "authors_born_here": [
+        "a64",
+        "a65"
+      ],
+      "books_set_here": [
+        "a64w1"
+      ]
+    },
+    {
+      "id": "p91",
+      "name": "Oguta",
+      "country": "Nigeria",
+      "lat": 5.71,
+      "lng": 6.8,
+      "authors_born_here": [
+        "a66"
+      ],
+      "books_set_here": [
+        "a66w1"
+      ]
+    },
+    {
+      "id": "p92",
+      "name": "Lagos",
+      "country": "Nigeria",
+      "lat": 6.52,
+      "lng": 3.38,
+      "authors_born_here": [
+        "a67",
+        "a68"
+      ],
+      "books_set_here": [
+        "a67w1",
+        "a67w2",
+        "a69w2"
+      ]
+    },
+    {
+      "id": "p93",
+      "name": "Ibusa",
+      "country": "Nigeria",
+      "lat": 6.18,
+      "lng": 6.64,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a67w1"
+      ]
+    },
+    {
+      "id": "p94",
+      "name": "Ilesa",
+      "country": "Nigeria",
+      "lat": 7.63,
+      "lng": 4.74,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a68w1"
+      ]
+    },
+    {
+      "id": "p95",
+      "name": "Ile-Ife",
+      "country": "Nigeria",
+      "lat": 7.49,
+      "lng": 4.55,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a68w1"
+      ]
+    },
+    {
+      "id": "p96",
+      "name": "Enugu (raised in Nsukka)",
+      "country": "Nigeria",
+      "lat": 6.45,
+      "lng": 7.51,
+      "authors_born_here": [
+        "a69"
+      ],
+      "books_set_here": [
+        "a69w1"
+      ]
+    },
+    {
+      "id": "p97",
+      "name": "Nsukka",
+      "country": "Nigeria",
+      "lat": 6.86,
+      "lng": 7.4,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a69w1"
+      ]
+    },
+    {
+      "id": "p98",
+      "name": "Kaduna",
+      "country": "Nigeria",
+      "lat": 10.52,
+      "lng": 7.44,
+      "authors_born_here": [
+        "a70"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p99",
+      "name": "Ogbomoso",
+      "country": "Nigeria",
+      "lat": 8.13,
+      "lng": 4.25,
+      "authors_born_here": [
+        "a71"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p100",
+      "name": "Oyo (Yorubaland)",
+      "country": "Nigeria",
+      "lat": 7.85,
+      "lng": 3.93,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a71w1"
+      ]
+    },
+    {
+      "id": "p101",
+      "name": "Abeadzi Kyiakor",
+      "country": "Ghana",
+      "lat": 5.2,
+      "lng": -1.06,
+      "authors_born_here": [
+        "a72"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p102",
+      "name": "Central Region",
+      "country": "Ghana",
+      "lat": 5.4,
+      "lng": -1.2,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a72w1"
+      ]
+    },
+    {
+      "id": "p103",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.6,
+      "lng": -0.19,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a72w2"
+      ]
+    },
+    {
+      "id": "p104",
+      "name": "Bavaria",
+      "country": "Germany",
+      "lat": 48.14,
+      "lng": 11.58,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a72w3"
+      ]
+    },
+    {
+      "id": "p105",
+      "name": "Mampong (raised in Huntsville, AL)",
+      "country": "Ghana",
+      "lat": 7.06,
+      "lng": -1.4,
+      "authors_born_here": [
+        "a73"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p106",
+      "name": "Cape Coast Castle",
+      "country": "Ghana",
+      "lat": 5.1,
+      "lng": -1.24,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a73w1"
+      ]
+    },
+    {
+      "id": "p107",
+      "name": "Kumasi (Asante)",
+      "country": "Ghana",
+      "lat": 6.69,
+      "lng": -1.62,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a73w1"
+      ]
+    },
+    {
+      "id": "p108",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.72,
+      "lng": -17.47,
+      "authors_born_here": [
+        "a74"
+      ],
+      "books_set_here": [
+        "a74w1"
+      ]
+    },
+    {
+      "id": "p109",
+      "name": "Ndoucoumane region",
+      "country": "Senegal",
+      "lat": 14.1,
+      "lng": -15.55,
+      "authors_born_here": [
+        "a75"
+      ],
+      "books_set_here": [
+        "a75w1"
+      ]
+    },
+    {
+      "id": "p110",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.85,
+      "lng": 4.35,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a75w1"
+      ]
+    },
+    {
+      "id": "p111",
+      "name": "Niodior (Saloum Islands)",
+      "country": "Senegal",
+      "lat": 13.85,
+      "lng": -16.75,
+      "authors_born_here": [
+        "a76"
+      ],
+      "books_set_here": [
+        "a76w1"
+      ]
+    },
+    {
+      "id": "p112",
+      "name": "Strasbourg",
+      "country": "France",
+      "lat": 48.57,
+      "lng": 7.75,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a76w1"
+      ]
+    },
+    {
+      "id": "p113",
+      "name": "Douala",
+      "country": "Cameroon",
+      "lat": 4.05,
+      "lng": 9.7,
+      "authors_born_here": [
+        "a77",
+        "a78"
+      ],
+      "books_set_here": [
+        "a77w1",
+        "a77w2",
+        "a78w1"
+      ]
+    },
+    {
+      "id": "p114",
+      "name": "Maroua",
+      "country": "Cameroon",
+      "lat": 10.59,
+      "lng": 14.32,
+      "authors_born_here": [
+        "a79"
+      ],
+      "books_set_here": [
+        "a79w1"
+      ]
+    },
+    {
+      "id": "p115",
+      "name": "Bondé",
+      "country": "Cameroon",
+      "lat": 3.8,
+      "lng": 10.13,
+      "authors_born_here": [
+        "a80"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p116",
+      "name": "Tsholotsho",
+      "country": "Zimbabwe",
+      "lat": -19.77,
+      "lng": 27.75,
+      "authors_born_here": [
+        "a81"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p117",
+      "name": "“Paradise” shantytown",
+      "country": "Zimbabwe",
+      "lat": -20.15,
+      "lng": 28.58,
+      "authors_born_here": [
+        "a83"
+      ],
+      "books_set_here": [
+        "a81w1",
+        "a83w1"
+      ]
+    },
+    {
+      "id": "p118",
+      "name": "Kalamazoo, MI",
+      "country": "United States",
+      "lat": 42.29,
+      "lng": -85.59,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a81w1"
+      ]
+    },
+    {
+      "id": "p119",
+      "name": "Jidada",
+      "country": "Zimbabwe",
+      "lat": -17.83,
+      "lng": 31.05,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a81w2"
+      ]
+    },
+    {
+      "id": "p120",
+      "name": "Mutoko",
+      "country": "Zimbabwe",
+      "lat": -17.4,
+      "lng": 32.23,
+      "authors_born_here": [
+        "a82"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p121",
+      "name": "Umtali (Mutare) mission",
+      "country": "Zimbabwe",
+      "lat": -18.97,
+      "lng": 32.67,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a82w1"
+      ]
+    },
+    {
+      "id": "p122",
+      "name": "Pietermaritzburg (later Serowe, Botswana)",
+      "country": "South Africa",
+      "lat": -29.6,
+      "lng": 30.38,
+      "authors_born_here": [
+        "a84"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p123",
+      "name": "Dilepe, Botswana",
+      "country": "Botswana",
+      "lat": -22.39,
+      "lng": 26.71,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a84w1",
+        "a84w2"
+      ]
+    },
+    {
+      "id": "p124",
+      "name": "Born in Glasgow, UK; raised in Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.48,
+      "lng": -13.23,
+      "authors_born_here": [
+        "a85"
+      ],
+      "books_set_here": [
+        "a85w1"
+      ]
+    },
+    {
+      "id": "p125",
+      "name": "Rural Sierra Leone",
+      "country": "Sierra Leone",
+      "lat": 8.6,
+      "lng": -12.2,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a85w1"
+      ]
+    },
+    {
+      "id": "p126",
+      "name": "Sacramento (Minas Gerais)",
+      "country": "Brazil",
+      "lat": -19.86,
+      "lng": -47.44,
+      "authors_born_here": [
+        "a86"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p127",
+      "name": "Canindé favela, São Paulo",
+      "country": "Brazil",
+      "lat": -23.53,
+      "lng": -46.62,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a86w1"
+      ]
+    },
+    {
+      "id": "p128",
+      "name": "Belo Horizonte (Minas Gerais)",
+      "country": "Brazil",
+      "lat": -19.92,
+      "lng": -43.94,
+      "authors_born_here": [
+        "a87",
+        "a89"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p129",
+      "name": "Rural Minas Gerais",
+      "country": "Brazil",
+      "lat": -19.0,
+      "lng": -44.0,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a87w1"
+      ]
+    },
+    {
+      "id": "p130",
+      "name": "Ibiá (Minas Gerais)",
+      "country": "Brazil",
+      "lat": -19.48,
+      "lng": -46.54,
+      "authors_born_here": [
+        "a88"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p131",
+      "name": "Ouidah, Dahomey",
+      "country": "Benin",
+      "lat": 6.36,
+      "lng": 2.08,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a88w1"
+      ]
+    },
+    {
+      "id": "p132",
+      "name": "Salvador, Bahia",
+      "country": "Brazil",
+      "lat": -12.97,
+      "lng": -38.5,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a88w1"
+      ]
+    },
+    {
+      "id": "p133",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.91,
+      "lng": -43.17,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a89w1"
+      ]
+    },
+    {
+      "id": "p134",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.55,
+      "lng": -0.1,
+      "authors_born_here": [
+        "a90",
+        "a91"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p135",
+      "name": "Amity plantation, Jamaica",
+      "country": "Jamaica",
+      "lat": 18.2,
+      "lng": -77.5,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a90w2"
+      ]
+    },
+    {
+      "id": "p136",
+      "name": "Newcastle",
+      "country": "United Kingdom",
+      "lat": 54.98,
+      "lng": -1.62,
+      "authors_born_here": [],
+      "books_set_here": [
+        "a91w1"
+      ]
+    },
+    {
+      "id": "p137",
+      "name": "Okehampton (Devon)",
+      "country": "United Kingdom",
+      "lat": 50.74,
+      "lng": -4.0,
+      "authors_born_here": [
+        "a92"
+      ],
+      "books_set_here": []
+    }
+  ]
+}

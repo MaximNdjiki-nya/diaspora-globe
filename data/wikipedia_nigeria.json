@@ -1,0 +1,1489 @@
+{
+  "meta": {
+    "title": "Wikipedia: List of Nigerian women writers",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Nigerian_women_writers",
+    "coverage": "Full list: 65 entries, from 'Hafsat Abdulwaheed' to 'Yewande Akinse' (63 with articles).",
+    "selection": "Black women (birth in Nigeria to Nigerian families, Nigerian ethnic heritage, or 'Black British' categories) with at least one confirmed work centering Black women. People without articles or with unconfirmed identity are left out entirely.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'ng_'. Birthplaces from Wikidata P19/P625; setting coordinates from Wikidata P625. Settings listed only where a fetched source states them. Works for Adimora-Ezeigbo, Arimah, Nana Asma'u, Ifueko, Okoye, Onwueme, Sanusi, Segun and Wood, and the birthplaces of Funtuwa, Irabor and Osori, were supplied by the project owner.",
+    "author_count": 37,
+    "work_count": 42,
+    "place_count": 26,
+    "duplicates_skipped": [
+      {
+        "name": "Ayobami Adebayo",
+        "reason": "already listed as Ayọ̀bámi Adébáyọ̀ in black_women_writers.json"
+      },
+      {
+        "name": "Chimamanda Ngozi Adichie",
+        "reason": "already listed as Chimamanda Ngozi Adichie in black_women_writers.json"
+      },
+      {
+        "name": "Buchi Emecheta",
+        "reason": "already listed as Buchi Emecheta in black_women_writers.json"
+      },
+      {
+        "name": "Amina Mama",
+        "reason": "already listed as Amina Mama in black_women_writers.json"
+      },
+      {
+        "name": "Flora Nwapa",
+        "reason": "already listed as Flora Nwapa in black_women_writers.json"
+      },
+      {
+        "name": "Nnedi Okorafor",
+        "reason": "already listed as Nnedi Okorafor in black_women_writers.json"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Elizabeth Isichei",
+        "reason": "New Zealand-born historian (not of African descent)"
+      },
+      {
+        "name": "Rosina Umelo",
+        "reason": "British-born writer who became Nigerian by marriage"
+      },
+      {
+        "name": "Nnamani Grace Odi",
+        "reason": "music executive; no literary work centering Black women"
+      },
+      {
+        "name": "Grace Oladunni Taylor",
+        "reason": "biochemist; no such work"
+      },
+      {
+        "name": "Purity Ada Uchechukwu",
+        "reason": "linguistics academic; no such work"
+      },
+      {
+        "name": "Adaora Lily Ulasi",
+        "reason": "detective novels about colonial officers; not centered on women"
+      },
+      {
+        "name": "Nuzo Onoh",
+        "reason": "horror fiction on Igbo culture and the Biafran War; not centered on women"
+      },
+      {
+        "name": "Ifeoma Onyefulu",
+        "reason": "children's photo books of village life"
+      }
+    ],
+    "needs_review": [
+      {
+        "name": "Abimbola Alao",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Adaeze Atuegwu",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Ayo Ayoola-Amale",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Angela Miri",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Martina Nwakoby",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Taiwo Odubiyi",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Helen Ovbiagele",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Myne Whitman",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Yewande Akinse",
+        "reason": "fetched sources don't confirm a specific work that centers Black women"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "ng_a1",
+      "name": "Dadasare Abdullahi",
+      "years": "1918–1984",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Gola District, Adamawa",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9.33,
+        "lng": 12.5,
+        "place_id": "ng_p1"
+      },
+      "bio": "The first woman journalist in Northern Nigeria and a pioneer of women's adult education there.",
+      "wikidata": "Q118564235",
+      "works": [
+        {
+          "id": "ng_a1w1",
+          "title": "Women's page of Jakadiya (founding editor)",
+          "year": "",
+          "description": "She established the women's page of Jakadiya, the first Hausa-language newspaper for women, writing for and about Northern Nigerian women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a2",
+      "name": "Hafsat Abdulwaheed",
+      "years": "b. 1952",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kofar Mata, Kano City",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 12,
+        "lng": 8.52,
+        "place_id": "ng_p2"
+      },
+      "bio": "Writer and women's rights activist, the first Hausa woman from Northern Nigeria to publish a novel.",
+      "wikidata": "Q27981578",
+      "works": [
+        {
+          "id": "ng_a2w1",
+          "title": "So Aljannar Duniya (Love Is Paradise on Earth)",
+          "year": "1980",
+          "description": "Its heroine, Boɗaɗo, a pharmacist who returns to her village to open a drug store, rebels against arranged and forced marriage. Seen as the forerunner of Hausa \"love books\".",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a3",
+      "name": "Catherine Acholonu",
+      "years": "1951–2014",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Orlu",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 5.8,
+        "lng": 7.04,
+        "place_id": "ng_p3"
+      },
+      "bio": "Igbo scholar, author, and founding member of the Association of Nigerian Authors.",
+      "wikidata": "Q5052851",
+      "works": [
+        {
+          "id": "ng_a3w1",
+          "title": "Motherism: The Afrocentric Alternative to Feminism",
+          "year": "",
+          "description": "A pioneering work of African gender studies proposing motherhood-centered theory in place of Western feminism.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a4",
+      "name": "Bisi Adeleye-Fayemi",
+      "years": "b. 1963",
+      "region": "Europe",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Liverpool",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 53.41,
+        "lng": -2.99,
+        "place_id": "ng_p4"
+      },
+      "bio": "Nigerian-British feminist activist who led Akina Mama wa Afrika and founded the African Women's Leadership Institute.",
+      "wikidata": "Q17305590",
+      "works": [
+        {
+          "id": "ng_a4w1",
+          "title": "Speaking Above a Whisper",
+          "year": "2013",
+          "description": "Her autobiography as an African feminist activist.",
+          "settings": []
+        },
+        {
+          "id": "ng_a4w2",
+          "title": "Speaking for Myself: Perspectives on Social, Political and Feminist Activism in Africa",
+          "year": "2013",
+          "description": "Essays on feminist and political activism in Africa.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a5",
+      "name": "Akachi Adimora-Ezeigbo",
+      "years": "b. 1947",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Eastern Region",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9.08,
+        "lng": 8.68,
+        "place_id": "ng_p5"
+      },
+      "bio": "Novelist, poet, and scholar, winner of the Nigeria Prize for Literature.",
+      "wikidata": "Q43087498",
+      "works": [
+        {
+          "id": "ng_a5w1",
+          "title": "The Last of the Strong Ones",
+          "year": "1996",
+          "description": "An Igbo community told through the voices of four women.",
+          "settings": []
+        },
+        {
+          "id": "ng_a5w2",
+          "title": "Trafficked",
+          "year": "2008",
+          "description": "A young woman trafficked to Europe tries to rebuild her life after returning home.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a6",
+      "name": "Lesley Nneka Arimah",
+      "years": "b. 1983",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "London",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 51.51,
+        "lng": -0.13,
+        "place_id": "ng_p6"
+      },
+      "bio": "London-born writer of Nigerian heritage.",
+      "wikidata": "Q45849301",
+      "works": [
+        {
+          "id": "ng_a6w1",
+          "title": "What It Means When a Man Falls from the Sky",
+          "year": "2017",
+          "description": "Short stories mostly centered on Nigerian women and girls. Won the Kirkus Prize.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a7",
+      "name": "Nana Asma’u",
+      "years": "1793–1864",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Sokoto",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 13.06,
+        "lng": 5.23,
+        "place_id": "ng_p7"
+      },
+      "bio": "Poet and scholar of the Sokoto Caliphate, daughter of its founder, who organized a network of women teachers.",
+      "wikidata": "Q1964420",
+      "works": [
+        {
+          "id": "ng_a7w1",
+          "title": "Sufi Women",
+          "year": "1837",
+          "description": "A poem honoring Sufi women saints.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a8",
+      "name": "Sefi Atta",
+      "years": "b. 1964",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.46,
+        "lng": 3.39,
+        "place_id": "ng_p8"
+      },
+      "bio": "Nigerian-American novelist, playwright, and winner of the first Wole Soyinka Prize.",
+      "wikidata": "Q461690",
+      "works": [
+        {
+          "id": "ng_a8w1",
+          "title": "Everything Good Will Come",
+          "year": "2005",
+          "description": "Enitan grows from girl to woman in postcolonial Nigeria and England, facing family trouble, rape, and imprisonment.",
+          "settings": [
+            {
+              "place": "Nigeria",
+              "country": "Nigeria",
+              "lat": 6.46,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "ng_p8"
+            },
+            {
+              "place": "England",
+              "country": "United Kingdom",
+              "lat": 53,
+              "lng": -1,
+              "note": "",
+              "place_id": "ng_p9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a9",
+      "name": "Simi Bedford",
+      "years": "b. 1941",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.46,
+        "lng": 3.39,
+        "place_id": "ng_p8"
+      },
+      "bio": "Nigerian novelist based in Britain.",
+      "wikidata": "Q22639290",
+      "works": [
+        {
+          "id": "ng_a9w1",
+          "title": "Yoruba Girl Dancing",
+          "year": "1991",
+          "description": "A semi-autobiographical novel: Remi, a six-year-old Yoruba girl from Lagos, is sent to school in 1950s England and wrestles with identity.",
+          "settings": [
+            {
+              "place": "Lagos",
+              "country": "Nigeria",
+              "lat": 6.46,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "ng_p8"
+            },
+            {
+              "place": "England",
+              "country": "United Kingdom",
+              "lat": 53,
+              "lng": -1,
+              "note": "",
+              "place_id": "ng_p9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a10",
+      "name": "Bilkisu Funtuwa",
+      "years": "b. 1962",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Funtua, Katsina State",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 11.53,
+        "lng": 7.32,
+        "place_id": "ng_p10"
+      },
+      "bio": "Hausa-language novelist whose books center Muslim women.",
+      "wikidata": "Q4907821",
+      "works": [
+        {
+          "id": "ng_a10w1",
+          "title": "Allura Cikin Ruwa (Needle in a Haystack)",
+          "year": "1994",
+          "description": "One of her Hausa novels, which center female Muslim protagonists and urge women's education and control over family life.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a11",
+      "name": "Jordan Ifueko",
+      "years": "b. 1993",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Southern California (city not recorded)",
+        "state": "",
+        "country": "United States",
+        "lat": 34,
+        "lng": -117,
+        "place_id": "ng_p11"
+      },
+      "bio": "Nigerian American fantasy writer, of Yoruba and Bini heritage.",
+      "wikidata": "Q108741367",
+      "works": [
+        {
+          "id": "ng_a11w1",
+          "title": "Raybearer",
+          "year": "2020",
+          "description": "A young adult fantasy following its girl protagonist, Tarisai.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a12",
+      "name": "Bassey Ikpi",
+      "years": "b. 1976",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ikom",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.08,
+        "lng": 8.62,
+        "place_id": "ng_p12"
+      },
+      "bio": "Nigerian-born American spoken-word poet and mental health advocate.",
+      "wikidata": "Q23940102",
+      "works": [
+        {
+          "id": "ng_a12w1",
+          "title": "I'm Telling the Truth, but I'm Lying",
+          "year": "2019",
+          "description": "Essays on her life with bipolar II disorder as a Nigerian American woman.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a13",
+      "name": "Betty Irabor",
+      "years": "b. 1957",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos (schooled there; birthplace unconfirmed)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.46,
+        "lng": 3.39,
+        "place_id": "ng_p8"
+      },
+      "bio": "Columnist and founder of Genevieve Magazine.",
+      "wikidata": "Q27662361",
+      "works": [
+        {
+          "id": "ng_a13w1",
+          "title": "Dust to Dew",
+          "year": "2018",
+          "description": "A memoir of her struggles with depression.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a14",
+      "name": "Sarah Ladipo Manyika",
+      "years": "b. 1968",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Nigeria (town not recorded)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9,
+        "lng": 8,
+        "place_id": "ng_p13"
+      },
+      "bio": "British-Nigerian novelist and essayist.",
+      "wikidata": "Q3950336",
+      "works": [
+        {
+          "id": "ng_a14w1",
+          "title": "Like a Mule Bringing Ice Cream to the Sun",
+          "year": "2016",
+          "description": "A novel about an elderly Nigerian woman with a colorful life, written to fill the gap in fiction about older women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a15",
+      "name": "Teresa Meniru",
+      "years": "1931–1994",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ozubulu",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 5.95,
+        "lng": 6.83,
+        "place_id": "ng_p14"
+      },
+      "bio": "Writer of children's and young adult fiction.",
+      "wikidata": "Q22696653",
+      "works": [
+        {
+          "id": "ng_a15w1",
+          "title": "The Last Card",
+          "year": "",
+          "description": "A book on the effects of war on women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a16",
+      "name": "Adaobi Tricia Nwaubani",
+      "years": "b. 1976",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Enugu",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.44,
+        "lng": 7.49,
+        "place_id": "ng_p15"
+      },
+      "bio": "Novelist, humorist, and journalist, a relative of Flora Nwapa.",
+      "wikidata": "Q352337",
+      "works": [
+        {
+          "id": "ng_a16w1",
+          "title": "Buried Beneath the Baobab Tree",
+          "year": "2018",
+          "description": "A young adult novel based on interviews with girls kidnapped by Boko Haram.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a17",
+      "name": "Molara Ogundipe",
+      "years": "1940–2019",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Lagos",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.46,
+        "lng": 3.39,
+        "place_id": "ng_p8"
+      },
+      "bio": "Poet, critic, and feminist theorist who coined the term STIWA.",
+      "wikidata": "Q6895686",
+      "works": [
+        {
+          "id": "ng_a17w1",
+          "title": "Recreating Ourselves: African Women and Critical Transformations",
+          "year": "1994",
+          "description": "Argues for an African-centered feminism, STIWA (Social Transformation in Africa Including Women).",
+          "settings": []
+        },
+        {
+          "id": "ng_a17w2",
+          "title": "“Not Spinning on the Axis of Maleness”",
+          "year": "1984",
+          "description": "Her essay in the anthology Sisterhood Is Global.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a18",
+      "name": "P. A. Ogundipe",
+      "years": "1927–2020",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Osun State",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 7.5,
+        "lng": 4.5,
+        "place_id": "ng_p16"
+      },
+      "bio": "Civil servant and, as Phebean Itayemi, the first Nigerian woman published in English.",
+      "wikidata": "Q94644147",
+      "works": [
+        {
+          "id": "ng_a18w1",
+          "title": "Up-Country Girl",
+          "year": "2013",
+          "description": "Her memoir.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a19",
+      "name": "Chioma Okereke",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Benin City",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.32,
+        "lng": 5.61,
+        "place_id": "ng_p17"
+      },
+      "bio": "Nigerian-born poet and novelist based in Britain.",
+      "wikidata": "Q80868405",
+      "works": [
+        {
+          "id": "ng_a19w1",
+          "title": "Water Baby",
+          "year": "2024",
+          "description": "A young woman tries to escape the pressures of her community in Makoko, the waterfront settlement in Lagos.",
+          "settings": [
+            {
+              "place": "Makoko, Lagos",
+              "country": "Nigeria",
+              "lat": 6.5,
+              "lng": 3.39,
+              "note": "",
+              "place_id": "ng_p8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a20",
+      "name": "Julie Okoh",
+      "years": "b. 1947",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ubiaja",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.66,
+        "lng": 6.38,
+        "place_id": "ng_p18"
+      },
+      "bio": "Playwright, feminist, and professor of theatre at the University of Port Harcourt.",
+      "wikidata": "Q94259212",
+      "works": [
+        {
+          "id": "ng_a20w1",
+          "title": "Edewede: The Dawn of a New Day",
+          "year": "2000",
+          "description": "Her most successful play, confronting female genital cutting.",
+          "settings": []
+        },
+        {
+          "id": "ng_a20w2",
+          "title": "The Mannequins",
+          "year": "1997",
+          "description": "A play on issues facing women in society.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a21",
+      "name": "Ifeoma Okoye",
+      "years": "b. 1937",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Anambra State",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.33,
+        "lng": 7,
+        "place_id": "ng_p19"
+      },
+      "bio": "Novelist and children's writer, called the most important Nigerian woman novelist after Nwapa and Emecheta.",
+      "wikidata": "Q18687898",
+      "works": [
+        {
+          "id": "ng_a21w1",
+          "title": "Behind the Clouds",
+          "year": "1982",
+          "description": "A wife is blamed for her marriage's childlessness.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a22",
+      "name": "Chinelo Okparanta",
+      "years": "b. 1981",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Port Harcourt",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 4.77,
+        "lng": 7.02,
+        "place_id": "ng_p20"
+      },
+      "bio": "Nigerian-American novelist and short story writer.",
+      "wikidata": "Q16733667",
+      "works": [
+        {
+          "id": "ng_a22w1",
+          "title": "Under the Udala Trees",
+          "year": "2015",
+          "description": "Ijeoma comes of age and comes to terms with her love for women during the Nigerian Civil War.",
+          "settings": [
+            {
+              "place": "Nigeria",
+              "country": "Nigeria",
+              "lat": 9,
+              "lng": 8,
+              "note": "",
+              "place_id": "ng_p13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a23",
+      "name": "Ukamaka Olisakwe",
+      "years": "b. 1982",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kano",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 12,
+        "lng": 8.52,
+        "place_id": "ng_p2"
+      },
+      "bio": "Feminist novelist, short story writer, and screenwriter.",
+      "wikidata": "Q19668724",
+      "works": [
+        {
+          "id": "ng_a23w1",
+          "title": "“This Is How I Remember It”",
+          "year": "2014",
+          "description": "A story of a girl's romantic awakening in Nigeria, published in the Africa39 anthology.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a24",
+      "name": "Osonye Tess Onwueme",
+      "years": "b. 1955",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ogwashi-Uku",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.18,
+        "lng": 6.52,
+        "place_id": "ng_p21"
+      },
+      "bio": "Playwright, poet, and scholar whose plays give voice to African women.",
+      "wikidata": "Q7107309",
+      "works": [
+        {
+          "id": "ng_a24w1",
+          "title": "The Reign of Wazobia",
+          "year": "1988",
+          "description": "A play about a woman ruler.",
+          "settings": []
+        },
+        {
+          "id": "ng_a24w2",
+          "title": "Tell It to Women",
+          "year": "1995",
+          "description": "A play on African women and feminism.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a25",
+      "name": "Bukola Oriola",
+      "years": "b. 1976",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Nigeria (town not recorded)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9,
+        "lng": 8,
+        "place_id": "ng_p13"
+      },
+      "bio": "Nigerian-American journalist and anti-trafficking advocate.",
+      "wikidata": "Q14957123",
+      "works": [
+        {
+          "id": "ng_a25w1",
+          "title": "Imprisoned: The Travails of a Trafficked Victim",
+          "year": "",
+          "description": "Her account of surviving human trafficking.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a26",
+      "name": "Ayisha Osori",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Abuja (single source; worth a second check)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9.06,
+        "lng": 7.49,
+        "place_id": "ng_p22"
+      },
+      "bio": "Lawyer and former head of the Nigerian Women's Trust Fund.",
+      "wikidata": "Q22582477",
+      "works": [
+        {
+          "id": "ng_a26w1",
+          "title": "Love Does Not Win Elections",
+          "year": "",
+          "description": "Her account of running for the National Assembly in 2014 and of women's place in Nigerian politics.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a27",
+      "name": "Helen Oyeyemi",
+      "years": "b. 1984",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ibadan",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 7.38,
+        "lng": 3.91,
+        "place_id": "ng_p23"
+      },
+      "bio": "Nigerian-born British novelist.",
+      "wikidata": "Q460857",
+      "works": [
+        {
+          "id": "ng_a27w1",
+          "title": "The Icarus Girl",
+          "year": "2005",
+          "description": "Eight-year-old Jess, daughter of an English father and Nigerian mother, is drawn into a haunting friendship.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a28",
+      "name": "Abidemi Sanusi",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Lagos",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.46,
+        "lng": 3.39,
+        "place_id": "ng_p8"
+      },
+      "bio": "Lagos-born novelist based in Britain.",
+      "wikidata": "Q4667598",
+      "works": [
+        {
+          "id": "ng_a28w1",
+          "title": "Eyo",
+          "year": "2009",
+          "description": "A Nigerian girl is trafficked to London. Shortlisted for the Commonwealth Writers' Prize.",
+          "settings": [
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "ng_p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a29",
+      "name": "Mabel Segun",
+      "years": "1930–2025",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ondo City",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 7.08,
+        "lng": 4.83,
+        "place_id": "ng_p24"
+      },
+      "bio": "Poet, playwright, children's writer, broadcaster, and sportswoman.",
+      "wikidata": "Q6721519",
+      "works": [
+        {
+          "id": "ng_a29w1",
+          "title": "My Father's Daughter",
+          "year": "1965",
+          "description": "A memoir of her girlhood, widely taught in schools.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a30",
+      "name": "Taiye Selasi",
+      "years": "b. 1979",
+      "region": "Europe",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "London",
+        "state": "",
+        "country": "United Kingdom",
+        "lat": 51.51,
+        "lng": -0.13,
+        "place_id": "ng_p6"
+      },
+      "bio": "British-American author of Ghanaian and Nigerian descent.",
+      "wikidata": "Q7484811",
+      "works": [
+        {
+          "id": "ng_a30w1",
+          "title": "“The Sex Lives of African Girls”",
+          "year": "2011",
+          "description": "A short story published in Granta and selected for The Best American Short Stories 2012.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a31",
+      "name": "Lola Shoneyin",
+      "years": "b. 1974",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ibadan",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 7.38,
+        "lng": 3.91,
+        "place_id": "ng_p23"
+      },
+      "bio": "Poet, novelist, and founder of the Ake Arts and Book Festival.",
+      "wikidata": "Q3836510",
+      "works": [
+        {
+          "id": "ng_a31w1",
+          "title": "The Secret Lives of Baba Segi's Wives",
+          "year": "2010",
+          "description": "A novel of polygamy told largely through the wives, drawing on her grandfather's five-wife household.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a32",
+      "name": "Zulu Sofola",
+      "years": "1935–1995",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Issele-Uku",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.32,
+        "lng": 6.48,
+        "place_id": "ng_p21"
+      },
+      "bio": "Nigeria's first published woman playwright and Africa's first woman professor of theatre arts.",
+      "wikidata": "Q8075200",
+      "works": [
+        {
+          "id": "ng_a32w1",
+          "title": "Wedlock of the Gods",
+          "year": "1972",
+          "description": "A play about breaking from the oppression of tradition in a male-led society.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a33",
+      "name": "Ada Udechukwu",
+      "years": "b. 1960",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Enugu",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.44,
+        "lng": 7.49,
+        "place_id": "ng_p15"
+      },
+      "bio": "Poet and artist of the Nsukka group, daughter of an Igbo father and American mother.",
+      "wikidata": "Q4678304",
+      "works": [
+        {
+          "id": "ng_a33w1",
+          "title": "Woman, Me",
+          "year": "1993",
+          "description": "A book of her poems and drawings.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a34",
+      "name": "Chika Unigwe",
+      "years": "b. 1974",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Enugu",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 6.44,
+        "lng": 7.49,
+        "place_id": "ng_p15"
+      },
+      "bio": "Igbo novelist writing in English and Dutch, winner of the Nigeria Prize for Literature.",
+      "wikidata": "Q1614432",
+      "works": [
+        {
+          "id": "ng_a34w1",
+          "title": "On Black Sisters' Street",
+          "year": "2009",
+          "description": "Four African women working as prostitutes in Antwerp tell their stories.",
+          "settings": [
+            {
+              "place": "Antwerp",
+              "country": "Belgium",
+              "lat": 51.22,
+              "lng": 4.4,
+              "note": "",
+              "place_id": "ng_p25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng_a35",
+      "name": "Pauline Uwakweh",
+      "years": "Contemporary",
+      "region": "Africa",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Imo State",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 5.48,
+        "lng": 7.03,
+        "place_id": "ng_p26"
+      },
+      "bio": "Scholar of African and diaspora women's literature.",
+      "wikidata": "Q94954887",
+      "works": [
+        {
+          "id": "ng_a35w1",
+          "title": "African Women Under Fire: Literary Discourses in War and Conflict (editor)",
+          "year": "2017",
+          "description": "Essays on African women in literature about war.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a36",
+      "name": "Molara Wood",
+      "years": "b. 1967",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Nigeria (town not recorded)",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 9,
+        "lng": 8,
+        "place_id": "ng_p13"
+      },
+      "bio": "Writer, journalist, and critic.",
+      "wikidata": "Q13140748",
+      "works": [
+        {
+          "id": "ng_a36w1",
+          "title": "Indigo",
+          "year": "2013",
+          "description": "Short stories largely centered on women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "ng_a37",
+      "name": "Balaraba Ramat Yakubu",
+      "years": "b. 1959",
+      "region": "Africa",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Kano",
+        "state": "",
+        "country": "Nigeria",
+        "lat": 12,
+        "lng": 8.52,
+        "place_id": "ng_p2"
+      },
+      "bio": "A leading writer of Hausa littattafan soyayya (\"love literature\"), translated into English.",
+      "wikidata": "Q4850076",
+      "works": [
+        {
+          "id": "ng_a37w1",
+          "title": "Wa Zai Auri Jahila? (Who Will Marry an Ignorant Woman?)",
+          "year": "1990",
+          "description": "A Hausa novel whose title asks who will marry an uneducated woman.",
+          "settings": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "ng_p1",
+      "name": "Gola District, Adamawa",
+      "country": "Nigeria",
+      "lat": 9.33,
+      "lng": 12.5,
+      "authors_born_here": [
+        "ng_a1"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p2",
+      "name": "Kano",
+      "country": "Nigeria",
+      "lat": 12,
+      "lng": 8.52,
+      "authors_born_here": [
+        "ng_a2",
+        "ng_a23",
+        "ng_a37"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p3",
+      "name": "Orlu",
+      "country": "Nigeria",
+      "lat": 5.8,
+      "lng": 7.04,
+      "authors_born_here": [
+        "ng_a3"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p4",
+      "name": "Liverpool",
+      "country": "United Kingdom",
+      "lat": 53.41,
+      "lng": -2.99,
+      "authors_born_here": [
+        "ng_a4"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p5",
+      "name": "Eastern Region",
+      "country": "Nigeria",
+      "lat": 9.08,
+      "lng": 8.68,
+      "authors_born_here": [
+        "ng_a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p6",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lng": -0.13,
+      "authors_born_here": [
+        "ng_a6",
+        "ng_a30"
+      ],
+      "books_set_here": [
+        "ng_a28w1"
+      ]
+    },
+    {
+      "id": "ng_p7",
+      "name": "Sokoto",
+      "country": "Nigeria",
+      "lat": 13.06,
+      "lng": 5.23,
+      "authors_born_here": [
+        "ng_a7"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p8",
+      "name": "Lagos",
+      "country": "Nigeria",
+      "lat": 6.46,
+      "lng": 3.39,
+      "authors_born_here": [
+        "ng_a8",
+        "ng_a9",
+        "ng_a13",
+        "ng_a17",
+        "ng_a28"
+      ],
+      "books_set_here": [
+        "ng_a8w1",
+        "ng_a9w1",
+        "ng_a19w1"
+      ]
+    },
+    {
+      "id": "ng_p9",
+      "name": "England",
+      "country": "United Kingdom",
+      "lat": 53,
+      "lng": -1,
+      "authors_born_here": [],
+      "books_set_here": [
+        "ng_a8w1",
+        "ng_a9w1"
+      ]
+    },
+    {
+      "id": "ng_p10",
+      "name": "Funtua, Katsina State",
+      "country": "Nigeria",
+      "lat": 11.53,
+      "lng": 7.32,
+      "authors_born_here": [
+        "ng_a10"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p11",
+      "name": "Southern California",
+      "country": "United States",
+      "lat": 34,
+      "lng": -117,
+      "authors_born_here": [
+        "ng_a11"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p12",
+      "name": "Ikom",
+      "country": "Nigeria",
+      "lat": 6.08,
+      "lng": 8.62,
+      "authors_born_here": [
+        "ng_a12"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p13",
+      "name": "Nigeria",
+      "country": "Nigeria",
+      "lat": 9,
+      "lng": 8,
+      "authors_born_here": [
+        "ng_a14",
+        "ng_a25",
+        "ng_a36"
+      ],
+      "books_set_here": [
+        "ng_a22w1"
+      ]
+    },
+    {
+      "id": "ng_p14",
+      "name": "Ozubulu",
+      "country": "Nigeria",
+      "lat": 5.95,
+      "lng": 6.83,
+      "authors_born_here": [
+        "ng_a15"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p15",
+      "name": "Enugu",
+      "country": "Nigeria",
+      "lat": 6.44,
+      "lng": 7.49,
+      "authors_born_here": [
+        "ng_a16",
+        "ng_a33",
+        "ng_a34"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p16",
+      "name": "Osun State",
+      "country": "Nigeria",
+      "lat": 7.5,
+      "lng": 4.5,
+      "authors_born_here": [
+        "ng_a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p17",
+      "name": "Benin City",
+      "country": "Nigeria",
+      "lat": 6.32,
+      "lng": 5.61,
+      "authors_born_here": [
+        "ng_a19"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p18",
+      "name": "Ubiaja",
+      "country": "Nigeria",
+      "lat": 6.66,
+      "lng": 6.38,
+      "authors_born_here": [
+        "ng_a20"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p19",
+      "name": "Anambra State",
+      "country": "Nigeria",
+      "lat": 6.33,
+      "lng": 7,
+      "authors_born_here": [
+        "ng_a21"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p20",
+      "name": "Port Harcourt",
+      "country": "Nigeria",
+      "lat": 4.77,
+      "lng": 7.02,
+      "authors_born_here": [
+        "ng_a22"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p21",
+      "name": "Issele-Uku",
+      "country": "Nigeria",
+      "lat": 6.18,
+      "lng": 6.52,
+      "authors_born_here": [
+        "ng_a24",
+        "ng_a32"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p22",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.06,
+      "lng": 7.49,
+      "authors_born_here": [
+        "ng_a26"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p23",
+      "name": "Ibadan",
+      "country": "Nigeria",
+      "lat": 7.38,
+      "lng": 3.91,
+      "authors_born_here": [
+        "ng_a27",
+        "ng_a31"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p24",
+      "name": "Ondo City",
+      "country": "Nigeria",
+      "lat": 7.08,
+      "lng": 4.83,
+      "authors_born_here": [
+        "ng_a29"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "ng_p25",
+      "name": "Antwerp",
+      "country": "Belgium",
+      "lat": 51.22,
+      "lng": 4.4,
+      "authors_born_here": [],
+      "books_set_here": [
+        "ng_a34w1"
+      ]
+    },
+    {
+      "id": "ng_p26",
+      "name": "Imo State",
+      "country": "Nigeria",
+      "lat": 5.48,
+      "lng": 7.03,
+      "authors_born_here": [
+        "ng_a35"
+      ],
+      "books_set_here": []
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+ "file": "wikipedia_trinidad_tobago.json",
+ "prefix": "tt",
+ "meta": {
+  "title": "Wikipedia: List of Trinidad and Tobago women writers",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_Trinidad_and_Tobago_women_writers",
+  "coverage": "Full list: 60 entries, from 'Claire Adam' to 'Maureen Warner-Lewis' (all with articles).",
+  "selection": "Only writers whose African descent is stated in the article or categories (e.g. 'Black Canadian', 'first Black children'), or who appear in Margaret Busby's Daughters of Africa anthologies, with a confirmed work centering Black women. Indo-Trinidadian, European, Lebanese and other stated non-African backgrounds are in meta.excluded; writers whose identity isn't stated are flagged in meta.needs_review.",
+  "notes": "Same schema as black_women_writers.json. IDs are prefixed 'tt_'. Birthplaces from Wikidata P19/P625 (current country); setting coordinates from Wikidata P625. Identity and works for Allen-Agostini, Philip, Alleyne, Edward and Joseph were supplied by the project owner."
+ },
+ "authors": [
+  {
+   "name": "M. Jacqui Alexander",
+   "qid": "Q53567514",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Writer, teacher and activist; former Wangari Maathai Chair of Women's and Gender Studies at Connecticut College.",
+   "works": [
+    {
+     "title": "Pedagogies of Crossing: Meditations on Feminism, Sexual Politics, Memory and the Sacred",
+     "year": "2005",
+     "description": "Essays grounded in women-of-color and queer feminism on sexuality, nation and the sacred.",
+     "settings": []
+    }
+   ],
+   "birthplace": {
+    "city": "Trinidad and Tobago (town not recorded)",
+    "country": "Trinidad and Tobago"
+   }
+  },
+  {
+   "name": "Carole Boyce Davies",
+   "qid": "Q43870713",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Professor of Africana Studies and English at Cornell.",
+   "works": [
+    {
+     "title": "Black Women, Writing and Identity: Migrations of the Subject",
+     "year": "1994",
+     "description": "A study of Black women's writing and how Black women are represented.",
+     "settings": []
+    },
+    {
+     "title": "Left of Karl Marx: The Political Life of Black Communist Claudia Jones",
+     "year": "2008",
+     "description": "A biography of the Afro-Caribbean radical Claudia Jones; won the Letitia Woods Brown Book Award.",
+     "settings": []
+    }
+   ],
+   "birthplace": {
+    "city": "Trinidad and Tobago (town not recorded)",
+    "country": "Trinidad and Tobago"
+   }
+  },
+  {
+   "name": "Barbara Jenkins",
+   "qid": "Q45907757",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Trinidadian writer and winner of the Commonwealth Short Story Prize.",
+   "works": [
+    {
+     "title": "The Stranger Who Was Myself",
+     "year": "2022",
+     "description": "Her memoir.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Marina Salandy-Brown",
+   "qid": "Q6763902",
+   "region": "Caribbean",
+   "category": "Essays & Theory",
+   "bio": "Journalist, broadcaster and founder of the NGC Bocas Lit Fest.",
+   "works": [
+    {
+     "title": "“Lost Daughter of Africa”",
+     "year": "2019",
+     "description": "Her essay in the anthology New Daughters of Africa.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Lisa Allen-Agostini",
+   "qid": "Q104827377",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "city": "Trinidad and Tobago (town not recorded)",
+    "country": "Trinidad and Tobago"
+   },
+   "bio": "Trinidadian journalist, editor, writer and stand-up comedian.",
+   "works": [
+    {
+     "title": "The Bread the Devil Knead",
+     "year": "2021",
+     "description": "Alethea, a 40-year-old woman in Port of Spain, confronts an abusive relationship and her childhood trauma. Shortlisted for the Women's Prize for Fiction.",
+     "settings": [
+      {
+       "place": "Port of Spain",
+       "country": "Trinidad and Tobago",
+       "wiki": "Port of Spain",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "M. NourbeSe Philip",
+   "qid": "Q15491880",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Tobago-born Canadian poet, novelist, playwright and essayist.",
+   "works": [
+    {
+     "title": "She Tries Her Tongue, Her Silence Softly Breaks",
+     "year": "1989",
+     "description": "Poems on language, the body and Black womanhood; won the Casa de las Américas Prize in manuscript.",
+     "settings": []
+    },
+    {
+     "title": "Harriet's Daughter",
+     "year": "1988",
+     "description": "A Black girl comes of age in Toronto.",
+     "settings": [
+      {
+       "place": "Toronto",
+       "country": "Canada",
+       "wiki": "Toronto",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lauren K. Alleyne",
+   "qid": "Q29578708",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "birthplace": {
+    "city": "Trinidad and Tobago (town not recorded)",
+    "country": "Trinidad and Tobago"
+   },
+   "bio": "Trinidadian American poet, fiction and nonfiction writer, and educator.",
+   "works": [
+    {
+     "title": "Difficult Fruit",
+     "year": "2014",
+     "description": "Her poetry collection.",
+     "settings": []
+    }
+   ]
+  },
+  {
+   "name": "Summer Edward",
+   "qid": "Q29052593",
+   "region": "Caribbean",
+   "category": "Fiction & Life Writing",
+   "bio": "Trinidadian American children's writer, editor and advocate for Caribbean children's literature.",
+   "works": [
+    {
+     "title": "Sanzi Goes to Carnival",
+     "year": "2018",
+     "description": "A picture book with a girl protagonist.",
+     "settings": []
+    }
+   ]
+  }
+ ],
+ "duplicates_skipped": [
+  {
+   "name": "Dionne Brand",
+   "reason": "already listed as Dionne Brand in black_women_writers.json"
+  },
+  {
+   "name": "Rosa Guy",
+   "reason": "already listed as Rosa Guy in penn_african_american_A-K.json"
+  },
+  {
+   "name": "Merle Hodge",
+   "reason": "already listed as Merle Hodge in black_women_writers.json"
+  },
+  {
+   "name": "Amryl Johnson",
+   "reason": "already listed as Amryl Johnson in penn_west_indies.json"
+  },
+  {
+   "name": "Claudia Jones",
+   "reason": "already listed as Claudia Jones in black_women_writers.json"
+  },
+  {
+   "name": "Elizabeth Nunez",
+   "reason": "already listed as Elizabeth Nunez in penn_african_american_L-Z.json"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Vahni Capildeo",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Ramabai Espinet",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Beatrice Greig",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Ira Mathur",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Sharon Millar",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Shani Mootoo",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Lakshmi Persaud",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Kris Rampersad",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Monique Roffey",
+   "reason": "article or categories state an Indian, European, Lebanese or other non-African background"
+  },
+  {
+   "name": "Michèle Pearson Clarke",
+   "reason": "filmmaker and photographer; no literary work"
+  },
+  {
+   "name": "Frances-Anne Solomon",
+   "reason": "filmmaker; no literary work"
+  },
+  {
+   "name": "Molly Gaskin",
+   "reason": "environmentalist; no such work"
+  },
+  {
+   "name": "Rahanna Alicia Juman",
+   "reason": "ecologist; no such work"
+  },
+  {
+   "name": "Therese Mills",
+   "reason": "newspaper editor; no such work"
+  },
+  {
+   "name": "Stacy-Marie Ishmael",
+   "reason": "journalist; no such work"
+  },
+  {
+   "name": "Magnolia Howell",
+   "reason": "former sprinter; no such work"
+  },
+  {
+   "name": "Sylvia Kacal",
+   "reason": "British expatriate conservationist"
+  },
+  {
+   "name": "Olga Maynard",
+   "reason": "Brazilian-born American dance writer"
+  },
+  {
+   "name": "Maureen Warner-Lewis",
+   "reason": "her scholarship on African heritage in the Caribbean (e.g. Guinea's Other Suns, 1991) doesn't center women"
+  }
+ ],
+ "needs_review": [
+  {
+   "name": "Meta Davis Cumberbatch",
+   "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+  },
+  {
+   "name": "Kim Katrin Milan",
+   "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+  },
+  {
+   "name": "Eintou Pearl Springer",
+   "reason": "identity confirmed, but fetched sources don't confirm a specific work that centers Black women"
+  },
+  {
+   "name": "Claire Adam",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Rhea-Simone Auguste",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Ayanna Lloyd Banwo",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Tracey Baptiste",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Valerie Belgrave",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Cheryl Byron",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Nicole Craig",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Ann Marie Ganness",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "R. S. A. Garcia",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Cynthia James",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Lynn Joseph",
+   "reason": "identity and work confirmed by the project owner (The Color of My Words, 2000, narrated by a girl); no documented birthplace"
+  },
+  {
+   "name": "Utrice Leid",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Dionyse McTair",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Emilie Maresse-Paul",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Marina Ama Omowale Maxwell",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Patricia Mohammed",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Angelique Nixon",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Ingrid Persaud",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Jennifer Rahim",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Shivanee Ramlochan",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Samantha Thornhill",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Elizabeth Walcott-Hackshaw",
+   "reason": "identity not stated in the article; confirm identity and a work"
+  },
+  {
+   "name": "Barbara Assoon",
+   "reason": "daughter of a French-Chinese acrobat; played half of the first Black couple on Coronation Street. Mixed heritage and an actress/broadcaster; confirm identity and a work"
+  },
+  {
+   "name": "Marion Patrick Jones",
+   "reason": "of partly Chinese descent and active in Britain's Black community; Pan Beat (1973) is about women in steelband. Confirm whether to include"
+  }
+ ]
+}

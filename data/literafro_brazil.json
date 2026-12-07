@@ -1,0 +1,1214 @@
+{
+  "meta": {
+    "title": "Literafro (UFMG): Afro-Brazilian women authors",
+    "source_url": "http://www.letras.ufmg.br/literafro/",
+    "coverage": "The live site returned 404 on 2026-12-07; the 'autoras' index was read from the Internet Archive (snapshot of 2026-10-17, two pages, 71 entries = 70 authors) and each author page from its latest archived copy. 56 author pages were recovered (3 authors were already in earlier files); 11 were not archived.",
+    "selection": "Literafro lists Afro-Brazilian authors, so identity comes from the source. Included: women with a work that the Literafro page confirms centers Black women or the Black woman's experience. Birthplaces are from the Literafro biographies ('nasceu em…'), with coordinates from Wikidata P625 of that place.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed 'br_'. Literafro text is in Portuguese; descriptions are written in English. Most of these authors have no Wikidata birthplace, so the wikidata field is empty. Authors whose pages were not archived (Ariele Soares dos Santos, Benilda Brito, CATITA, Celinha Reis, Daniela Rezende, Jaciane Santana, Lilian Rocha, Oluwa Seyi, Sol de Paula, Stella do Patrocínio, Thaíse Santana) are left out.",
+    "author_count": 33,
+    "work_count": 37,
+    "place_count": 17,
+    "duplicates_skipped": [
+      {
+        "name": "Ana Maria Gonçalves",
+        "reason": "already listed as Ana Maria Gonçalves in black_women_writers.json"
+      },
+      {
+        "name": "Carolina Maria de Jesus",
+        "reason": "already listed as Carolina Maria de Jesus in black_women_writers.json"
+      },
+      {
+        "name": "Conceição Evaristo",
+        "reason": "already listed as Conceição Evaristo in black_women_writers.json"
+      }
+    ],
+    "excluded": [],
+    "needs_review": [
+      {
+        "name": "Lílian Paula Serra e Deus",
+        "reason": "no birthplace on her Literafro page; work confirmed: Não é preciso ter útero para ser mulher (2020)"
+      },
+      {
+        "name": "Sandra Menezes",
+        "reason": "no birthplace on her Literafro page; work confirmed: the story \"A Festa\", about a Black woman"
+      },
+      {
+        "name": "Alessandra Martins",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Antonieta de Barros",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Consuelo Dores Silva",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Débora Garcia",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Dinha",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Esmeralda Ribeiro",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Fernanda Bastos",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Guiniver Santos de Souza Ferreira",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Janaína Nascimento",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Lavínia Rocha",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Leda Maria Martins",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Maria Helena Vargas",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Mel Adún",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Neide Almeida",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Raquel Almeida",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Rita Santana",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Ruth Guimarães",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Sônia Fátima da Conceição",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Tatiana Nascimento",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Tula Pilar Ferreira",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      },
+      {
+        "name": "Zainne Lima",
+        "reason": "Literafro page doesn't confirm a specific work that centers Black women"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "br_a1",
+      "name": "Aidil Araújo Lima",
+      "years": "b. 1958",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Cachoeira (lives there; birthplace not stated)",
+        "state": "Bahia",
+        "country": "Brazil",
+        "lat": -12.62,
+        "lng": -38.96,
+        "place_id": "br_p1"
+      },
+      "bio": "Writer and journalist from the Recôncavo of Bahia.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a1w1",
+          "title": "Mulheres sagradas",
+          "year": "2017",
+          "description": "Prose and poetry recovering the life stories of Black women of Candomblé, the \"women of axé\".",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a2",
+      "name": "Alcidéa Miguel",
+      "years": "b. 1962",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Vitória",
+        "state": "Espírito Santo",
+        "country": "Brazil",
+        "lat": -20.31,
+        "lng": -40.3,
+        "place_id": "br_p2"
+      },
+      "bio": "Writer, artist and musician based in the ABC region of São Paulo.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a2w1",
+          "title": "Eu também chorei na escola",
+          "year": "2000",
+          "description": "A children's book drawn from her own story as a little girl crying at the school gate for her mother.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a3",
+      "name": "Aline França",
+      "years": "b. 1948",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Teodoro Sampaio",
+        "state": "Bahia",
+        "country": "Brazil",
+        "lat": -12.3,
+        "lng": -38.64,
+        "place_id": "br_p3"
+      },
+      "bio": "Bahian novelist who has spoken widely on women and Black people in Afro-Brazilian literature.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a3w1",
+          "title": "A mulher de Aleduma",
+          "year": "1985",
+          "description": "A novella set in a utopian space of freedom without prejudice or exploitation.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a4",
+      "name": "Alzira dos Santos Rufino",
+      "years": "1949–2023",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Santos (lived and worked there; birthplace not stated)",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.93,
+        "lng": -46.33,
+        "place_id": "br_p4"
+      },
+      "bio": "Nurse, poet and founder of the Coletivo de Mulheres Negras da Baixada Santista and the Casa de Cultura da Mulher Negra in Santos.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a4w1",
+          "title": "Eu, mulher negra, resisto",
+          "year": "1988",
+          "description": "Writing from a Black and feminine point of view.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a5",
+      "name": "Ana Cruz",
+      "years": "b. 1965",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Visconde do Rio Branco",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -21.01,
+        "lng": -42.84,
+        "place_id": "br_p5"
+      },
+      "bio": "Poet who created the project \"Mulheres Bantas, Vozes de Minhas Antepassadas\".",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a5w1",
+          "title": "Mulheres Q'rezam",
+          "year": "2001",
+          "description": "Poems on praying women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a6",
+      "name": "Ana Fátima",
+      "years": "b. 1986",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Salvador",
+        "state": "Bahia",
+        "country": "Brazil",
+        "lat": -12.98,
+        "lng": -38.49,
+        "place_id": "br_p6"
+      },
+      "bio": "Educator, researcher and Black movement activist from Salvador.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a6w1",
+          "title": "As tranças da minha mãe",
+          "year": "2018",
+          "description": "A children's book about a mother's braids.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a7",
+      "name": "Anajá Caetano",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "São Sebastião do Paraíso",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -20.92,
+        "lng": -46.99,
+        "place_id": "br_p7"
+      },
+      "bio": "Novelist who described herself as a \"romancista negra\" of Angolan Quiôco descent; called the first Brazilian woman novelist to declare her Black identity.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a7w1",
+          "title": "Negra Efigênia, paixão do senhor branco",
+          "year": "1966",
+          "description": "Her only known novel, about Efigênia, a Black woman, and her white master.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a8",
+      "name": "Andressa Marques",
+      "years": "b. 1986",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Taguatinga",
+        "state": "Distrito Federal",
+        "country": "Brazil",
+        "lat": -15.83,
+        "lng": -48.06,
+        "place_id": "br_p8"
+      },
+      "bio": "Writer and researcher from the Federal District.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a8w1",
+          "title": "A Construção",
+          "year": "2024",
+          "description": "Jordana, a young university student in the first generation of racial-quota students, set against the building of Brasília.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a9",
+      "name": "Carmen Faustino",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Campo Limpo, São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.63,
+        "lng": -46.77,
+        "place_id": "br_p9"
+      },
+      "bio": "Poet, editor and activist from São Paulo's periphery, co-organizer of the Núcleo Mulheres Negras.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a9w1",
+          "title": "Pretextos de Mulheres Negras (organizer)",
+          "year": "2013",
+          "description": "An anthology of writing by Black women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a10",
+      "name": "Cidinha da Silva",
+      "years": "b. 1967",
+      "region": "Latin America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Belo Horizonte",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -19.93,
+        "lng": -43.94,
+        "place_id": "br_p10"
+      },
+      "bio": "Writer and essayist, winner of the Biblioteca Nacional prize.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a10w1",
+          "title": "Explosão Feminista (co-author)",
+          "year": "2018",
+          "description": "An essay collection on Brazilian feminism; a Jabuti Prize finalist.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a11",
+      "name": "Cristiane Sobral",
+      "years": "b. 1974",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rio de Janeiro (Coqueiros)",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.91,
+        "lng": -43.21,
+        "place_id": "br_p11"
+      },
+      "bio": "Poet, fiction writer and actress, the first Black actress to graduate in theatre from the University of Brasília.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a11w1",
+          "title": "Espelhos, miradouros, dialéticas da percepção",
+          "year": "2014",
+          "description": "Short narratives that join questions of gender and ethnicity in everyday dramas.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a12",
+      "name": "Cyana Leahy-Dios",
+      "years": "b. 1950",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Salvador",
+        "state": "Bahia",
+        "country": "Brazil",
+        "lat": -12.98,
+        "lng": -38.49,
+        "place_id": "br_p6"
+      },
+      "bio": "Bilingual poet and scholar, daughter of a Bahian mother and Irish father.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a12w1",
+          "title": "Todos os Sentidos: contos eróticos de mulheres",
+          "year": "2004",
+          "description": "Erotic stories of women; named best story collection of the year by the União Brasileira de Escritores.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a13",
+      "name": "Elaine Marcelina",
+      "years": "b. 1974",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rio de Janeiro (Vila Aliança)",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.91,
+        "lng": -43.21,
+        "place_id": "br_p11"
+      },
+      "bio": "Historian and children's writer from Vila Aliança in western Rio de Janeiro.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a13w1",
+          "title": "Mulheres incríveis",
+          "year": "",
+          "description": "Non-fiction on remarkable women, published with support from the Movimento Negro Unificado.",
+          "settings": []
+        },
+        {
+          "id": "br_a13w2",
+          "title": "Beata: a menina das águas",
+          "year": "2021",
+          "description": "A children's book about a girl.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a14",
+      "name": "Eliana Alves Cruz",
+      "years": "b. 1966",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rio de Janeiro",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.91,
+        "lng": -43.21,
+        "place_id": "br_p11"
+      },
+      "bio": "Novelist and sports journalist.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a14w1",
+          "title": "Solitária",
+          "year": "2022",
+          "description": "Black women's domestic labor, with the maid as heir to the mucamas of slavery.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a15",
+      "name": "Eliane Marques",
+      "years": "b. 1970",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Sant'Ana do Livramento",
+        "state": "Rio Grande do Sul",
+        "country": "Brazil",
+        "lat": -30.89,
+        "lng": -55.53,
+        "place_id": "br_p12"
+      },
+      "bio": "Poet and novelist from the Brazil–Uruguay border.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a15w1",
+          "title": "Louças de família",
+          "year": "2023",
+          "description": "Black women held in domestic servitude inherited from slavery.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a16",
+      "name": "Elisa Pereira",
+      "years": "b. 1975",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Belo Horizonte",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -19.93,
+        "lng": -43.94,
+        "place_id": "br_p10"
+      },
+      "bio": "Writer from Belo Horizonte living in Paraty.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a16w1",
+          "title": "Memórias da pele",
+          "year": "2018",
+          "description": "Writing from the inside of a woman who felt much and spoke little.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a17",
+      "name": "Elizandra Souza",
+      "years": "b. 1983",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.55,
+        "lng": -46.63,
+        "place_id": "br_p9"
+      },
+      "bio": "Poet and editor (Mjiba) from São Paulo's periphery.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a17w1",
+          "title": "Águas da cabaça",
+          "year": "2012",
+          "description": "Poems, including \"Em legítima defesa\", on violence against women.",
+          "settings": []
+        },
+        {
+          "id": "br_a17w2",
+          "title": "Quem pode acalmar esse redemoinho de ser mulher preta?",
+          "year": "2021",
+          "description": "Poems on being a Black woman.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a18",
+      "name": "Geni Guimarães",
+      "years": "b. 1947",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "São Manuel (rural area)",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -22.73,
+        "lng": -48.57,
+        "place_id": "br_p13"
+      },
+      "bio": "Teacher, poet and fiction writer associated with Quilombhoje.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a18w1",
+          "title": "A cor da ternura",
+          "year": "1989",
+          "description": "Autobiographical stories of a Black family in rural São Paulo, written to record her own traumas.",
+          "settings": []
+        },
+        {
+          "id": "br_a18w2",
+          "title": "Leite do peito",
+          "year": "1988",
+          "description": "Stories.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a19",
+      "name": "Heleine Fernandes",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Rio de Janeiro (Rocinha)",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.99,
+        "lng": -43.25,
+        "place_id": "br_p11"
+      },
+      "bio": "Poet and scholar raised in Rocinha, Rio de Janeiro.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a19w1",
+          "title": "Poesia afro-feminina e resistência ao epistemicídio",
+          "year": "2020",
+          "description": "A study of the Afro-feminine poetics of Conceição Evaristo, Lívia Natália and Tatiana Nascimento.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a20",
+      "name": "Heloisa Pires Lima",
+      "years": "b. 1955",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Porto Alegre",
+        "state": "Rio Grande do Sul",
+        "country": "Brazil",
+        "lat": -30.03,
+        "lng": -51.23,
+        "place_id": "br_p14"
+      },
+      "bio": "Anthropologist and children's author.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a20w1",
+          "title": "Histórias da Preta",
+          "year": "1998",
+          "description": "The building of a Black girl's identity.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a21",
+      "name": "Inaldete Pinheiro de Andrade",
+      "years": "b. 1946",
+      "region": "Latin America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Parnamirim",
+        "state": "Rio Grande do Norte",
+        "country": "Brazil",
+        "lat": -5.92,
+        "lng": -35.26,
+        "place_id": "br_p15"
+      },
+      "bio": "Writer and Black movement activist from Pernambuco and Rio Grande do Norte.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a21w1",
+          "title": "“A mulher negra na MPB: um abalo na identidade racial”",
+          "year": "",
+          "description": "An essay on Black women in Brazilian popular music.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a22",
+      "name": "Jenyffer Nascimento",
+      "years": "b. 1984",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Paulista",
+        "state": "Pernambuco",
+        "country": "Brazil",
+        "lat": -7.94,
+        "lng": -34.87,
+        "place_id": "br_p16"
+      },
+      "bio": "Writer, activist and feminist.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a22w1",
+          "title": "Terra fértil",
+          "year": "2014",
+          "description": "Poems on social questions, Black pride and the experience of Black women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a23",
+      "name": "Jeovânia Pinheiro do Nascimento",
+      "years": "b. 1978",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Natal",
+        "state": "Rio Grande do Norte",
+        "country": "Brazil",
+        "lat": -5.79,
+        "lng": -35.21,
+        "place_id": "br_p15"
+      },
+      "bio": "Writer and organizer who promotes Black women's literature.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a23w1",
+          "title": "O Livro das Marias (organizer)",
+          "year": "2019",
+          "description": "The first of a series of anthologies of women's writing.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a24",
+      "name": "Jussara Santos",
+      "years": "b. 1963",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Belo Horizonte",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -19.93,
+        "lng": -43.94,
+        "place_id": "br_p10"
+      },
+      "bio": "Writer from Belo Horizonte.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a24w1",
+          "title": "De flores artificiais",
+          "year": "2002",
+          "description": "Stories, including one about two women in a bank line.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a25",
+      "name": "Kiusam de Oliveira",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Santo André",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.65,
+        "lng": -46.53,
+        "place_id": "br_p9"
+      },
+      "bio": "Writer and professor at the Federal University of Espírito Santo.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a25w1",
+          "title": "Omo-Oba: histórias de princesas",
+          "year": "2009",
+          "description": "Retells the myths of female orixás as princesses, linking them to Black women past and present.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a26",
+      "name": "Lia Vieira",
+      "years": "b. 1958",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rio de Janeiro",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.91,
+        "lng": -43.21,
+        "place_id": "br_p11"
+      },
+      "bio": "Writer, researcher and activist in the Black and women's movements.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a26w1",
+          "title": "Só as mulheres sangram",
+          "year": "2011",
+          "description": "Short stories.",
+          "settings": []
+        },
+        {
+          "id": "br_a26w2",
+          "title": "Eu, mulher – mural de poesias",
+          "year": "1990",
+          "description": "Poems.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a27",
+      "name": "Lívia Natália",
+      "years": "b. 1979",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Salvador",
+        "state": "Bahia",
+        "country": "Brazil",
+        "lat": -12.98,
+        "lng": -38.49,
+        "place_id": "br_p6"
+      },
+      "bio": "Poet and professor at UFBA whose work draws on Candomblé and Black women's experience of the body.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a27w1",
+          "title": "Água negra",
+          "year": "2011",
+          "description": "Her debut poetry collection.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a28",
+      "name": "Mel Duarte",
+      "years": "b. 1988",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.55,
+        "lng": -46.63,
+        "place_id": "br_p9"
+      },
+      "bio": "Poet, slammer and the first woman to win the Rio Poetry Slam.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a28w1",
+          "title": "Negra nua crua",
+          "year": "2016",
+          "description": "Poems; later published in Spain as Negra desnuda cruda.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a29",
+      "name": "Miriam Alves",
+      "years": "b. 1952",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.55,
+        "lng": -46.63,
+        "place_id": "br_p9"
+      },
+      "bio": "Poet and fiction writer of the Quilombhoje generation.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a29w1",
+          "title": "Enfim nós / Finally Us: Contemporary Black Brazilian Women Writers (co-editor)",
+          "year": "1995",
+          "description": "A bilingual anthology of Black Brazilian women writers.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a30",
+      "name": "Natasha Felix",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Santos",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.93,
+        "lng": -46.33,
+        "place_id": "br_p4"
+      },
+      "bio": "Educator, poet and performer from Santos.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a30w1",
+          "title": "Use o alicate agora",
+          "year": "2018",
+          "description": "Poems on eroticism, violence and the female body.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a31",
+      "name": "Nina Rizzi",
+      "years": "b. 1983",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Campinas",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "lat": -22.9,
+        "lng": -47.06,
+        "place_id": "br_p17"
+      },
+      "bio": "Poet and translator whose work starts from Black women's everyday life.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a31w1",
+          "title": "tambores pra n'zinga",
+          "year": "2012",
+          "description": "Her first book.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a32",
+      "name": "Nívea Sabino",
+      "years": "b. 1980",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Nova Lima",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -19.99,
+        "lng": -43.85,
+        "place_id": "br_p10"
+      },
+      "bio": "Poet-slammer and social educator.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a32w1",
+          "title": "Interiorana",
+          "year": "2016",
+          "description": "Poems on the many faces of Black women.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "br_a33",
+      "name": "Patrícia Santana",
+      "years": "Contemporary",
+      "region": "Latin America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Belo Horizonte",
+        "state": "Minas Gerais",
+        "country": "Brazil",
+        "lat": -19.93,
+        "lng": -43.94,
+        "place_id": "br_p10"
+      },
+      "bio": "Teacher and children's author from Belo Horizonte.",
+      "wikidata": null,
+      "works": [
+        {
+          "id": "br_a33w1",
+          "title": "Minha mãe é negra sim",
+          "year": "2008",
+          "description": "A children's book on race and identity.",
+          "settings": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "br_p1",
+      "name": "Cachoeira",
+      "country": "Brazil",
+      "lat": -12.62,
+      "lng": -38.96,
+      "authors_born_here": [
+        "br_a1"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p2",
+      "name": "Vitória",
+      "country": "Brazil",
+      "lat": -20.31,
+      "lng": -40.3,
+      "authors_born_here": [
+        "br_a2"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p3",
+      "name": "Teodoro Sampaio",
+      "country": "Brazil",
+      "lat": -12.3,
+      "lng": -38.64,
+      "authors_born_here": [
+        "br_a3"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p4",
+      "name": "Santos",
+      "country": "Brazil",
+      "lat": -23.93,
+      "lng": -46.33,
+      "authors_born_here": [
+        "br_a4",
+        "br_a30"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p5",
+      "name": "Visconde do Rio Branco",
+      "country": "Brazil",
+      "lat": -21.01,
+      "lng": -42.84,
+      "authors_born_here": [
+        "br_a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p6",
+      "name": "Salvador",
+      "country": "Brazil",
+      "lat": -12.98,
+      "lng": -38.49,
+      "authors_born_here": [
+        "br_a6",
+        "br_a12",
+        "br_a27"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p7",
+      "name": "São Sebastião do Paraíso",
+      "country": "Brazil",
+      "lat": -20.92,
+      "lng": -46.99,
+      "authors_born_here": [
+        "br_a7"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p8",
+      "name": "Taguatinga",
+      "country": "Brazil",
+      "lat": -15.83,
+      "lng": -48.06,
+      "authors_born_here": [
+        "br_a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p9",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.63,
+      "lng": -46.77,
+      "authors_born_here": [
+        "br_a9",
+        "br_a17",
+        "br_a25",
+        "br_a28",
+        "br_a29"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p10",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "lat": -19.93,
+      "lng": -43.94,
+      "authors_born_here": [
+        "br_a10",
+        "br_a16",
+        "br_a24",
+        "br_a32",
+        "br_a33"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p11",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.91,
+      "lng": -43.21,
+      "authors_born_here": [
+        "br_a11",
+        "br_a13",
+        "br_a14",
+        "br_a19",
+        "br_a26"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p12",
+      "name": "Sant'Ana do Livramento",
+      "country": "Brazil",
+      "lat": -30.89,
+      "lng": -55.53,
+      "authors_born_here": [
+        "br_a15"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p13",
+      "name": "São Manuel",
+      "country": "Brazil",
+      "lat": -22.73,
+      "lng": -48.57,
+      "authors_born_here": [
+        "br_a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p14",
+      "name": "Porto Alegre",
+      "country": "Brazil",
+      "lat": -30.03,
+      "lng": -51.23,
+      "authors_born_here": [
+        "br_a20"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p15",
+      "name": "Natal",
+      "country": "Brazil",
+      "lat": -5.92,
+      "lng": -35.26,
+      "authors_born_here": [
+        "br_a21",
+        "br_a23"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p16",
+      "name": "Paulista",
+      "country": "Brazil",
+      "lat": -7.94,
+      "lng": -34.87,
+      "authors_born_here": [
+        "br_a22"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "br_p17",
+      "name": "Campinas",
+      "country": "Brazil",
+      "lat": -22.9,
+      "lng": -47.06,
+      "authors_born_here": [
+        "br_a31"
+      ],
+      "books_set_here": []
+    }
+  ]
+}

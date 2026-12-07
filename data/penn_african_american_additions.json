@@ -1,0 +1,1194 @@
+{
+  "meta": {
+    "title": "A Celebration of Women Writers (UPenn): African American Writers, additional entries",
+    "source_url": "https://digital.library.upenn.edu/women/_generate/AFRICAN%20AMERICAN.html",
+    "coverage": "25 writers confirmed in conversation.",
+    "selection": "Only Black women whose listed work centers Black women or the Black woman's experience. Non-literary figures on the source list (athletes, politicians, scientists, cookbook authors) were left out.",
+    "notes": "Same schema as black_women_writers.json. IDs are prefixed so files can be merged. Coordinates approximate. Each birthplace has a 'precision' field (city, county, state, country, or 'city (associated)'). Country-level points sit at the geographic center of the U.S.",
+    "author_count": 24,
+    "work_count": 27,
+    "place_count": 24,
+    "duplicates_skipped": [],
+    "needs_review": [
+      {
+        "name": "Iyanla Vanzant",
+        "reason": "Borderline fit: spiritual self-help; memoir included for the Black women criterion."
+      },
+      {
+        "name": "Nellie Arnold Plummer",
+        "reason": "Borderline fit: family history centered on her father; exact birthplace unconfirmed (state only)."
+      },
+      {
+        "name": "Zara Wright",
+        "reason": "Birthplace unconfirmed; plot details of her novel should be checked."
+      },
+      {
+        "name": "Karen E. Quinones Miller",
+        "reason": "Birthplace unconfirmed; plotted at Harlem, where she is associated."
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": "penn2_a1",
+      "name": "Kristin Hunter Lattany",
+      "years": "1931–2008",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "lat": 39.95,
+        "lng": -75.17,
+        "place_id": "p1",
+        "precision": "city"
+      },
+      "bio": "Novelist and longtime University of Pennsylvania writing professor.",
+      "wikidata": "Q6438137",
+      "works": [
+        {
+          "id": "penn2_a1w1",
+          "title": "God Bless the Child",
+          "year": "1964",
+          "description": "Rosie Fleming, a young Black woman in a Philadelphia slum, works herself to exhaustion chasing money and escape.",
+          "settings": [
+            {
+              "place": "Philadelphia",
+              "country": "United States",
+              "lat": 39.95,
+              "lng": -75.17,
+              "note": "",
+              "place_id": "p1"
+            }
+          ]
+        },
+        {
+          "id": "penn2_a1w2",
+          "title": "The Soul Brothers and Sister Lou",
+          "year": "1968",
+          "description": "Louretta Hawkins, a teenager in a Northern city, forms a singing group with friends amid police violence and poverty.",
+          "settings": [
+            {
+              "place": "Philadelphia",
+              "country": "United States",
+              "lat": 39.95,
+              "lng": -75.17,
+              "note": "unnamed Northern city; approximate",
+              "place_id": "p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a2",
+      "name": "Bernice L. McFadden",
+      "years": "b. 1965",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Brooklyn",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.68,
+        "lng": -73.94,
+        "place_id": "p2",
+        "precision": "city"
+      },
+      "bio": "Novelist whose fiction often traces Black Southern families across generations.",
+      "wikidata": "Q27063915",
+      "works": [
+        {
+          "id": "penn2_a2w1",
+          "title": "Sugar",
+          "year": "2000",
+          "description": "Sugar Lacey, a sex worker, arrives in a small Arkansas town in 1955 and forms an unlikely friendship with Pearl, a grieving churchgoing mother.",
+          "settings": [
+            {
+              "place": "Bigelow, Arkansas",
+              "country": "United States",
+              "lat": 34.0,
+              "lng": -92.5,
+              "note": "fictional",
+              "place_id": "p3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a3",
+      "name": "Diane McKinney-Whetstone",
+      "years": "b. 1953",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Philadelphia",
+        "state": "Pennsylvania",
+        "country": "United States",
+        "lat": 39.94,
+        "lng": -75.17,
+        "place_id": "p1",
+        "precision": "city"
+      },
+      "bio": "Novelist who writes about Black Philadelphia neighborhoods.",
+      "wikidata": "Q5271524",
+      "works": [
+        {
+          "id": "penn2_a3w1",
+          "title": "Tumbling",
+          "year": "1996",
+          "description": "Noon and Herbie raise two abandoned girls in 1940s–50s South Philadelphia as urban renewal threatens their community.",
+          "settings": [
+            {
+              "place": "South Philadelphia",
+              "country": "United States",
+              "lat": 39.93,
+              "lng": -75.17,
+              "note": "",
+              "place_id": "p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a4",
+      "name": "devorah major",
+      "years": "b. 1952",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "San Francisco",
+        "state": "California",
+        "country": "United States",
+        "lat": 37.77,
+        "lng": -122.42,
+        "place_id": "p4",
+        "precision": "city"
+      },
+      "bio": "Poet, novelist, and former Poet Laureate of San Francisco.",
+      "wikidata": "Q23882819",
+      "works": [
+        {
+          "id": "penn2_a4w1",
+          "title": "An Open Weave",
+          "year": "1995",
+          "description": "A household of Black women in San Francisco, centered on young Ayoka, her great-grandmother, and the secrets between generations.",
+          "settings": [
+            {
+              "place": "San Francisco",
+              "country": "United States",
+              "lat": 37.77,
+              "lng": -122.42,
+              "note": "",
+              "place_id": "p4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a5",
+      "name": "Penny Mickelbury",
+      "years": "b. 1948",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Atlanta",
+        "state": "Georgia",
+        "country": "United States",
+        "lat": 33.75,
+        "lng": -84.39,
+        "place_id": "p5",
+        "precision": "city"
+      },
+      "bio": "Journalist turned mystery writer.",
+      "wikidata": "Q7164408",
+      "works": [
+        {
+          "id": "penn2_a5w1",
+          "title": "Keeping Secrets",
+          "year": "1994",
+          "description": "The first Gianna Maglione and Mimi Patterson mystery: a police lieutenant and a Black reporter, also lovers, investigate crimes in Washington, DC.",
+          "settings": [
+            {
+              "place": "Washington, DC",
+              "country": "United States",
+              "lat": 38.91,
+              "lng": -77.04,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a6",
+      "name": "Karen E. Quinones Miller",
+      "years": "b. 1958",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Harlem (associated; birthplace unconfirmed)",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.81,
+        "lng": -73.95,
+        "place_id": "p2",
+        "precision": "city (associated)"
+      },
+      "bio": "Journalist and novelist of Puerto Rican and African American heritage who self-published her first novel.",
+      "wikidata": "Q18589222",
+      "works": [
+        {
+          "id": "penn2_a6w1",
+          "title": "Satin Doll",
+          "year": "1999",
+          "description": "A young woman comes of age amid family, hustlers, and loyalty in Harlem.",
+          "settings": [
+            {
+              "place": "Harlem, NYC",
+              "country": "United States",
+              "lat": 40.81,
+              "lng": -73.95,
+              "note": "",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a7",
+      "name": "Jessica Care Moore",
+      "years": "b. 1971",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Detroit",
+        "state": "Michigan",
+        "country": "United States",
+        "lat": 42.33,
+        "lng": -83.05,
+        "place_id": "p7",
+        "precision": "city"
+      },
+      "bio": "Poet, performer, and publisher who founded Moore Black Press.",
+      "wikidata": "Q6187123",
+      "works": [
+        {
+          "id": "penn2_a7w1",
+          "title": "The Words Don't Fit in My Mouth",
+          "year": "1997",
+          "description": "Poems on Black womanhood, love, and hip-hop culture.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a8",
+      "name": "Harryette Mullen",
+      "years": "b. 1953",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Florence (raised in Fort Worth, TX)",
+        "state": "Alabama",
+        "country": "United States",
+        "lat": 34.8,
+        "lng": -87.68,
+        "place_id": "p8",
+        "precision": "city"
+      },
+      "bio": "Experimental poet and professor at UCLA.",
+      "wikidata": "Q737209",
+      "works": [
+        {
+          "id": "penn2_a8w1",
+          "title": "Muse & Drudge",
+          "year": "1995",
+          "description": "A book-length poem that plays with stereotypes and images of Black women drawn from blues, folklore, and pop culture.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a9",
+      "name": "Carlene Hatcher Polite",
+      "years": "1932–2009",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Detroit",
+        "state": "Michigan",
+        "country": "United States",
+        "lat": 42.34,
+        "lng": -83.06,
+        "place_id": "p7",
+        "precision": "city"
+      },
+      "bio": "Dancer, activist, and novelist who wrote her first novel while living in Paris.",
+      "wikidata": "Q5041159",
+      "works": [
+        {
+          "id": "penn2_a9w1",
+          "title": "The Flagellants",
+          "year": "1967",
+          "description": "Ideal and Jimson, a Black couple in New York, tear at each other in a relationship shaped by racism and gender expectations. First published in French in 1966.",
+          "settings": [
+            {
+              "place": "New York City",
+              "country": "United States",
+              "lat": 40.73,
+              "lng": -74.0,
+              "note": "",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a10",
+      "name": "Andrea Davis Pinkney",
+      "years": "b. 1963",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Washington",
+        "state": "District of Columbia",
+        "country": "United States",
+        "lat": 38.91,
+        "lng": -77.04,
+        "place_id": "p6",
+        "precision": "city"
+      },
+      "bio": "Children's author and editor.",
+      "wikidata": "Q4755040",
+      "works": [
+        {
+          "id": "penn2_a10w1",
+          "title": "Let It Shine: Stories of Black Women Freedom Fighters",
+          "year": "2000",
+          "description": "Biographies for young readers of Black women activists, from Sojourner Truth to Fannie Lou Hamer.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a11",
+      "name": "Kimberla Lawson Roby",
+      "years": "b. 1965",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Rockford",
+        "state": "Illinois",
+        "country": "United States",
+        "lat": 42.27,
+        "lng": -89.09,
+        "place_id": "p9",
+        "precision": "city"
+      },
+      "bio": "Bestselling novelist known for the Reverend Curtis Black series.",
+      "wikidata": "Q20711059",
+      "works": [
+        {
+          "id": "penn2_a11w1",
+          "title": "Casting the First Stone",
+          "year": "2000",
+          "description": "Tanya Black, wife of a charismatic preacher, confronts his betrayals and her own faith.",
+          "settings": [
+            {
+              "place": "Mitchell, Illinois",
+              "country": "United States",
+              "lat": 42.27,
+              "lng": -89.09,
+              "note": "fictional",
+              "place_id": "p9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a12",
+      "name": "Patricia Smith",
+      "years": "b. 1955",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Chicago",
+        "state": "Illinois",
+        "country": "United States",
+        "lat": 41.88,
+        "lng": -87.63,
+        "place_id": "p10",
+        "precision": "city"
+      },
+      "bio": "Poet and four-time National Poetry Slam champion.",
+      "wikidata": "Q7145842",
+      "works": [
+        {
+          "id": "penn2_a12w1",
+          "title": "Blood Dazzler",
+          "year": "2008",
+          "description": "Poems about Hurricane Katrina told through many voices, including the women of New Orleans and the storm itself. National Book Award finalist.",
+          "settings": [
+            {
+              "place": "New Orleans",
+              "country": "United States",
+              "lat": 29.95,
+              "lng": -90.07,
+              "note": "",
+              "place_id": "p11"
+            }
+          ]
+        },
+        {
+          "id": "penn2_a12w2",
+          "title": "Incendiary Art",
+          "year": "2017",
+          "description": "Poems on Black mothers, sons, and police violence. Won the Kingsley Tufts Award.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a13",
+      "name": "Anne Spencer",
+      "years": "1882–1975",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Henry County (lived in Lynchburg)",
+        "state": "Virginia",
+        "country": "United States",
+        "lat": 36.68,
+        "lng": -79.87,
+        "place_id": "p12",
+        "precision": "county"
+      },
+      "bio": "Harlem Renaissance poet whose Lynchburg home and garden hosted Black writers and activists.",
+      "wikidata": "Q4121378",
+      "works": [
+        {
+          "id": "penn2_a13w1",
+          "title": "“Lady, Lady”",
+          "year": "1925",
+          "description": "A short poem honoring a Black washerwoman whose hands are worn by labor, published in Alain Locke's The New Negro.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a14",
+      "name": "Eleanora E. Tate",
+      "years": "b. 1948",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Canton",
+        "state": "Missouri",
+        "country": "United States",
+        "lat": 40.13,
+        "lng": -91.62,
+        "place_id": "p13",
+        "precision": "city"
+      },
+      "bio": "Children's and young-adult author.",
+      "wikidata": "Q19957709",
+      "works": [
+        {
+          "id": "penn2_a14w1",
+          "title": "The Secret of Gumbo Grove",
+          "year": "1987",
+          "description": "Raisin Stargill, an eleven-year-old girl in a South Carolina coastal town, uncovers her community's hidden Black history.",
+          "settings": [
+            {
+              "place": "Gumbo Grove, South Carolina",
+              "country": "United States",
+              "lat": 33.69,
+              "lng": -78.89,
+              "note": "fictional, coastal SC",
+              "place_id": "p14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a15",
+      "name": "Lisa Teasley",
+      "years": "b. 1962",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Los Angeles",
+        "state": "California",
+        "country": "United States",
+        "lat": 34.05,
+        "lng": -118.24,
+        "place_id": "p15",
+        "precision": "city"
+      },
+      "bio": "Novelist, short story writer, and painter.",
+      "wikidata": "Q38303638",
+      "works": [
+        {
+          "id": "penn2_a15w1",
+          "title": "Glow in the Dark",
+          "year": "2002",
+          "description": "Stories, mostly set in Los Angeles, about women and girls in love, loss, and transition.",
+          "settings": [
+            {
+              "place": "Los Angeles",
+              "country": "United States",
+              "lat": 34.05,
+              "lng": -118.24,
+              "note": "",
+              "place_id": "p15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a16",
+      "name": "Pamela Thomas-Graham",
+      "years": "b. 1963",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Detroit",
+        "state": "Michigan",
+        "country": "United States",
+        "lat": 42.33,
+        "lng": -83.04,
+        "place_id": "p7",
+        "precision": "city"
+      },
+      "bio": "Business executive and mystery novelist.",
+      "wikidata": "Q7129273",
+      "works": [
+        {
+          "id": "penn2_a16w1",
+          "title": "A Darker Shade of Crimson",
+          "year": "1998",
+          "description": "Nikki Chase, a Black economics professor at Harvard, investigates a murder on campus.",
+          "settings": [
+            {
+              "place": "Cambridge, MA (Harvard)",
+              "country": "United States",
+              "lat": 42.37,
+              "lng": -71.12,
+              "note": "",
+              "place_id": "p16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a17",
+      "name": "Iyanla Vanzant",
+      "years": "b. 1953",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Brooklyn",
+        "state": "New York",
+        "country": "United States",
+        "lat": 40.67,
+        "lng": -73.95,
+        "place_id": "p2",
+        "precision": "city"
+      },
+      "bio": "Spiritual teacher, author, and television host.",
+      "wikidata": "Q6101249",
+      "works": [
+        {
+          "id": "penn2_a17w1",
+          "title": "Acts of Faith: Daily Meditations for People of Color",
+          "year": "1993",
+          "description": "Daily affirmations and reflections drawn from her life and African spiritual traditions.",
+          "settings": []
+        },
+        {
+          "id": "penn2_a17w2",
+          "title": "Yesterday, I Cried",
+          "year": "1998",
+          "description": "A memoir of her childhood in Brooklyn, abuse, and rebuilding her life.",
+          "settings": [
+            {
+              "place": "Brooklyn",
+              "country": "United States",
+              "lat": 40.68,
+              "lng": -73.94,
+              "note": "",
+              "place_id": "p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a18",
+      "name": "Valerie Wilson Wesley",
+      "years": "b. 1947",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Ansonia",
+        "state": "Connecticut",
+        "country": "United States",
+        "lat": 41.35,
+        "lng": -73.08,
+        "place_id": "p17",
+        "precision": "city"
+      },
+      "bio": "Novelist, children's author, and former executive editor of Essence.",
+      "wikidata": "Q2508883",
+      "works": [
+        {
+          "id": "penn2_a18w1",
+          "title": "When Death Comes Stealing",
+          "year": "1994",
+          "description": "Tamara Hayle, a Black single mother and former cop turned private detective in Newark, investigates the murders of her ex-husband's sons.",
+          "settings": [
+            {
+              "place": "Newark, NJ",
+              "country": "United States",
+              "lat": 40.74,
+              "lng": -74.17,
+              "note": "",
+              "place_id": "p18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a20",
+      "name": "Charlayne Woodard",
+      "years": "b. 1953",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Albany",
+        "state": "New York",
+        "country": "United States",
+        "lat": 42.65,
+        "lng": -73.76,
+        "place_id": "p20",
+        "precision": "city"
+      },
+      "bio": "Actor and playwright.",
+      "wikidata": "Q2957862",
+      "works": [
+        {
+          "id": "penn2_a20w1",
+          "title": "Pretty Fire",
+          "year": "1992",
+          "description": "A one-woman play of her childhood, from her premature birth to summers with her grandparents in Georgia.",
+          "settings": [
+            {
+              "place": "Albany, NY",
+              "country": "United States",
+              "lat": 42.65,
+              "lng": -73.76,
+              "note": "",
+              "place_id": "p20"
+            },
+            {
+              "place": "Rural Georgia",
+              "country": "United States",
+              "lat": 33.2,
+              "lng": -83.6,
+              "note": "region",
+              "place_id": "p21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a21",
+      "name": "Camille Yarbrough",
+      "years": "b. 1938",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Chicago",
+        "state": "Illinois",
+        "country": "United States",
+        "lat": 41.87,
+        "lng": -87.62,
+        "place_id": "p22",
+        "precision": "city"
+      },
+      "bio": "Singer, actor, activist, and children's author.",
+      "wikidata": "Q13560445",
+      "works": [
+        {
+          "id": "penn2_a21w1",
+          "title": "Cornrows",
+          "year": "1979",
+          "description": "A picture book in which Mama and Great-Grammaw braid the children's hair while telling stories of African heritage.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a22",
+      "name": "Ann Plato",
+      "years": "c. 1824–?",
+      "region": "North America",
+      "category": "Essays & Theory",
+      "birthplace": {
+        "city": "Hartford",
+        "state": "Connecticut",
+        "country": "United States",
+        "lat": 41.76,
+        "lng": -72.68,
+        "place_id": "p23",
+        "precision": "city"
+      },
+      "bio": "Teacher at a Black school in Hartford.",
+      "wikidata": "Q4766622",
+      "works": [
+        {
+          "id": "penn2_a22w1",
+          "title": "Essays; Including Biographies and Miscellaneous Pieces, in Prose and Poetry",
+          "year": "1841",
+          "description": "Essays, poems, and short biographies, including portraits of young Black women she knew. One of the first books published by an African American woman.",
+          "settings": [
+            {
+              "place": "Hartford, CT",
+              "country": "United States",
+              "lat": 41.76,
+              "lng": -72.68,
+              "note": "",
+              "place_id": "p23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a23",
+      "name": "Nellie Arnold Plummer",
+      "years": "1860–1933",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Maryland",
+        "state": "Maryland",
+        "country": "United States",
+        "lat": 38.96,
+        "lng": -76.93,
+        "place_id": "p6",
+        "precision": "state"
+      },
+      "bio": "Educator and daughter of formerly enslaved parents.",
+      "wikidata": "Q28871948",
+      "works": [
+        {
+          "id": "penn2_a23w1",
+          "title": "Out of the Depths, or The Triumph of the Cross",
+          "year": "1927",
+          "description": "A family history built on her father Adam Plummer's diary, recording slavery and the family's reunion in Maryland and Washington, DC.",
+          "settings": [
+            {
+              "place": "Riversdale plantation, Prince George's County, MD",
+              "country": "United States",
+              "lat": 38.96,
+              "lng": -76.93,
+              "note": "",
+              "place_id": "p6"
+            },
+            {
+              "place": "Washington, DC",
+              "country": "United States",
+              "lat": 38.91,
+              "lng": -77.04,
+              "note": "",
+              "place_id": "p6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penn2_a24",
+      "name": "Zara Wright",
+      "years": "fl. 1920",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Chicago (lived there; birthplace unconfirmed)",
+        "state": "Illinois",
+        "country": "United States",
+        "lat": 41.88,
+        "lng": -87.64,
+        "place_id": "p10",
+        "precision": "city (associated)"
+      },
+      "bio": "Chicago novelist of the early 20th century.",
+      "wikidata": "",
+      "works": [
+        {
+          "id": "penn2_a24w1",
+          "title": "Black and White Tangled Threads",
+          "year": "1920",
+          "description": "A novel about a mixed-race family and inheritance across the color line. Its sequel is Kenneth.",
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "penn2_a25",
+      "name": "Millie and Christine McKoy",
+      "years": "1851–1912",
+      "region": "North America",
+      "category": "Fiction & Life Writing",
+      "birthplace": {
+        "city": "Columbus County",
+        "state": "North Carolina",
+        "country": "United States",
+        "lat": 34.26,
+        "lng": -78.65,
+        "place_id": "p24",
+        "precision": "county"
+      },
+      "bio": "Conjoined twins born enslaved in North Carolina who were exhibited as children and later toured the U.S. and Europe as singers.",
+      "wikidata": "Q3314345",
+      "works": [
+        {
+          "id": "penn2_a25w1",
+          "title": "The History of the Carolina Twins: Told in “Their Own Peculiar Way” by “One of Them”",
+          "year": "c. 1869",
+          "description": "Their own account of being born enslaved, kidnapped for exhibition, and reunited with their mother.",
+          "settings": [
+            {
+              "place": "Columbus County, NC",
+              "country": "United States",
+              "lat": 34.26,
+              "lng": -78.65,
+              "note": "",
+              "place_id": "p24"
+            },
+            {
+              "place": "London",
+              "country": "United Kingdom",
+              "lat": 51.51,
+              "lng": -0.13,
+              "note": "",
+              "place_id": "p25"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "p1",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 39.95,
+      "lng": -75.17,
+      "authors_born_here": [
+        "penn2_a1",
+        "penn2_a3"
+      ],
+      "books_set_here": [
+        "penn2_a1w1",
+        "penn2_a1w2",
+        "penn2_a3w1"
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Brooklyn",
+      "country": "United States",
+      "lat": 40.68,
+      "lng": -73.94,
+      "authors_born_here": [
+        "penn2_a2",
+        "penn2_a6",
+        "penn2_a17"
+      ],
+      "books_set_here": [
+        "penn2_a6w1",
+        "penn2_a9w1",
+        "penn2_a17w2"
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Bigelow, Arkansas",
+      "country": "United States",
+      "lat": 34.0,
+      "lng": -92.5,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a2w1"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.77,
+      "lng": -122.42,
+      "authors_born_here": [
+        "penn2_a4"
+      ],
+      "books_set_here": [
+        "penn2_a4w1"
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.75,
+      "lng": -84.39,
+      "authors_born_here": [
+        "penn2_a5"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p6",
+      "name": "Washington, DC",
+      "country": "United States",
+      "lat": 38.91,
+      "lng": -77.04,
+      "authors_born_here": [
+        "penn2_a10",
+        "penn2_a23"
+      ],
+      "books_set_here": [
+        "penn2_a5w1",
+        "penn2_a23w1",
+        "penn2_a23w1"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Detroit",
+      "country": "United States",
+      "lat": 42.33,
+      "lng": -83.05,
+      "authors_born_here": [
+        "penn2_a7",
+        "penn2_a9",
+        "penn2_a16"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p8",
+      "name": "Florence (raised in Fort Worth, TX)",
+      "country": "United States",
+      "lat": 34.8,
+      "lng": -87.68,
+      "authors_born_here": [
+        "penn2_a8"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p9",
+      "name": "Rockford",
+      "country": "United States",
+      "lat": 42.27,
+      "lng": -89.09,
+      "authors_born_here": [
+        "penn2_a11"
+      ],
+      "books_set_here": [
+        "penn2_a11w1"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lng": -87.63,
+      "authors_born_here": [
+        "penn2_a12",
+        "penn2_a24"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p11",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.95,
+      "lng": -90.07,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a12w1"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Henry County (lived in Lynchburg)",
+      "country": "United States",
+      "lat": 36.68,
+      "lng": -79.87,
+      "authors_born_here": [
+        "penn2_a13"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p13",
+      "name": "Canton",
+      "country": "United States",
+      "lat": 40.13,
+      "lng": -91.62,
+      "authors_born_here": [
+        "penn2_a14"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p14",
+      "name": "Gumbo Grove, South Carolina",
+      "country": "United States",
+      "lat": 33.69,
+      "lng": -78.89,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a14w1"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 34.05,
+      "lng": -118.24,
+      "authors_born_here": [
+        "penn2_a15"
+      ],
+      "books_set_here": [
+        "penn2_a15w1"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Cambridge, MA (Harvard)",
+      "country": "United States",
+      "lat": 42.37,
+      "lng": -71.12,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a16w1"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Ansonia",
+      "country": "United States",
+      "lat": 41.35,
+      "lng": -73.08,
+      "authors_born_here": [
+        "penn2_a18"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p18",
+      "name": "Newark, NJ",
+      "country": "United States",
+      "lat": 40.74,
+      "lng": -74.17,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a18w1"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Albany",
+      "country": "United States",
+      "lat": 42.65,
+      "lng": -73.76,
+      "authors_born_here": [
+        "penn2_a20"
+      ],
+      "books_set_here": [
+        "penn2_a20w1"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Rural Georgia",
+      "country": "United States",
+      "lat": 33.2,
+      "lng": -83.6,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a20w1"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.87,
+      "lng": -87.62,
+      "authors_born_here": [
+        "penn2_a21"
+      ],
+      "books_set_here": []
+    },
+    {
+      "id": "p23",
+      "name": "Hartford",
+      "country": "United States",
+      "lat": 41.76,
+      "lng": -72.68,
+      "authors_born_here": [
+        "penn2_a22"
+      ],
+      "books_set_here": [
+        "penn2_a22w1"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Columbus County",
+      "country": "United States",
+      "lat": 34.26,
+      "lng": -78.65,
+      "authors_born_here": [
+        "penn2_a25"
+      ],
+      "books_set_here": [
+        "penn2_a25w1"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lng": -0.13,
+      "authors_born_here": [],
+      "books_set_here": [
+        "penn2_a25w1"
+      ]
+    }
+  ]
+}
